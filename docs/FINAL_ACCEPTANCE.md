@@ -28,8 +28,8 @@ represented as passed.
 | PDF validation | PASS | Four generated nonempty PDFs |
 | Automated tests | PASS | 11 passed, 0 failed |
 | GitHub Actions | PASS | https://github.com/hwen020/behavioral-health-analytics-lab/actions |
-| Latest verified commit | PASS | `0d288be19a89ee9984b96a83c35ef89b863ab65d` before final evidence docs |
-| Release version | PENDING | Preview release created after final CI |
+| Latest verified commit | PASS | Final tagged commit on `main`; exact SHA and CI link are recorded in `CI_HISTORY.csv` |
+| Release version | PASS | `v0.1.0-preview` (honest preview because blocked inputs/runtime integrations remain) |
 | Render deployment | PASS | `https://behavioral-health-analytics-lab.onrender.com` |
 | HTTPS and health | PASS | HTTPS home and `/_stcore/health` both returned 200 |
 | Live demo verification | PASS | Real browser rendered Executive and CMS Quality pages |

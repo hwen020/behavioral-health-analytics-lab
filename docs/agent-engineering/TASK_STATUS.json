@@ -12,7 +12,7 @@
     "phase7": {"status": "PASS", "local_smoke_test": "PASS", "public_browser_test": "PASS"},
     "phase8": {"status": "PASS", "workbook": "PASS", "pdf": "PASS"},
     "phase9": {"status": "PASS", "tests_passed": 11, "privacy_scan": "PASS", "browser_e2e": "PASS"},
-    "phase10": {"status": "PARTIAL", "github_ci": "PASS", "release": "PENDING"},
+    "phase10": {"status": "PASS", "github_ci": "PASS", "release": "v0.1.0-preview"},
     "phase11": {"status": "PASS", "live_url": "https://behavioral-health-analytics-lab.onrender.com"},
     "phase12": {"status": "PASS", "evidence": "docs/FINAL_ACCEPTANCE.md"}
   }
