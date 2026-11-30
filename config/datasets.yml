@@ -1,0 +1,120 @@
+datasets:
+  - id: samhsa_nsduh_state
+    agency: SAMHSA
+    dataset: NSDUH State Estimates
+    kind: state_prevalence
+    official_page: https://www.samhsa.gov/data/report/nsduh-substate-and-state-estimates
+    artifact_url: https://www.samhsa.gov/data/sites/default/files/reports/rpt56986/2024-nsduh-sae-state-tabs1/2024-nsduh-sae-state-tabs.htm
+    format: xlsx
+    observations: 2023-2024 two-year combined state estimates
+    access: Public; verified using browser because direct automated requests receive 403
+    enabled: true
+    expected_columns: [state, year, measure_id, estimate, lower_ci, upper_ci]
+    notes: Complex-survey estimates and confidence intervals must retain the official methodology.
+  - id: samhsa_mh_cld
+    agency: SAMHSA
+    dataset: Mental Health Client-Level Data
+    kind: client_services
+    official_page: https://www.samhsa.gov/data/data-we-collect/mh-cld-mental-health-client-level-data/datafiles
+    artifact_url:
+    format: sas
+    observations: annual de-identified client service records; reporting coverage varies by state
+    access: Public use
+    enabled: false
+    notes: Client counts are service recipients, not population prevalence; large files remain local.
+  - id: samhsa_teds
+    agency: SAMHSA
+    dataset: Treatment Episode Data Set
+    kind: treatment_episodes
+    official_page: https://www.samhsa.gov/data/data-we-collect/teds-treatment-episode-data-set/datafiles
+    artifact_url:
+    format: sas
+    observations: annual treatment admissions and discharges
+    access: Public use
+    enabled: false
+    notes: Episodes are not deduplicated individuals; admissions and discharges are not linkable by default.
+  - id: samhsa_n_sumhss
+    agency: SAMHSA
+    dataset: National Substance Use and Mental Health Services Survey
+    kind: facility_services
+    official_page: https://www.samhsa.gov/data/data-we-collect/n-sumhss-national-substance-use-and-mental-health-services-survey/datafiles
+    artifact_url:
+    format: sas
+    observations: annual facility survey records
+    access: Public use; no public patient-level data
+    enabled: false
+  - id: virginia_dbhds_hospital_snapshot
+    agency: Virginia DBHDS
+    dataset: State Hospital Census and Waitlist
+    kind: hospital_operations
+    official_page: https://dbhds.virginia.gov/research-and-data/
+    artifact_url:
+    format: html
+    observations: snapshot; date determined during extraction
+    access: Public aggregate operational data
+    enabled: true
+    expected_columns: [facility, as_of_date, census, licensed_beds, waitlist]
+    notes: A single snapshot is cross-sectional and is not represented as a time series.
+  - id: cms_ipfqr
+    agency: CMS
+    dataset: Inpatient Psychiatric Facility Quality Reporting
+    kind: facility_quality
+    official_page: https://data.cms.gov/provider-data/topics/hospitals/inpatient-psychiatric-facility
+    artifact_url: https://data.cms.gov/provider-data/sites/default/files/resources/e56cdbea2d002358610ebdb957cb35de_1792599830/IPFQR_QualityMeasures_Facility.csv
+    format: csv
+    observations: 2022-2025 measure windows; latest catalog release 2026-11-12
+    access: Public data
+    enabled: true
+    expected_columns: [facility_id, facility_name, state, measure_id, score]
+    notes: Measure direction, denominator, and risk adjustment must be preserved.
+  - id: cms_ipfqr_state
+    agency: CMS
+    dataset: IPFQR Quality Measures — State
+    kind: facility_quality
+    official_page: https://data.cms.gov/provider-data/dataset/dc76-gh7x
+    artifact_url: https://data.cms.gov/provider-data/sites/default/files/resources/aaf5b6168e889e217580d86b5c443c6d_1792599842/IPFQR_QualityMeasures_State.csv
+    format: csv
+    observations: 2022-2025 measure windows; latest catalog release 2026-11-12
+    access: Public
+    enabled: true
+  - id: cms_ipfqr_national
+    agency: CMS
+    dataset: IPFQR Quality Measures — National
+    kind: facility_quality
+    official_page: https://data.cms.gov/provider-data/dataset/s5xg-sys6
+    artifact_url: https://data.cms.gov/provider-data/sites/default/files/resources/463e16600bec8c0aeb75ebfaef253ab7_1792599837/IPFQR_QualityMeasures_National.csv
+    format: csv
+    observations: 2022-2025 measure windows; latest catalog release 2026-11-12
+    access: Public
+    enabled: true
+  - id: samhsa_urs_virginia
+    agency: SAMHSA
+    dataset: 2025 Uniform Reporting System Output Table — Virginia
+    kind: client_services
+    official_page: https://www.samhsa.gov/data/report/2025-uniform-reporting-system-urs-table-virginia
+    artifact_url: https://www.samhsa.gov/data/sites/default/files/reports/rpt57241/Virginia.pdf
+    format: pdf
+    observations: "2025"
+    access: Public; PDF extraction required
+    enabled: true
+    notes: State-reported public mental health system performance, not population prevalence.
+  - id: samhsa_teds_2024
+    agency: SAMHSA
+    dataset: 2024 TEDS Annual Report
+    kind: treatment_episodes
+    official_page: https://www.samhsa.gov/data/report/treatment-episode-data-set-teds-2024-admissions-and-discharges-substance-use-treatment
+    artifact_url: https://www.samhsa.gov/data/sites/default/files/reports/rpt57179/2024-teds-annual-report.pdf
+    format: pdf
+    observations: "2024"
+    access: Public; PDF extraction required
+    enabled: true
+  - id: samhsa_nsumhss_2025
+    agency: SAMHSA
+    dataset: 2025 N-SUMHSS Detailed Tables
+    kind: facility_services
+    official_page: https://www.samhsa.gov/data/report/2025-n-sumhss-detailed-tables
+    artifact_url: https://www.samhsa.gov/data/sites/default/files/reports/rpt57424/2025_N-SUMHSS_Annual_Detailed_Tables.pdf
+    format: pdf
+    observations: "2025"
+    access: Public; PDF extraction required
+    enabled: true

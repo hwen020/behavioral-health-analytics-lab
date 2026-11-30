@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Behavioral Health Analytics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4f2a8a7c-65ed-4a11-a08e-40eaaf2e8d6d"
+  }
+}

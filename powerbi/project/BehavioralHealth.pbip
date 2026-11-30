@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "artifacts": [
+    { "report": { "path": "BehavioralHealth.Report" } }
+  ],
+  "settings": {
+    "enableAutoRecovery": true
+  }
+}

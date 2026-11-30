@@ -1,0 +1,12 @@
+{
+  "row_counts": {
+    "dim_geography": 52,
+    "dim_measure": 15,
+    "fact_state_prevalence": 0,
+    "fact_facility_services": 1411,
+    "fact_ipf_quality": 21165,
+    "fact_state_quality": 728,
+    "fact_data_quality": 6
+  },
+  "warehouse": "D:\\prj\\behavioral-health-analytics-lab\\data\\warehouse\\behavioral_health.duckdb"
+}

@@ -1,0 +1,3 @@
+timestamp_utc,stage,operation,error,retry_count,resolution
+2026-11-30T19:40:00Z,validation,unit test collection,httpx and pydantic were unavailable in reused interpreter,1,Installed manifest dependencies into ignored project-local .deps
+2026-11-30T19:41:00Z,discovery,official source page check,SAMHSA pages returned 403 and DBHDS page returned 404,0,Recorded as source-access evidence; artifact discovery continues

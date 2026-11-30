@@ -1,0 +1,729 @@
+state,measure_id,measure_label,estimate,unit,direction,observation_period,source_agency,source_id,national_estimate
+AK,HBIPS-2,Hours of physical-restraint use,0.12,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+AL,HBIPS-2,Hours of physical-restraint use,0.06,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+AR,HBIPS-2,Hours of physical-restraint use,0.15,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+AZ,HBIPS-2,Hours of physical-restraint use,0.19,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+CA,HBIPS-2,Hours of physical-restraint use,0.51,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+CO,HBIPS-2,Hours of physical-restraint use,0.28,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+CT,HBIPS-2,Hours of physical-restraint use,0.81,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+DC,HBIPS-2,Hours of physical-restraint use,0.17,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+DE,HBIPS-2,Hours of physical-restraint use,0.03,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+FL,HBIPS-2,Hours of physical-restraint use,0.1,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+GA,HBIPS-2,Hours of physical-restraint use,0.31,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+HI,HBIPS-2,Hours of physical-restraint use,0.0,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+IA,HBIPS-2,Hours of physical-restraint use,0.84,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+ID,HBIPS-2,Hours of physical-restraint use,0.2,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+IL,HBIPS-2,Hours of physical-restraint use,0.21,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+IN,HBIPS-2,Hours of physical-restraint use,0.49,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+KS,HBIPS-2,Hours of physical-restraint use,0.21,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+KY,HBIPS-2,Hours of physical-restraint use,0.36,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+LA,HBIPS-2,Hours of physical-restraint use,0.09,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+MA,HBIPS-2,Hours of physical-restraint use,0.24,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+MD,HBIPS-2,Hours of physical-restraint use,0.29,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+ME,HBIPS-2,Hours of physical-restraint use,0.44,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+MI,HBIPS-2,Hours of physical-restraint use,0.56,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+MN,HBIPS-2,Hours of physical-restraint use,1.2,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+MO,HBIPS-2,Hours of physical-restraint use,0.32,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+MS,HBIPS-2,Hours of physical-restraint use,0.24,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+MT,HBIPS-2,Hours of physical-restraint use,0.48,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+NC,HBIPS-2,Hours of physical-restraint use,0.14,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+ND,HBIPS-2,Hours of physical-restraint use,0.64,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+NE,HBIPS-2,Hours of physical-restraint use,0.06,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+NH,HBIPS-2,Hours of physical-restraint use,0.65,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+NJ,HBIPS-2,Hours of physical-restraint use,0.38,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+NM,HBIPS-2,Hours of physical-restraint use,0.12,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+NV,HBIPS-2,Hours of physical-restraint use,0.09,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+NY,HBIPS-2,Hours of physical-restraint use,0.2,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+OH,HBIPS-2,Hours of physical-restraint use,0.14,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+OK,HBIPS-2,Hours of physical-restraint use,0.06,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+OR,HBIPS-2,Hours of physical-restraint use,0.32,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+PA,HBIPS-2,Hours of physical-restraint use,0.13,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+PR,HBIPS-2,Hours of physical-restraint use,0.13,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+RI,HBIPS-2,Hours of physical-restraint use,0.4,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+SC,HBIPS-2,Hours of physical-restraint use,0.06,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+SD,HBIPS-2,Hours of physical-restraint use,0.25,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+TN,HBIPS-2,Hours of physical-restraint use,0.33,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+TX,HBIPS-2,Hours of physical-restraint use,0.08,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+UT,HBIPS-2,Hours of physical-restraint use,2.46,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+VA,HBIPS-2,Hours of physical-restraint use,0.65,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+VT,HBIPS-2,Hours of physical-restraint use,0.64,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+WA,HBIPS-2,Hours of physical-restraint use,0.89,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+WI,HBIPS-2,Hours of physical-restraint use,0.51,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+WV,HBIPS-2,Hours of physical-restraint use,0.18,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+WY,HBIPS-2,Hours of physical-restraint use,0.08,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.29
+AK,HBIPS-3,Hours of seclusion use,0.34,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+AL,HBIPS-3,Hours of seclusion use,0.29,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+AR,HBIPS-3,Hours of seclusion use,0.07,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+AZ,HBIPS-3,Hours of seclusion use,0.09,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+CA,HBIPS-3,Hours of seclusion use,0.41,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+CO,HBIPS-3,Hours of seclusion use,0.17,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+CT,HBIPS-3,Hours of seclusion use,0.38,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+DC,HBIPS-3,Hours of seclusion use,0.12,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+DE,HBIPS-3,Hours of seclusion use,0.03,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+FL,HBIPS-3,Hours of seclusion use,0.08,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+GA,HBIPS-3,Hours of seclusion use,0.08,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+HI,HBIPS-3,Hours of seclusion use,0.01,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+IA,HBIPS-3,Hours of seclusion use,0.57,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+ID,HBIPS-3,Hours of seclusion use,0.2,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+IL,HBIPS-3,Hours of seclusion use,0.08,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+IN,HBIPS-3,Hours of seclusion use,0.44,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+KS,HBIPS-3,Hours of seclusion use,0.18,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+KY,HBIPS-3,Hours of seclusion use,0.14,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+LA,HBIPS-3,Hours of seclusion use,0.18,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+MA,HBIPS-3,Hours of seclusion use,0.09,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+MD,HBIPS-3,Hours of seclusion use,0.32,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+ME,HBIPS-3,Hours of seclusion use,1.11,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+MI,HBIPS-3,Hours of seclusion use,0.13,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+MN,HBIPS-3,Hours of seclusion use,2.35,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+MO,HBIPS-3,Hours of seclusion use,0.13,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+MS,HBIPS-3,Hours of seclusion use,0.21,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+MT,HBIPS-3,Hours of seclusion use,1.52,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+NC,HBIPS-3,Hours of seclusion use,0.21,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+ND,HBIPS-3,Hours of seclusion use,1.34,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+NE,HBIPS-3,Hours of seclusion use,0.01,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+NH,HBIPS-3,Hours of seclusion use,2.54,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+NJ,HBIPS-3,Hours of seclusion use,0.1,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+NM,HBIPS-3,Hours of seclusion use,0.14,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+NV,HBIPS-3,Hours of seclusion use,0.21,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+NY,HBIPS-3,Hours of seclusion use,0.15,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+OH,HBIPS-3,Hours of seclusion use,0.21,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+OK,HBIPS-3,Hours of seclusion use,0.15,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+OR,HBIPS-3,Hours of seclusion use,11.08,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+PA,HBIPS-3,Hours of seclusion use,0.07,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+PR,HBIPS-3,Hours of seclusion use,0.03,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+RI,HBIPS-3,Hours of seclusion use,0.15,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+SC,HBIPS-3,Hours of seclusion use,0.18,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+SD,HBIPS-3,Hours of seclusion use,0.27,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+TN,HBIPS-3,Hours of seclusion use,0.21,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+TX,HBIPS-3,Hours of seclusion use,0.16,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+UT,HBIPS-3,Hours of seclusion use,0.49,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+VA,HBIPS-3,Hours of seclusion use,0.68,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+VT,HBIPS-3,Hours of seclusion use,0.33,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+WA,HBIPS-3,Hours of seclusion use,3.91,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+WI,HBIPS-3,Hours of seclusion use,0.95,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+WV,HBIPS-3,Hours of seclusion use,0.06,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+WY,HBIPS-3,Hours of seclusion use,0.1,"rate per 1,000 patient-hours",lower,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,0.36
+AK,SMD,Screening for metabolic disorders,89.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+AL,SMD,Screening for metabolic disorders,84.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+AR,SMD,Screening for metabolic disorders,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+AZ,SMD,Screening for metabolic disorders,83.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+CA,SMD,Screening for metabolic disorders,84.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+CO,SMD,Screening for metabolic disorders,74.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+CT,SMD,Screening for metabolic disorders,83.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+DC,SMD,Screening for metabolic disorders,77.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+DE,SMD,Screening for metabolic disorders,84.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+FL,SMD,Screening for metabolic disorders,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+GA,SMD,Screening for metabolic disorders,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+HI,SMD,Screening for metabolic disorders,21.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+IA,SMD,Screening for metabolic disorders,89.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+ID,SMD,Screening for metabolic disorders,92.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+IL,SMD,Screening for metabolic disorders,85.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+IN,SMD,Screening for metabolic disorders,66.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+KS,SMD,Screening for metabolic disorders,77.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+KY,SMD,Screening for metabolic disorders,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+LA,SMD,Screening for metabolic disorders,86.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+MA,SMD,Screening for metabolic disorders,76.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+MD,SMD,Screening for metabolic disorders,17.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+ME,SMD,Screening for metabolic disorders,89.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+MI,SMD,Screening for metabolic disorders,81.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+MN,SMD,Screening for metabolic disorders,87.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+MO,SMD,Screening for metabolic disorders,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+MS,SMD,Screening for metabolic disorders,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+MT,SMD,Screening for metabolic disorders,96.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+NC,SMD,Screening for metabolic disorders,87.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+ND,SMD,Screening for metabolic disorders,72.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+NE,SMD,Screening for metabolic disorders,98.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+NH,SMD,Screening for metabolic disorders,93.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+NJ,SMD,Screening for metabolic disorders,93.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+NM,SMD,Screening for metabolic disorders,93.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+NV,SMD,Screening for metabolic disorders,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+NY,SMD,Screening for metabolic disorders,83.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+OH,SMD,Screening for metabolic disorders,79.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+OK,SMD,Screening for metabolic disorders,83.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+OR,SMD,Screening for metabolic disorders,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+PA,SMD,Screening for metabolic disorders,85.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+PR,SMD,Screening for metabolic disorders,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+RI,SMD,Screening for metabolic disorders,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+SC,SMD,Screening for metabolic disorders,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+SD,SMD,Screening for metabolic disorders,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+TN,SMD,Screening for metabolic disorders,83.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+TX,SMD,Screening for metabolic disorders,81.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+UT,SMD,Screening for metabolic disorders,91.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+VA,SMD,Screening for metabolic disorders,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+VT,SMD,Screening for metabolic disorders,26.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+WA,SMD,Screening for metabolic disorders,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+WI,SMD,Screening for metabolic disorders,62.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+WV,SMD,Screening for metabolic disorders,94.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+WY,SMD,Screening for metabolic disorders,89.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,81.0
+AK,SUB-2,Alcohol brief intervention provided or offered,50.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+AL,SUB-2,Alcohol brief intervention provided or offered,79.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+AR,SUB-2,Alcohol brief intervention provided or offered,33.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+AZ,SUB-2,Alcohol brief intervention provided or offered,68.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+CA,SUB-2,Alcohol brief intervention provided or offered,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+CO,SUB-2,Alcohol brief intervention provided or offered,74.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+CT,SUB-2,Alcohol brief intervention provided or offered,73.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+DC,SUB-2,Alcohol brief intervention provided or offered,40.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+DE,SUB-2,Alcohol brief intervention provided or offered,80.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+FL,SUB-2,Alcohol brief intervention provided or offered,56.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+GA,SUB-2,Alcohol brief intervention provided or offered,69.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+HI,SUB-2,Alcohol brief intervention provided or offered,25.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+IA,SUB-2,Alcohol brief intervention provided or offered,57.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+ID,SUB-2,Alcohol brief intervention provided or offered,86.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+IL,SUB-2,Alcohol brief intervention provided or offered,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+IN,SUB-2,Alcohol brief intervention provided or offered,54.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+KS,SUB-2,Alcohol brief intervention provided or offered,44.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+KY,SUB-2,Alcohol brief intervention provided or offered,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+LA,SUB-2,Alcohol brief intervention provided or offered,62.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+MA,SUB-2,Alcohol brief intervention provided or offered,57.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+MD,SUB-2,Alcohol brief intervention provided or offered,65.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+ME,SUB-2,Alcohol brief intervention provided or offered,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+MI,SUB-2,Alcohol brief intervention provided or offered,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+MN,SUB-2,Alcohol brief intervention provided or offered,51.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+MO,SUB-2,Alcohol brief intervention provided or offered,48.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+MS,SUB-2,Alcohol brief intervention provided or offered,59.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+MT,SUB-2,Alcohol brief intervention provided or offered,,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+NC,SUB-2,Alcohol brief intervention provided or offered,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+ND,SUB-2,Alcohol brief intervention provided or offered,56.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+NE,SUB-2,Alcohol brief intervention provided or offered,68.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+NH,SUB-2,Alcohol brief intervention provided or offered,44.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+NJ,SUB-2,Alcohol brief intervention provided or offered,72.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+NM,SUB-2,Alcohol brief intervention provided or offered,82.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+NV,SUB-2,Alcohol brief intervention provided or offered,48.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+NY,SUB-2,Alcohol brief intervention provided or offered,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+OH,SUB-2,Alcohol brief intervention provided or offered,69.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+OK,SUB-2,Alcohol brief intervention provided or offered,37.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+OR,SUB-2,Alcohol brief intervention provided or offered,27.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+PA,SUB-2,Alcohol brief intervention provided or offered,56.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+PR,SUB-2,Alcohol brief intervention provided or offered,17.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+RI,SUB-2,Alcohol brief intervention provided or offered,96.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+SC,SUB-2,Alcohol brief intervention provided or offered,65.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+SD,SUB-2,Alcohol brief intervention provided or offered,57.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+TN,SUB-2,Alcohol brief intervention provided or offered,55.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+TX,SUB-2,Alcohol brief intervention provided or offered,69.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+UT,SUB-2,Alcohol brief intervention provided or offered,72.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+VA,SUB-2,Alcohol brief intervention provided or offered,63.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+VT,SUB-2,Alcohol brief intervention provided or offered,71.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+WA,SUB-2,Alcohol brief intervention provided or offered,46.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+WI,SUB-2,Alcohol brief intervention provided or offered,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+WV,SUB-2,Alcohol brief intervention provided or offered,84.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+WY,SUB-2,Alcohol brief intervention provided or offered,83.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,60.0
+AK,SUB-2a,Alcohol brief intervention alternative,33.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+AL,SUB-2a,Alcohol brief intervention alternative,85.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+AR,SUB-2a,Alcohol brief intervention alternative,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+AZ,SUB-2a,Alcohol brief intervention alternative,74.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+CA,SUB-2a,Alcohol brief intervention alternative,76.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+CO,SUB-2a,Alcohol brief intervention alternative,71.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+CT,SUB-2a,Alcohol brief intervention alternative,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+DC,SUB-2a,Alcohol brief intervention alternative,67.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+DE,SUB-2a,Alcohol brief intervention alternative,87.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+FL,SUB-2a,Alcohol brief intervention alternative,79.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+GA,SUB-2a,Alcohol brief intervention alternative,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+HI,SUB-2a,Alcohol brief intervention alternative,70.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+IA,SUB-2a,Alcohol brief intervention alternative,48.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+ID,SUB-2a,Alcohol brief intervention alternative,89.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+IL,SUB-2a,Alcohol brief intervention alternative,79.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+IN,SUB-2a,Alcohol brief intervention alternative,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+KS,SUB-2a,Alcohol brief intervention alternative,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+KY,SUB-2a,Alcohol brief intervention alternative,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+LA,SUB-2a,Alcohol brief intervention alternative,82.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+MA,SUB-2a,Alcohol brief intervention alternative,56.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+MD,SUB-2a,Alcohol brief intervention alternative,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+ME,SUB-2a,Alcohol brief intervention alternative,82.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+MI,SUB-2a,Alcohol brief intervention alternative,68.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+MN,SUB-2a,Alcohol brief intervention alternative,65.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+MO,SUB-2a,Alcohol brief intervention alternative,70.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+MS,SUB-2a,Alcohol brief intervention alternative,87.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+MT,SUB-2a,Alcohol brief intervention alternative,,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+NC,SUB-2a,Alcohol brief intervention alternative,81.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+ND,SUB-2a,Alcohol brief intervention alternative,56.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+NE,SUB-2a,Alcohol brief intervention alternative,84.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+NH,SUB-2a,Alcohol brief intervention alternative,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+NJ,SUB-2a,Alcohol brief intervention alternative,87.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+NM,SUB-2a,Alcohol brief intervention alternative,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+NV,SUB-2a,Alcohol brief intervention alternative,82.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+NY,SUB-2a,Alcohol brief intervention alternative,76.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+OH,SUB-2a,Alcohol brief intervention alternative,77.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+OK,SUB-2a,Alcohol brief intervention alternative,86.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+OR,SUB-2a,Alcohol brief intervention alternative,62.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+PA,SUB-2a,Alcohol brief intervention alternative,54.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+PR,SUB-2a,Alcohol brief intervention alternative,99.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+RI,SUB-2a,Alcohol brief intervention alternative,93.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+SC,SUB-2a,Alcohol brief intervention alternative,83.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+SD,SUB-2a,Alcohol brief intervention alternative,52.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+TN,SUB-2a,Alcohol brief intervention alternative,70.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+TX,SUB-2a,Alcohol brief intervention alternative,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+UT,SUB-2a,Alcohol brief intervention alternative,86.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+VA,SUB-2a,Alcohol brief intervention alternative,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+VT,SUB-2a,Alcohol brief intervention alternative,54.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+WA,SUB-2a,Alcohol brief intervention alternative,68.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+WI,SUB-2a,Alcohol brief intervention alternative,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+WV,SUB-2a,Alcohol brief intervention alternative,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+WY,SUB-2a,Alcohol brief intervention alternative,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,76.0
+AK,SUB-3,Substance-use treatment provided or offered at discharge,77.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+AL,SUB-3,Substance-use treatment provided or offered at discharge,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+AR,SUB-3,Substance-use treatment provided or offered at discharge,70.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+AZ,SUB-3,Substance-use treatment provided or offered at discharge,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+CA,SUB-3,Substance-use treatment provided or offered at discharge,67.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+CO,SUB-3,Substance-use treatment provided or offered at discharge,80.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+CT,SUB-3,Substance-use treatment provided or offered at discharge,83.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+DC,SUB-3,Substance-use treatment provided or offered at discharge,80.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+DE,SUB-3,Substance-use treatment provided or offered at discharge,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+FL,SUB-3,Substance-use treatment provided or offered at discharge,73.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+GA,SUB-3,Substance-use treatment provided or offered at discharge,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+HI,SUB-3,Substance-use treatment provided or offered at discharge,69.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+IA,SUB-3,Substance-use treatment provided or offered at discharge,66.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+ID,SUB-3,Substance-use treatment provided or offered at discharge,88.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+IL,SUB-3,Substance-use treatment provided or offered at discharge,72.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+IN,SUB-3,Substance-use treatment provided or offered at discharge,65.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+KS,SUB-3,Substance-use treatment provided or offered at discharge,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+KY,SUB-3,Substance-use treatment provided or offered at discharge,85.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+LA,SUB-3,Substance-use treatment provided or offered at discharge,67.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+MA,SUB-3,Substance-use treatment provided or offered at discharge,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+MD,SUB-3,Substance-use treatment provided or offered at discharge,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+ME,SUB-3,Substance-use treatment provided or offered at discharge,73.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+MI,SUB-3,Substance-use treatment provided or offered at discharge,73.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+MN,SUB-3,Substance-use treatment provided or offered at discharge,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+MO,SUB-3,Substance-use treatment provided or offered at discharge,56.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+MS,SUB-3,Substance-use treatment provided or offered at discharge,66.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+MT,SUB-3,Substance-use treatment provided or offered at discharge,,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+NC,SUB-3,Substance-use treatment provided or offered at discharge,80.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+ND,SUB-3,Substance-use treatment provided or offered at discharge,74.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+NE,SUB-3,Substance-use treatment provided or offered at discharge,90.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+NH,SUB-3,Substance-use treatment provided or offered at discharge,57.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+NJ,SUB-3,Substance-use treatment provided or offered at discharge,89.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+NM,SUB-3,Substance-use treatment provided or offered at discharge,73.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+NV,SUB-3,Substance-use treatment provided or offered at discharge,71.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+NY,SUB-3,Substance-use treatment provided or offered at discharge,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+OH,SUB-3,Substance-use treatment provided or offered at discharge,70.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+OK,SUB-3,Substance-use treatment provided or offered at discharge,46.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+OR,SUB-3,Substance-use treatment provided or offered at discharge,61.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+PA,SUB-3,Substance-use treatment provided or offered at discharge,73.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+PR,SUB-3,Substance-use treatment provided or offered at discharge,77.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+RI,SUB-3,Substance-use treatment provided or offered at discharge,93.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+SC,SUB-3,Substance-use treatment provided or offered at discharge,72.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+SD,SUB-3,Substance-use treatment provided or offered at discharge,27.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+TN,SUB-3,Substance-use treatment provided or offered at discharge,66.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+TX,SUB-3,Substance-use treatment provided or offered at discharge,73.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+UT,SUB-3,Substance-use treatment provided or offered at discharge,82.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+VA,SUB-3,Substance-use treatment provided or offered at discharge,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+VT,SUB-3,Substance-use treatment provided or offered at discharge,91.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+WA,SUB-3,Substance-use treatment provided or offered at discharge,59.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+WI,SUB-3,Substance-use treatment provided or offered at discharge,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+WV,SUB-3,Substance-use treatment provided or offered at discharge,84.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+WY,SUB-3,Substance-use treatment provided or offered at discharge,73.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,72.0
+AK,SUB-3a,Substance-use treatment at discharge alternative,63.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+AL,SUB-3a,Substance-use treatment at discharge alternative,72.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+AR,SUB-3a,Substance-use treatment at discharge alternative,47.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+AZ,SUB-3a,Substance-use treatment at discharge alternative,56.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+CA,SUB-3a,Substance-use treatment at discharge alternative,56.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+CO,SUB-3a,Substance-use treatment at discharge alternative,67.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+CT,SUB-3a,Substance-use treatment at discharge alternative,76.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+DC,SUB-3a,Substance-use treatment at discharge alternative,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+DE,SUB-3a,Substance-use treatment at discharge alternative,71.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+FL,SUB-3a,Substance-use treatment at discharge alternative,66.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+GA,SUB-3a,Substance-use treatment at discharge alternative,51.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+HI,SUB-3a,Substance-use treatment at discharge alternative,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+IA,SUB-3a,Substance-use treatment at discharge alternative,47.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+ID,SUB-3a,Substance-use treatment at discharge alternative,70.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+IL,SUB-3a,Substance-use treatment at discharge alternative,53.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+IN,SUB-3a,Substance-use treatment at discharge alternative,56.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+KS,SUB-3a,Substance-use treatment at discharge alternative,49.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+KY,SUB-3a,Substance-use treatment at discharge alternative,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+LA,SUB-3a,Substance-use treatment at discharge alternative,55.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+MA,SUB-3a,Substance-use treatment at discharge alternative,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+MD,SUB-3a,Substance-use treatment at discharge alternative,51.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+ME,SUB-3a,Substance-use treatment at discharge alternative,63.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+MI,SUB-3a,Substance-use treatment at discharge alternative,46.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+MN,SUB-3a,Substance-use treatment at discharge alternative,48.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+MO,SUB-3a,Substance-use treatment at discharge alternative,51.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+MS,SUB-3a,Substance-use treatment at discharge alternative,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+MT,SUB-3a,Substance-use treatment at discharge alternative,,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+NC,SUB-3a,Substance-use treatment at discharge alternative,72.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+ND,SUB-3a,Substance-use treatment at discharge alternative,38.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+NE,SUB-3a,Substance-use treatment at discharge alternative,86.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+NH,SUB-3a,Substance-use treatment at discharge alternative,44.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+NJ,SUB-3a,Substance-use treatment at discharge alternative,82.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+NM,SUB-3a,Substance-use treatment at discharge alternative,62.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+NV,SUB-3a,Substance-use treatment at discharge alternative,65.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+NY,SUB-3a,Substance-use treatment at discharge alternative,57.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+OH,SUB-3a,Substance-use treatment at discharge alternative,55.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+OK,SUB-3a,Substance-use treatment at discharge alternative,39.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+OR,SUB-3a,Substance-use treatment at discharge alternative,49.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+PA,SUB-3a,Substance-use treatment at discharge alternative,55.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+PR,SUB-3a,Substance-use treatment at discharge alternative,77.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+RI,SUB-3a,Substance-use treatment at discharge alternative,79.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+SC,SUB-3a,Substance-use treatment at discharge alternative,65.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+SD,SUB-3a,Substance-use treatment at discharge alternative,21.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+TN,SUB-3a,Substance-use treatment at discharge alternative,47.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+TX,SUB-3a,Substance-use treatment at discharge alternative,55.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+UT,SUB-3a,Substance-use treatment at discharge alternative,76.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+VA,SUB-3a,Substance-use treatment at discharge alternative,73.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+VT,SUB-3a,Substance-use treatment at discharge alternative,91.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+WA,SUB-3a,Substance-use treatment at discharge alternative,41.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+WI,SUB-3a,Substance-use treatment at discharge alternative,53.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+WV,SUB-3a,Substance-use treatment at discharge alternative,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+WY,SUB-3a,Substance-use treatment at discharge alternative,68.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,59.0
+AK,TOB-3,Tobacco treatment provided or offered at discharge,68.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+AL,TOB-3,Tobacco treatment provided or offered at discharge,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+AR,TOB-3,Tobacco treatment provided or offered at discharge,57.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+AZ,TOB-3,Tobacco treatment provided or offered at discharge,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+CA,TOB-3,Tobacco treatment provided or offered at discharge,52.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+CO,TOB-3,Tobacco treatment provided or offered at discharge,62.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+CT,TOB-3,Tobacco treatment provided or offered at discharge,50.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+DC,TOB-3,Tobacco treatment provided or offered at discharge,62.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+DE,TOB-3,Tobacco treatment provided or offered at discharge,53.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+FL,TOB-3,Tobacco treatment provided or offered at discharge,55.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+GA,TOB-3,Tobacco treatment provided or offered at discharge,59.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+HI,TOB-3,Tobacco treatment provided or offered at discharge,14.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+IA,TOB-3,Tobacco treatment provided or offered at discharge,43.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+ID,TOB-3,Tobacco treatment provided or offered at discharge,87.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+IL,TOB-3,Tobacco treatment provided or offered at discharge,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+IN,TOB-3,Tobacco treatment provided or offered at discharge,45.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+KS,TOB-3,Tobacco treatment provided or offered at discharge,37.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+KY,TOB-3,Tobacco treatment provided or offered at discharge,67.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+LA,TOB-3,Tobacco treatment provided or offered at discharge,61.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+MA,TOB-3,Tobacco treatment provided or offered at discharge,49.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+MD,TOB-3,Tobacco treatment provided or offered at discharge,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+ME,TOB-3,Tobacco treatment provided or offered at discharge,54.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+MI,TOB-3,Tobacco treatment provided or offered at discharge,63.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+MN,TOB-3,Tobacco treatment provided or offered at discharge,35.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+MO,TOB-3,Tobacco treatment provided or offered at discharge,49.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+MS,TOB-3,Tobacco treatment provided or offered at discharge,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+MT,TOB-3,Tobacco treatment provided or offered at discharge,,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+NC,TOB-3,Tobacco treatment provided or offered at discharge,59.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+ND,TOB-3,Tobacco treatment provided or offered at discharge,48.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+NE,TOB-3,Tobacco treatment provided or offered at discharge,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+NH,TOB-3,Tobacco treatment provided or offered at discharge,46.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+NJ,TOB-3,Tobacco treatment provided or offered at discharge,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+NM,TOB-3,Tobacco treatment provided or offered at discharge,80.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+NV,TOB-3,Tobacco treatment provided or offered at discharge,55.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+NY,TOB-3,Tobacco treatment provided or offered at discharge,48.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+OH,TOB-3,Tobacco treatment provided or offered at discharge,61.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+OK,TOB-3,Tobacco treatment provided or offered at discharge,45.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+OR,TOB-3,Tobacco treatment provided or offered at discharge,41.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+PA,TOB-3,Tobacco treatment provided or offered at discharge,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+PR,TOB-3,Tobacco treatment provided or offered at discharge,39.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+RI,TOB-3,Tobacco treatment provided or offered at discharge,66.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+SC,TOB-3,Tobacco treatment provided or offered at discharge,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+SD,TOB-3,Tobacco treatment provided or offered at discharge,87.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+TN,TOB-3,Tobacco treatment provided or offered at discharge,55.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+TX,TOB-3,Tobacco treatment provided or offered at discharge,71.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+UT,TOB-3,Tobacco treatment provided or offered at discharge,62.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+VA,TOB-3,Tobacco treatment provided or offered at discharge,43.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+VT,TOB-3,Tobacco treatment provided or offered at discharge,28.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+WA,TOB-3,Tobacco treatment provided or offered at discharge,36.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+WI,TOB-3,Tobacco treatment provided or offered at discharge,35.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+WV,TOB-3,Tobacco treatment provided or offered at discharge,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+WY,TOB-3,Tobacco treatment provided or offered at discharge,84.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,57.0
+AK,TOB-3a,Tobacco treatment at discharge alternative,1.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+AL,TOB-3a,Tobacco treatment at discharge alternative,37.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+AR,TOB-3a,Tobacco treatment at discharge alternative,8.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+AZ,TOB-3a,Tobacco treatment at discharge alternative,12.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+CA,TOB-3a,Tobacco treatment at discharge alternative,18.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+CO,TOB-3a,Tobacco treatment at discharge alternative,14.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+CT,TOB-3a,Tobacco treatment at discharge alternative,24.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+DC,TOB-3a,Tobacco treatment at discharge alternative,10.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+DE,TOB-3a,Tobacco treatment at discharge alternative,1.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+FL,TOB-3a,Tobacco treatment at discharge alternative,22.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+GA,TOB-3a,Tobacco treatment at discharge alternative,21.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+HI,TOB-3a,Tobacco treatment at discharge alternative,11.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+IA,TOB-3a,Tobacco treatment at discharge alternative,7.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+ID,TOB-3a,Tobacco treatment at discharge alternative,28.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+IL,TOB-3a,Tobacco treatment at discharge alternative,23.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+IN,TOB-3a,Tobacco treatment at discharge alternative,18.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+KS,TOB-3a,Tobacco treatment at discharge alternative,1.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+KY,TOB-3a,Tobacco treatment at discharge alternative,14.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+LA,TOB-3a,Tobacco treatment at discharge alternative,18.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+MA,TOB-3a,Tobacco treatment at discharge alternative,7.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+MD,TOB-3a,Tobacco treatment at discharge alternative,3.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+ME,TOB-3a,Tobacco treatment at discharge alternative,18.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+MI,TOB-3a,Tobacco treatment at discharge alternative,24.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+MN,TOB-3a,Tobacco treatment at discharge alternative,5.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+MO,TOB-3a,Tobacco treatment at discharge alternative,13.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+MS,TOB-3a,Tobacco treatment at discharge alternative,11.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+MT,TOB-3a,Tobacco treatment at discharge alternative,,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+NC,TOB-3a,Tobacco treatment at discharge alternative,21.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+ND,TOB-3a,Tobacco treatment at discharge alternative,7.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+NE,TOB-3a,Tobacco treatment at discharge alternative,23.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+NH,TOB-3a,Tobacco treatment at discharge alternative,15.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+NJ,TOB-3a,Tobacco treatment at discharge alternative,31.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+NM,TOB-3a,Tobacco treatment at discharge alternative,40.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+NV,TOB-3a,Tobacco treatment at discharge alternative,10.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+NY,TOB-3a,Tobacco treatment at discharge alternative,20.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+OH,TOB-3a,Tobacco treatment at discharge alternative,13.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+OK,TOB-3a,Tobacco treatment at discharge alternative,9.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+OR,TOB-3a,Tobacco treatment at discharge alternative,8.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+PA,TOB-3a,Tobacco treatment at discharge alternative,13.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+PR,TOB-3a,Tobacco treatment at discharge alternative,33.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+RI,TOB-3a,Tobacco treatment at discharge alternative,5.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+SC,TOB-3a,Tobacco treatment at discharge alternative,18.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+SD,TOB-3a,Tobacco treatment at discharge alternative,1.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+TN,TOB-3a,Tobacco treatment at discharge alternative,8.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+TX,TOB-3a,Tobacco treatment at discharge alternative,21.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+UT,TOB-3a,Tobacco treatment at discharge alternative,29.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+VA,TOB-3a,Tobacco treatment at discharge alternative,27.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+VT,TOB-3a,Tobacco treatment at discharge alternative,2.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+WA,TOB-3a,Tobacco treatment at discharge alternative,5.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+WI,TOB-3a,Tobacco treatment at discharge alternative,6.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+WV,TOB-3a,Tobacco treatment at discharge alternative,17.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+WY,TOB-3a,Tobacco treatment at discharge alternative,16.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,17.0
+AK,TR-1,Transition record with specified elements,37.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+AL,TR-1,Transition record with specified elements,77.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+AR,TR-1,Transition record with specified elements,76.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+AZ,TR-1,Transition record with specified elements,70.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+CA,TR-1,Transition record with specified elements,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+CO,TR-1,Transition record with specified elements,70.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+CT,TR-1,Transition record with specified elements,41.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+DC,TR-1,Transition record with specified elements,54.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+DE,TR-1,Transition record with specified elements,57.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+FL,TR-1,Transition record with specified elements,54.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+GA,TR-1,Transition record with specified elements,66.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+HI,TR-1,Transition record with specified elements,26.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+IA,TR-1,Transition record with specified elements,68.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+ID,TR-1,Transition record with specified elements,77.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+IL,TR-1,Transition record with specified elements,61.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+IN,TR-1,Transition record with specified elements,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+KS,TR-1,Transition record with specified elements,55.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+KY,TR-1,Transition record with specified elements,81.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+LA,TR-1,Transition record with specified elements,77.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+MA,TR-1,Transition record with specified elements,67.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+MD,TR-1,Transition record with specified elements,59.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+ME,TR-1,Transition record with specified elements,61.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+MI,TR-1,Transition record with specified elements,54.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+MN,TR-1,Transition record with specified elements,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+MO,TR-1,Transition record with specified elements,59.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+MS,TR-1,Transition record with specified elements,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+MT,TR-1,Transition record with specified elements,95.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+NC,TR-1,Transition record with specified elements,48.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+ND,TR-1,Transition record with specified elements,53.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+NE,TR-1,Transition record with specified elements,82.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+NH,TR-1,Transition record with specified elements,52.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+NJ,TR-1,Transition record with specified elements,73.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+NM,TR-1,Transition record with specified elements,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+NV,TR-1,Transition record with specified elements,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+NY,TR-1,Transition record with specified elements,69.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+OH,TR-1,Transition record with specified elements,64.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+OK,TR-1,Transition record with specified elements,75.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+OR,TR-1,Transition record with specified elements,26.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+PA,TR-1,Transition record with specified elements,63.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+PR,TR-1,Transition record with specified elements,57.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+RI,TR-1,Transition record with specified elements,79.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+SC,TR-1,Transition record with specified elements,60.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+SD,TR-1,Transition record with specified elements,58.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+TN,TR-1,Transition record with specified elements,62.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+TX,TR-1,Transition record with specified elements,74.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+UT,TR-1,Transition record with specified elements,74.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+VA,TR-1,Transition record with specified elements,40.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+VT,TR-1,Transition record with specified elements,78.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+WA,TR-1,Transition record with specified elements,47.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+WI,TR-1,Transition record with specified elements,44.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+WV,TR-1,Transition record with specified elements,77.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+WY,TR-1,Transition record with specified elements,80.0,percent,higher,01/01/2024/12/31/2024,CMS,cms-ipfqr-2026-11-12,63.0
+AK,FAPH-30,Follow-up care within 30 days after discharge,50.0,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+AL,FAPH-30,Follow-up care within 30 days after discharge,56.3,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+AR,FAPH-30,Follow-up care within 30 days after discharge,58.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+AZ,FAPH-30,Follow-up care within 30 days after discharge,69.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+CA,FAPH-30,Follow-up care within 30 days after discharge,52.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+CO,FAPH-30,Follow-up care within 30 days after discharge,61.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+CT,FAPH-30,Follow-up care within 30 days after discharge,67.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+DC,FAPH-30,Follow-up care within 30 days after discharge,71.0,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+DE,FAPH-30,Follow-up care within 30 days after discharge,55.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+FL,FAPH-30,Follow-up care within 30 days after discharge,54.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+GA,FAPH-30,Follow-up care within 30 days after discharge,54.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+HI,FAPH-30,Follow-up care within 30 days after discharge,82.8,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+IA,FAPH-30,Follow-up care within 30 days after discharge,72.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+ID,FAPH-30,Follow-up care within 30 days after discharge,64.0,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+IL,FAPH-30,Follow-up care within 30 days after discharge,59.1,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+IN,FAPH-30,Follow-up care within 30 days after discharge,61.8,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+KS,FAPH-30,Follow-up care within 30 days after discharge,66.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+KY,FAPH-30,Follow-up care within 30 days after discharge,56.8,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+LA,FAPH-30,Follow-up care within 30 days after discharge,49.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+MA,FAPH-30,Follow-up care within 30 days after discharge,72.3,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+MD,FAPH-30,Follow-up care within 30 days after discharge,70.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+ME,FAPH-30,Follow-up care within 30 days after discharge,70.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+MI,FAPH-30,Follow-up care within 30 days after discharge,65.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+MN,FAPH-30,Follow-up care within 30 days after discharge,77.3,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+MO,FAPH-30,Follow-up care within 30 days after discharge,58.0,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+MS,FAPH-30,Follow-up care within 30 days after discharge,50.1,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+MT,FAPH-30,Follow-up care within 30 days after discharge,,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+NC,FAPH-30,Follow-up care within 30 days after discharge,56.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+ND,FAPH-30,Follow-up care within 30 days after discharge,68.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+NE,FAPH-30,Follow-up care within 30 days after discharge,69.1,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+NH,FAPH-30,Follow-up care within 30 days after discharge,81.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+NJ,FAPH-30,Follow-up care within 30 days after discharge,62.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+NM,FAPH-30,Follow-up care within 30 days after discharge,65.3,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+NV,FAPH-30,Follow-up care within 30 days after discharge,48.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+NY,FAPH-30,Follow-up care within 30 days after discharge,65.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+OH,FAPH-30,Follow-up care within 30 days after discharge,60.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+OK,FAPH-30,Follow-up care within 30 days after discharge,59.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+OR,FAPH-30,Follow-up care within 30 days after discharge,61.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+PA,FAPH-30,Follow-up care within 30 days after discharge,63.6,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+PR,FAPH-30,Follow-up care within 30 days after discharge,47.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+RI,FAPH-30,Follow-up care within 30 days after discharge,58.8,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+SC,FAPH-30,Follow-up care within 30 days after discharge,60.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+SD,FAPH-30,Follow-up care within 30 days after discharge,69.6,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+TN,FAPH-30,Follow-up care within 30 days after discharge,58.3,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+TX,FAPH-30,Follow-up care within 30 days after discharge,59.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+UT,FAPH-30,Follow-up care within 30 days after discharge,65.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+VA,FAPH-30,Follow-up care within 30 days after discharge,57.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+VT,FAPH-30,Follow-up care within 30 days after discharge,77.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+WA,FAPH-30,Follow-up care within 30 days after discharge,54.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+WI,FAPH-30,Follow-up care within 30 days after discharge,61.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+WV,FAPH-30,Follow-up care within 30 days after discharge,62.1,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+WY,FAPH-30,Follow-up care within 30 days after discharge,64.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,60.1
+AK,FAPH-7,Follow-up care within 7 days after discharge,23.8,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+AL,FAPH-7,Follow-up care within 7 days after discharge,31.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+AR,FAPH-7,Follow-up care within 7 days after discharge,37.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+AZ,FAPH-7,Follow-up care within 7 days after discharge,49.0,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+CA,FAPH-7,Follow-up care within 7 days after discharge,33.6,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+CO,FAPH-7,Follow-up care within 7 days after discharge,39.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+CT,FAPH-7,Follow-up care within 7 days after discharge,43.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+DC,FAPH-7,Follow-up care within 7 days after discharge,60.1,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+DE,FAPH-7,Follow-up care within 7 days after discharge,29.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+FL,FAPH-7,Follow-up care within 7 days after discharge,32.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+GA,FAPH-7,Follow-up care within 7 days after discharge,30.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+HI,FAPH-7,Follow-up care within 7 days after discharge,44.8,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+IA,FAPH-7,Follow-up care within 7 days after discharge,43.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+ID,FAPH-7,Follow-up care within 7 days after discharge,39.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+IL,FAPH-7,Follow-up care within 7 days after discharge,33.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+IN,FAPH-7,Follow-up care within 7 days after discharge,36.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+KS,FAPH-7,Follow-up care within 7 days after discharge,44.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+KY,FAPH-7,Follow-up care within 7 days after discharge,31.0,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+LA,FAPH-7,Follow-up care within 7 days after discharge,31.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+MA,FAPH-7,Follow-up care within 7 days after discharge,45.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+MD,FAPH-7,Follow-up care within 7 days after discharge,47.0,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+ME,FAPH-7,Follow-up care within 7 days after discharge,45.1,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+MI,FAPH-7,Follow-up care within 7 days after discharge,41.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+MN,FAPH-7,Follow-up care within 7 days after discharge,40.6,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+MO,FAPH-7,Follow-up care within 7 days after discharge,31.0,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+MS,FAPH-7,Follow-up care within 7 days after discharge,27.6,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+MT,FAPH-7,Follow-up care within 7 days after discharge,,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+NC,FAPH-7,Follow-up care within 7 days after discharge,31.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+ND,FAPH-7,Follow-up care within 7 days after discharge,36.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+NE,FAPH-7,Follow-up care within 7 days after discharge,41.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+NH,FAPH-7,Follow-up care within 7 days after discharge,55.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+NJ,FAPH-7,Follow-up care within 7 days after discharge,38.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+NM,FAPH-7,Follow-up care within 7 days after discharge,39.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+NV,FAPH-7,Follow-up care within 7 days after discharge,26.8,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+NY,FAPH-7,Follow-up care within 7 days after discharge,47.1,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+OH,FAPH-7,Follow-up care within 7 days after discharge,35.1,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+OK,FAPH-7,Follow-up care within 7 days after discharge,32.2,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+OR,FAPH-7,Follow-up care within 7 days after discharge,37.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+PA,FAPH-7,Follow-up care within 7 days after discharge,39.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+PR,FAPH-7,Follow-up care within 7 days after discharge,27.6,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+RI,FAPH-7,Follow-up care within 7 days after discharge,36.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+SC,FAPH-7,Follow-up care within 7 days after discharge,33.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+SD,FAPH-7,Follow-up care within 7 days after discharge,35.4,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+TN,FAPH-7,Follow-up care within 7 days after discharge,33.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+TX,FAPH-7,Follow-up care within 7 days after discharge,36.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+UT,FAPH-7,Follow-up care within 7 days after discharge,42.9,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+VA,FAPH-7,Follow-up care within 7 days after discharge,34.5,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+VT,FAPH-7,Follow-up care within 7 days after discharge,59.6,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+WA,FAPH-7,Follow-up care within 7 days after discharge,28.8,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+WI,FAPH-7,Follow-up care within 7 days after discharge,31.3,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+WV,FAPH-7,Follow-up care within 7 days after discharge,34.1,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+WY,FAPH-7,Follow-up care within 7 days after discharge,31.7,percent,higher,07/01/2023/06/30/2024,CMS,cms-ipfqr-2026-11-12,36.9
+AK,MEDCONT,Medication continuation after discharge,61.3,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+AL,MEDCONT,Medication continuation after discharge,80.7,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+AR,MEDCONT,Medication continuation after discharge,78.6,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+AZ,MEDCONT,Medication continuation after discharge,76.4,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+CA,MEDCONT,Medication continuation after discharge,74.5,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+CO,MEDCONT,Medication continuation after discharge,69.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+CT,MEDCONT,Medication continuation after discharge,82.0,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+DC,MEDCONT,Medication continuation after discharge,66.8,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+DE,MEDCONT,Medication continuation after discharge,79.0,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+FL,MEDCONT,Medication continuation after discharge,67.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+GA,MEDCONT,Medication continuation after discharge,70.6,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+HI,MEDCONT,Medication continuation after discharge,,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+IA,MEDCONT,Medication continuation after discharge,83.0,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+ID,MEDCONT,Medication continuation after discharge,71.2,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+IL,MEDCONT,Medication continuation after discharge,76.8,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+IN,MEDCONT,Medication continuation after discharge,78.5,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+KS,MEDCONT,Medication continuation after discharge,78.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+KY,MEDCONT,Medication continuation after discharge,78.9,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+LA,MEDCONT,Medication continuation after discharge,78.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+MA,MEDCONT,Medication continuation after discharge,79.3,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+MD,MEDCONT,Medication continuation after discharge,78.9,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+ME,MEDCONT,Medication continuation after discharge,85.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+MI,MEDCONT,Medication continuation after discharge,87.0,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+MN,MEDCONT,Medication continuation after discharge,91.6,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+MO,MEDCONT,Medication continuation after discharge,79.4,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+MS,MEDCONT,Medication continuation after discharge,77.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+MT,MEDCONT,Medication continuation after discharge,,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+NC,MEDCONT,Medication continuation after discharge,76.7,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+ND,MEDCONT,Medication continuation after discharge,82.4,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+NE,MEDCONT,Medication continuation after discharge,78.7,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+NH,MEDCONT,Medication continuation after discharge,84.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+NJ,MEDCONT,Medication continuation after discharge,83.0,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+NM,MEDCONT,Medication continuation after discharge,72.9,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+NV,MEDCONT,Medication continuation after discharge,68.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+NY,MEDCONT,Medication continuation after discharge,83.3,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+OH,MEDCONT,Medication continuation after discharge,76.6,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+OK,MEDCONT,Medication continuation after discharge,73.5,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+OR,MEDCONT,Medication continuation after discharge,78.7,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+PA,MEDCONT,Medication continuation after discharge,80.8,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+PR,MEDCONT,Medication continuation after discharge,,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+RI,MEDCONT,Medication continuation after discharge,76.6,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+SC,MEDCONT,Medication continuation after discharge,75.8,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+SD,MEDCONT,Medication continuation after discharge,85.8,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+TN,MEDCONT,Medication continuation after discharge,78.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+TX,MEDCONT,Medication continuation after discharge,72.0,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+UT,MEDCONT,Medication continuation after discharge,74.6,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+VA,MEDCONT,Medication continuation after discharge,74.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+VT,MEDCONT,Medication continuation after discharge,78.8,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+WA,MEDCONT,Medication continuation after discharge,77.0,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+WI,MEDCONT,Medication continuation after discharge,86.0,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+WV,MEDCONT,Medication continuation after discharge,83.1,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+WY,MEDCONT,Medication continuation after discharge,69.4,percent,higher,07/01/2022/06/30/2024,CMS,cms-ipfqr-2026-11-12,77.0
+AK,IMM-2,Influenza immunization,64.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+AL,IMM-2,Influenza immunization,84.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+AR,IMM-2,Influenza immunization,76.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+AZ,IMM-2,Influenza immunization,78.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+CA,IMM-2,Influenza immunization,77.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+CO,IMM-2,Influenza immunization,80.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+CT,IMM-2,Influenza immunization,60.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+DC,IMM-2,Influenza immunization,87.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+DE,IMM-2,Influenza immunization,72.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+FL,IMM-2,Influenza immunization,71.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+GA,IMM-2,Influenza immunization,74.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+HI,IMM-2,Influenza immunization,59.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+IA,IMM-2,Influenza immunization,85.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+ID,IMM-2,Influenza immunization,95.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+IL,IMM-2,Influenza immunization,79.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+IN,IMM-2,Influenza immunization,66.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+KS,IMM-2,Influenza immunization,80.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+KY,IMM-2,Influenza immunization,81.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+LA,IMM-2,Influenza immunization,79.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+MA,IMM-2,Influenza immunization,71.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+MD,IMM-2,Influenza immunization,62.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+ME,IMM-2,Influenza immunization,78.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+MI,IMM-2,Influenza immunization,73.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+MN,IMM-2,Influenza immunization,71.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+MO,IMM-2,Influenza immunization,65.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+MS,IMM-2,Influenza immunization,69.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+MT,IMM-2,Influenza immunization,74.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+NC,IMM-2,Influenza immunization,77.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+ND,IMM-2,Influenza immunization,81.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+NE,IMM-2,Influenza immunization,82.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+NH,IMM-2,Influenza immunization,66.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+NJ,IMM-2,Influenza immunization,89.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+NM,IMM-2,Influenza immunization,76.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+NV,IMM-2,Influenza immunization,62.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+NY,IMM-2,Influenza immunization,76.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+OH,IMM-2,Influenza immunization,72.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+OK,IMM-2,Influenza immunization,77.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+OR,IMM-2,Influenza immunization,70.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+PA,IMM-2,Influenza immunization,80.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+PR,IMM-2,Influenza immunization,55.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+RI,IMM-2,Influenza immunization,90.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+SC,IMM-2,Influenza immunization,79.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+SD,IMM-2,Influenza immunization,58.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+TN,IMM-2,Influenza immunization,74.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+TX,IMM-2,Influenza immunization,79.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+UT,IMM-2,Influenza immunization,64.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+VA,IMM-2,Influenza immunization,79.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+VT,IMM-2,Influenza immunization,37.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+WA,IMM-2,Influenza immunization,78.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+WI,IMM-2,Influenza immunization,72.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+WV,IMM-2,Influenza immunization,80.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0
+WY,IMM-2,Influenza immunization,85.0,percent,higher,10/01/2024/03/31/2025,CMS,cms-ipfqr-2026-11-12,76.0

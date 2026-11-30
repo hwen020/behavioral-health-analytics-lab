@@ -1,0 +1,315 @@
+{
+  "state_measure_count": 14,
+  "virginia_facility_count": 36,
+  "facility_measure_rows": 540,
+  "national_benchmarked_measures": 14,
+  "gaps": [
+    {
+      "measure_id": "HBIPS-2",
+      "measure_label": "Hours of physical-restraint use",
+      "estimate": 0.65,
+      "national_estimate": 0.29,
+      "gap": 0.36000000000000004,
+      "unit": "rate per 1,000 patient-hours",
+      "observation_period": "01/01/2024/12/31/2024",
+      "direction": "lower"
+    },
+    {
+      "measure_id": "HBIPS-3",
+      "measure_label": "Hours of seclusion use",
+      "estimate": 0.68,
+      "national_estimate": 0.36,
+      "gap": 0.32000000000000006,
+      "unit": "rate per 1,000 patient-hours",
+      "observation_period": "01/01/2024/12/31/2024",
+      "direction": "lower"
+    },
+    {
+      "measure_id": "SMD",
+      "measure_label": "Screening for metabolic disorders",
+      "estimate": 90.0,
+      "national_estimate": 81.0,
+      "gap": 9.0,
+      "unit": "percent",
+      "observation_period": "01/01/2024/12/31/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "SUB-2",
+      "measure_label": "Alcohol brief intervention provided or offered",
+      "estimate": 63.0,
+      "national_estimate": 60.0,
+      "gap": 3.0,
+      "unit": "percent",
+      "observation_period": "01/01/2024/12/31/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "SUB-2a",
+      "measure_label": "Alcohol brief intervention alternative",
+      "estimate": 75.0,
+      "national_estimate": 76.0,
+      "gap": -1.0,
+      "unit": "percent",
+      "observation_period": "01/01/2024/12/31/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "SUB-3",
+      "measure_label": "Substance-use treatment provided or offered at discharge",
+      "estimate": 78.0,
+      "national_estimate": 72.0,
+      "gap": 6.0,
+      "unit": "percent",
+      "observation_period": "01/01/2024/12/31/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "SUB-3a",
+      "measure_label": "Substance-use treatment at discharge alternative",
+      "estimate": 73.0,
+      "national_estimate": 59.0,
+      "gap": 14.0,
+      "unit": "percent",
+      "observation_period": "01/01/2024/12/31/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "TOB-3",
+      "measure_label": "Tobacco treatment provided or offered at discharge",
+      "estimate": 43.0,
+      "national_estimate": 57.0,
+      "gap": -14.0,
+      "unit": "percent",
+      "observation_period": "01/01/2024/12/31/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "TOB-3a",
+      "measure_label": "Tobacco treatment at discharge alternative",
+      "estimate": 27.0,
+      "national_estimate": 17.0,
+      "gap": 10.0,
+      "unit": "percent",
+      "observation_period": "01/01/2024/12/31/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "TR-1",
+      "measure_label": "Transition record with specified elements",
+      "estimate": 40.0,
+      "national_estimate": 63.0,
+      "gap": -23.0,
+      "unit": "percent",
+      "observation_period": "01/01/2024/12/31/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "FAPH-30",
+      "measure_label": "Follow-up care within 30 days after discharge",
+      "estimate": 57.7,
+      "national_estimate": 60.1,
+      "gap": -2.3999999999999986,
+      "unit": "percent",
+      "observation_period": "07/01/2023/06/30/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "FAPH-7",
+      "measure_label": "Follow-up care within 7 days after discharge",
+      "estimate": 34.5,
+      "national_estimate": 36.9,
+      "gap": -2.3999999999999986,
+      "unit": "percent",
+      "observation_period": "07/01/2023/06/30/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "MEDCONT",
+      "measure_label": "Medication continuation after discharge",
+      "estimate": 74.1,
+      "national_estimate": 77.0,
+      "gap": -2.9000000000000057,
+      "unit": "percent",
+      "observation_period": "07/01/2022/06/30/2024",
+      "direction": "higher"
+    },
+    {
+      "measure_id": "IMM-2",
+      "measure_label": "Influenza immunization",
+      "estimate": 79.0,
+      "national_estimate": 76.0,
+      "gap": 3.0,
+      "unit": "percent",
+      "observation_period": "10/01/2024/03/31/2025",
+      "direction": "higher"
+    }
+  ],
+  "facility_distributions": [
+    {
+      "measure_id": "FAPH-30",
+      "measure_label": "Follow-up care within 30 days after discharge",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 24,
+      "median": 61.349999999999994,
+      "minimum": 28.9,
+      "maximum": 91.2,
+      "unavailable": 12
+    },
+    {
+      "measure_id": "FAPH-7",
+      "measure_label": "Follow-up care within 7 days after discharge",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 24,
+      "median": 33.45,
+      "minimum": 15.6,
+      "maximum": 86.8,
+      "unavailable": 12
+    },
+    {
+      "measure_id": "HBIPS-2",
+      "measure_label": "Hours of physical-restraint use",
+      "unit": "rate per 1,000 patient-hours",
+      "facilities": 36,
+      "observed": 36,
+      "median": 0.03,
+      "minimum": 0.0,
+      "maximum": 2.34,
+      "unavailable": 0
+    },
+    {
+      "measure_id": "HBIPS-3",
+      "measure_label": "Hours of seclusion use",
+      "unit": "rate per 1,000 patient-hours",
+      "facilities": 36,
+      "observed": 36,
+      "median": 0.055,
+      "minimum": 0.0,
+      "maximum": 2.69,
+      "unavailable": 0
+    },
+    {
+      "measure_id": "IMM-2",
+      "measure_label": "Influenza immunization",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 36,
+      "median": 92.0,
+      "minimum": 7.0,
+      "maximum": 100.0,
+      "unavailable": 0
+    },
+    {
+      "measure_id": "MEDCONT",
+      "measure_label": "Medication continuation after discharge",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 16,
+      "median": 71.94999999999999,
+      "minimum": 65.2,
+      "maximum": 81.2,
+      "unavailable": 20
+    },
+    {
+      "measure_id": "READM-30-IPF",
+      "measure_label": "30-day psychiatric facility readmission",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 36,
+      "median": 19.1,
+      "minimum": 14.4,
+      "maximum": 26.9,
+      "unavailable": 0
+    },
+    {
+      "measure_id": "SMD",
+      "measure_label": "Screening for metabolic disorders",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 36,
+      "median": 92.5,
+      "minimum": 61.0,
+      "maximum": 100.0,
+      "unavailable": 0
+    },
+    {
+      "measure_id": "SUB-2",
+      "measure_label": "Alcohol brief intervention provided or offered",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 34,
+      "median": 70.0,
+      "minimum": 3.0,
+      "maximum": 100.0,
+      "unavailable": 2
+    },
+    {
+      "measure_id": "SUB-2a",
+      "measure_label": "Alcohol brief intervention alternative",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 34,
+      "median": 84.0,
+      "minimum": 4.0,
+      "maximum": 100.0,
+      "unavailable": 2
+    },
+    {
+      "measure_id": "SUB-3",
+      "measure_label": "Substance-use treatment provided or offered at discharge",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 34,
+      "median": 86.5,
+      "minimum": 10.0,
+      "maximum": 100.0,
+      "unavailable": 2
+    },
+    {
+      "measure_id": "SUB-3a",
+      "measure_label": "Substance-use treatment at discharge alternative",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 34,
+      "median": 71.0,
+      "minimum": 10.0,
+      "maximum": 100.0,
+      "unavailable": 2
+    },
+    {
+      "measure_id": "TOB-3",
+      "measure_label": "Tobacco treatment provided or offered at discharge",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 31,
+      "median": 55.0,
+      "minimum": 5.0,
+      "maximum": 100.0,
+      "unavailable": 5
+    },
+    {
+      "measure_id": "TOB-3a",
+      "measure_label": "Tobacco treatment at discharge alternative",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 31,
+      "median": 27.0,
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "unavailable": 5
+    },
+    {
+      "measure_id": "TR-1",
+      "measure_label": "Transition record with specified elements",
+      "unit": "percent",
+      "facilities": 36,
+      "observed": 36,
+      "median": 37.0,
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "unavailable": 0
+    }
+  ]
+}

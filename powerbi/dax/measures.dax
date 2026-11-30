@@ -1,0 +1,22 @@
+// Measures must be applied to the corresponding validated semantic model table.
+Occupancy Rate =
+DIVIDE([Hospital Census], [Licensed Beds])
+
+Available Beds =
+SUM(FactHospitalCapacity[LicensedBeds]) - SUM(FactHospitalCapacity[Census])
+
+Reported Waitlist Count =
+SUM(FactHospitalCapacity[Waitlist])
+
+Virginia vs National Gap =
+SUM(FactStatePrevalence[Estimate]) - SUM(FactStatePrevalence[NationalEstimate])
+
+YoY Change =
+VAR CurrentValue = SUM(FactStatePrevalence[Estimate])
+VAR PriorValue =
+    CALCULATE(SUM(FactStatePrevalence[Estimate]), DATEADD(DimDate[Date], -1, YEAR))
+RETURN
+    DIVIDE(CurrentValue - PriorValue, PriorValue)
+
+Data Completeness =
+DIVIDE([Non-Blank Quality Checks], [All Quality Checks])

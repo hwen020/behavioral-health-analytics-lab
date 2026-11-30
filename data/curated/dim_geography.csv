@@ -1,0 +1,53 @@
+geography_id,geography_code,geography_name,geography_type,state
+AL,AL,Alabama,state,AL
+AK,AK,Alaska,state,AK
+AZ,AZ,Arizona,state,AZ
+AR,AR,Arkansas,state,AR
+CA,CA,California,state,CA
+CO,CO,Colorado,state,CO
+CT,CT,Connecticut,state,CT
+DE,DE,Delaware,state,DE
+DC,DC,District of Columbia,state,DC
+FL,FL,Florida,state,FL
+GA,GA,Georgia,state,GA
+HI,HI,Hawaii,state,HI
+ID,ID,Idaho,state,ID
+IL,IL,Illinois,state,IL
+IN,IN,Indiana,state,IN
+IA,IA,Iowa,state,IA
+KS,KS,Kansas,state,KS
+KY,KY,Kentucky,state,KY
+LA,LA,Louisiana,state,LA
+ME,ME,Maine,state,ME
+MD,MD,Maryland,state,MD
+MA,MA,Massachusetts,state,MA
+MI,MI,Michigan,state,MI
+MN,MN,Minnesota,state,MN
+MS,MS,Mississippi,state,MS
+MO,MO,Missouri,state,MO
+MT,MT,Montana,state,MT
+NE,NE,Nebraska,state,NE
+NV,NV,Nevada,state,NV
+NH,NH,New Hampshire,state,NH
+NJ,NJ,New Jersey,state,NJ
+NM,NM,New Mexico,state,NM
+NY,NY,New York,state,NY
+NC,NC,North Carolina,state,NC
+ND,ND,North Dakota,state,ND
+OH,OH,Ohio,state,OH
+OK,OK,Oklahoma,state,OK
+OR,OR,Oregon,state,OR
+PA,PA,Pennsylvania,state,PA
+RI,RI,Rhode Island,state,RI
+SC,SC,South Carolina,state,SC
+SD,SD,South Dakota,state,SD
+TN,TN,Tennessee,state,TN
+TX,TX,Texas,state,TX
+UT,UT,Utah,state,UT
+VT,VT,Vermont,state,VT
+VA,VA,Virginia,state,VA
+WA,WA,Washington,state,WA
+WV,WV,West Virginia,state,WV
+WI,WI,Wisconsin,state,WI
+WY,WY,Wyoming,state,WY
+PR,PR,Puerto Rico,state,PR

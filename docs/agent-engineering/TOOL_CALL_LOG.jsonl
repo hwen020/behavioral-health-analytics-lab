@@ -1,0 +1,3 @@
+{"scope":"summary","event":"Initial environment audit","sensitive_values":"omitted","evidence":"docs/agent-engineering/EXECUTION_TIMELINE.jsonl"}
+{"scope":"summary","event":"Official source page availability checks","sensitive_values":"omitted","evidence":"data/manifests/source_availability.json"}
+{"scope":"summary","event":"Unit tests executed","sensitive_values":"none","evidence":"6 passed"}

@@ -1,0 +1,21 @@
+import json
+
+from scripts.build_metadata import main as build_metadata
+from src.analytics.cms_research import write_outputs
+from src.paths import MANIFESTS, WAREHOUSE
+from src.reporting.reports import build_all
+from src.warehouse.build import build_warehouse
+
+
+def main() -> None:
+    build_metadata()
+    row_counts = build_warehouse()
+    write_outputs()
+    build_all()
+    result = {"row_counts": row_counts, "warehouse": str(WAREHOUSE / "behavioral_health.duckdb")}
+    (MANIFESTS / "build_results.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+    print(json.dumps(result, indent=2))
+
+
+if __name__ == "__main__":
+    main()

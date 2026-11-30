@@ -1,0 +1,79 @@
+[
+  {
+    "dataset_id": "samhsa_nsduh_state",
+    "official_page": "https://www.samhsa.gov/data/report/nsduh-substate-and-state-estimates",
+    "status_code": 403,
+    "final_url": "https://www.samhsa.gov/data/report/nsduh-substate-and-state-estimates",
+    "content_type": "text/html"
+  },
+  {
+    "dataset_id": "samhsa_mh_cld",
+    "official_page": "https://www.samhsa.gov/data/data-we-collect/mh-cld-mental-health-client-level-data/datafiles",
+    "status_code": 403,
+    "final_url": "https://www.samhsa.gov/data/data-we-collect/mh-cld-mental-health-client-level-data/datafiles",
+    "content_type": "text/html"
+  },
+  {
+    "dataset_id": "samhsa_teds",
+    "official_page": "https://www.samhsa.gov/data/data-we-collect/teds-treatment-episode-data-set/datafiles",
+    "status_code": 403,
+    "final_url": "https://www.samhsa.gov/data/data-we-collect/teds-treatment-episode-data-set/datafiles",
+    "content_type": "text/html"
+  },
+  {
+    "dataset_id": "samhsa_n_sumhss",
+    "official_page": "https://www.samhsa.gov/data/data-we-collect/n-sumhss-national-substance-use-and-mental-health-services-survey/datafiles",
+    "status_code": 403,
+    "final_url": "https://www.samhsa.gov/data/data-we-collect/n-sumhss-national-substance-use-and-mental-health-services-survey/datafiles",
+    "content_type": "text/html"
+  },
+  {
+    "dataset_id": "virginia_dbhds_hospital_snapshot",
+    "official_page": "https://dbhds.virginia.gov/research-and-data/",
+    "status_code": 404,
+    "final_url": "https://dbhds.virginia.gov/research-and-data/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "dataset_id": "cms_ipfqr",
+    "official_page": "https://data.cms.gov/provider-data/topics/hospitals/inpatient-psychiatric-facility",
+    "status_code": 200,
+    "final_url": "https://data.cms.gov/provider-data/topics/hospitals/inpatient-psychiatric-facility",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "dataset_id": "cms_ipfqr_state",
+    "official_page": "https://data.cms.gov/provider-data/dataset/dc76-gh7x",
+    "status_code": 200,
+    "final_url": "https://data.cms.gov/provider-data/dataset/dc76-gh7x",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "dataset_id": "cms_ipfqr_national",
+    "official_page": "https://data.cms.gov/provider-data/dataset/s5xg-sys6",
+    "status_code": 200,
+    "final_url": "https://data.cms.gov/provider-data/dataset/s5xg-sys6",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "dataset_id": "samhsa_urs_virginia",
+    "official_page": "https://www.samhsa.gov/data/report/2025-uniform-reporting-system-urs-table-virginia",
+    "status_code": 403,
+    "final_url": "https://www.samhsa.gov/data/report/2025-uniform-reporting-system-urs-table-virginia",
+    "content_type": "text/html"
+  },
+  {
+    "dataset_id": "samhsa_teds_2024",
+    "official_page": "https://www.samhsa.gov/data/report/treatment-episode-data-set-teds-2024-admissions-and-discharges-substance-use-treatment",
+    "status_code": 403,
+    "final_url": "https://www.samhsa.gov/data/report/treatment-episode-data-set-teds-2024-admissions-and-discharges-substance-use-treatment",
+    "content_type": "text/html"
+  },
+  {
+    "dataset_id": "samhsa_nsumhss_2025",
+    "official_page": "https://www.samhsa.gov/data/report/2025-n-sumhss-detailed-tables",
+    "status_code": 403,
+    "final_url": "https://www.samhsa.gov/data/report/2025-n-sumhss-detailed-tables",
+    "content_type": "text/html"
+  }
+]

@@ -1,0 +1,16 @@
+measure_id,measure_label,unit,direction,definition,source_agency,source_id
+HBIPS-2,Hours of physical-restraint use,"rate per 1,000 patient-hours",lower,Hours of physical-restraint use,CMS,cms-ipfqr-2026-11-12
+HBIPS-3,Hours of seclusion use,"rate per 1,000 patient-hours",lower,Hours of seclusion use,CMS,cms-ipfqr-2026-11-12
+SMD,Screening for metabolic disorders,percent,higher,Screening for metabolic disorders,CMS,cms-ipfqr-2026-11-12
+SUB-2,Alcohol brief intervention provided or offered,percent,higher,Alcohol brief intervention provided or offered,CMS,cms-ipfqr-2026-11-12
+SUB-2a,Alcohol brief intervention alternative,percent,higher,Alcohol brief intervention alternative,CMS,cms-ipfqr-2026-11-12
+SUB-3,Substance-use treatment provided or offered at discharge,percent,higher,Substance-use treatment provided or offered at discharge,CMS,cms-ipfqr-2026-11-12
+SUB-3a,Substance-use treatment at discharge alternative,percent,higher,Substance-use treatment at discharge alternative,CMS,cms-ipfqr-2026-11-12
+TOB-3,Tobacco treatment provided or offered at discharge,percent,higher,Tobacco treatment provided or offered at discharge,CMS,cms-ipfqr-2026-11-12
+TOB-3a,Tobacco treatment at discharge alternative,percent,higher,Tobacco treatment at discharge alternative,CMS,cms-ipfqr-2026-11-12
+TR-1,Transition record with specified elements,percent,higher,Transition record with specified elements,CMS,cms-ipfqr-2026-11-12
+FAPH-30,Follow-up care within 30 days after discharge,percent,higher,Follow-up care within 30 days after discharge,CMS,cms-ipfqr-2026-11-12
+FAPH-7,Follow-up care within 7 days after discharge,percent,higher,Follow-up care within 7 days after discharge,CMS,cms-ipfqr-2026-11-12
+MEDCONT,Medication continuation after discharge,percent,higher,Medication continuation after discharge,CMS,cms-ipfqr-2026-11-12
+READM-30-IPF,30-day psychiatric facility readmission,percent,lower,30-day psychiatric facility readmission,CMS,cms-ipfqr-2026-11-12
+IMM-2,Influenza immunization,percent,higher,Influenza immunization,CMS,cms-ipfqr-2026-11-12

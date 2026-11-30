@@ -1,0 +1,4 @@
+timestamp_utc,command,status,passed,failed,skipped,evidence
+2026-11-30T20:02:00Z,pytest -q,PASS,10,0,0,terminal execution
+2026-11-30T20:07:00Z,privacy_scan.py,PASS,1,0,0,terminal execution
+2026-11-30T20:12:00Z,Streamlit AppTest smoke,PASS,1,0,0,terminal execution

@@ -1,0 +1,15 @@
+{
+  "name": "Public Sector Behavioral Health",
+  "dataColors": ["#173854", "#177E89", "#DB8D5C", "#687A8F", "#6A994E", "#9B5DE5"],
+  "background": "#FFFFFF",
+  "foreground": "#173854",
+  "tableAccent": "#177E89",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{"fontSize": 13, "fontFace": "Segoe UI Semibold"}],
+        "visualHeader": [{"show": true}]
+      }
+    }
+  }
+}
