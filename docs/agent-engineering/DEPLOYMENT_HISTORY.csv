@@ -1,0 +1,3 @@
+timestamp_utc,service_id,deployment_id,commit_sha,status,evidence
+2026-11-30T20:53:28Z,srv-dc6u4ht6e07s73b1e6lg,dep-dc6u4i56e07s73b1e7i0,d7547ac1138cb65a8fe44d2879d2e340502a1411,LIVE_WITH_RUNTIME_ERROR,Container lacked PYTHONPATH
+2026-11-30T21:06:52Z,srv-dc6u4ht6e07s73b1e6lg,dep-dc6uar7avr4c73ftckh0,0d288be19a89ee9984b96a83c35ef89b863ab65d,LIVE,Dashboard and CMS filters browser-verified

@@ -8,9 +8,31 @@ with a Virginia focus and official national benchmarks.
 
 ## Status
 
-The repository is being implemented as evidence is discovered and verified. Large raw government
-files are not committed. Official source URLs, checksums, observation periods, row counts, and
-methodological limitations are recorded before results enter the public demo.
+**Preview release:** the current build is a live, tested CMS IPFQR implementation. SAMHSA, Virginia
+DBHDS, Snowflake runtime, and Power BI Desktop runtime limitations are recorded rather than
+represented as complete. Large raw government files are not committed. Official source URLs,
+checksums, observation periods, row counts, and methodological limitations are recorded before
+results enter the public demo.
+
+## Live Demo
+
+[https://behavioral-health-analytics-lab.onrender.com](https://behavioral-health-analytics-lab.onrender.com)
+
+![Desktop dashboard](docs/screenshots/dashboard-desktop.png)
+
+![390px mobile dashboard](docs/screenshots/dashboard-mobile-390.png)
+
+## Verified CMS research snapshot
+
+- 21,165 facility-measure observations from 1,411 facilities
+- 36 Virginia facilities and 540 Virginia facility-measure observations
+- 728 state-measure benchmark observations across 14 retained measures
+- Virginia screening for metabolic disorders: 90% versus 81% national
+- Virginia 30-day follow-up: 57.7% versus 60.1% national
+- Virginia medication continuation: 74.1% versus 77.0% national
+
+These are descriptive CMS quality measures with distinct reporting periods and are not a composite
+hospital ranking.
 
 ## Architecture
 
