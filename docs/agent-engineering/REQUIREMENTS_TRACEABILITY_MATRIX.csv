@@ -1,13 +1,13 @@
 requirement_id,requirement,status,evidence,notes
-R001,Independent public government data,PARTIAL,config/datasets.yml,Enabled aggregate sources require verified artifact URLs
+R001,Independent public government data,PARTIAL,config/datasets.yml,Three CMS artifacts downloaded; SAMHSA and DBHDS blocked
 R002,No PHI or person matching,IMPLEMENTED,docs/methodology.md,Public aggregate only
 R003,Source registry and manifests,IMPLEMENTED,src/discovery,Registry and availability manifest
 R004,Bounded retry and checksums,IMPLEMENTED,src/ingestion/download.py,Unit tested
 R005,DuckDB warehouse,IMPLEMENTED,src/warehouse/build.py,Build waits for curated input
 R006,Snowflake SQL,IMPLEMENTED,sql/snowflake,Runtime unverified
-R007,Power BI source assets,PARTIAL,powerbi,DAX/M/theme present; PBIP and runtime pending
-R008,Responsive Streamlit dashboard,IMPLEMENTED,app/streamlit_app.py,Browser acceptance pending
+R007,Power BI source assets,PARTIAL,powerbi,DAX/M/theme and PBIP present; Desktop/PBIX blocked by UAC
+R008,Responsive Streamlit dashboard,IMPLEMENTED,app/streamlit_app.py,Desktop and 390px public browser acceptance passed
 R009,Excel workbook,IMPLEMENTED,src/reporting/reports.py,Generated after data ingestion
 R010,PDF reports,IMPLEMENTED,src/reporting/reports.py,Generated after data ingestion
-R011,Automated tests,PARTIAL,tests,Unit tests pass; integration waits for curated real data
-R012,Free deployment,PARTIAL,render.yaml,Deployment authorization/runtime pending
+R011,Automated tests,IMPLEMENTED,tests,11 tests pass locally and in GitHub CI
+R012,Free deployment,IMPLEMENTED,render.yaml,Live HTTPS Render service and health endpoint verified

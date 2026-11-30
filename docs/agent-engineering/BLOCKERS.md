@@ -36,5 +36,6 @@ connected, and no paid service has been created.
 
 ## Public deployment
 
-Render CLI authentication exists for the account, but this task has not yet created the independent
-free service. It will be attempted only after GitHub CI passes.
+Resolved on 2026-11-30. The independent Render Free service is live at
+`https://behavioral-health-analytics-lab.onrender.com`; HTTPS home, health endpoint, desktop
+navigation, filters, CSV download, and 390px overflow checks passed.
