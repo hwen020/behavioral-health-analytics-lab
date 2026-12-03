@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-04T00:15:00Z",
+  "updated_at_utc": "2026-12-04T00:48:00Z",
   "overall_status": "PREVIEW_COMPLETE_WITH_BLOCKERS",
   "phases": {
     "phase0": {"status": "PASS", "evidence": "docs/agent-engineering/EXECUTION_TIMELINE.jsonl"},
@@ -9,10 +9,10 @@
     "phase4": {"status": "PARTIAL", "completed_studies": 4, "evidence": "research/studies/samhsa_dbhds_studies.md"},
     "phase5": {"status": "PARTIAL", "runtime": "NOT_CONFIGURED", "evidence": "sql/snowflake"},
     "phase6": {"status": "BLOCKED", "runtime": "UAC_AND_DISK_LIMITED", "tmdl_tables": 6, "source_project": "PARTIAL", "evidence": "powerbi/project"},
-    "phase7": {"status": "PASS", "local_smoke_test": "PASS", "public_browser_test": "PASS"},
+    "phase7": {"status": "PASS", "local_smoke_test": "PASS", "public_browser_test": "PASS", "nsduh_filter": "PASS", "dbhds_download_control": "PASS", "mobile_390px": "PASS"},
     "phase8": {"status": "PASS", "workbook": "PASS", "pdf": "PASS"},
-    "phase9": {"status": "PASS", "tests_passed": 25, "privacy_scan": "PASS", "browser_e2e": "PASS"},
-    "phase10": {"status": "PASS", "github_ci": "PASS", "release": "v0.1.0-preview"},
+    "phase9": {"status": "PASS", "tests_passed": 26, "privacy_scan": "PASS", "browser_e2e": "PASS"},
+    "phase10": {"status": "PASS", "github_ci": "PASS", "release": "v0.1.0-preview", "next_release_pending": "v0.2.0-preview"},
     "phase11": {"status": "PASS", "live_url": "https://behavioral-health-analytics-lab.onrender.com"},
     "phase12": {"status": "PASS", "evidence": "docs/FINAL_ACCEPTANCE.md"}
   }

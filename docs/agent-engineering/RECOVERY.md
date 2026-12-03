@@ -28,10 +28,14 @@ ruff check .
 - Curated data: 181 NSDUH rows, 14 state-system rows, 10 TDO years, 6 DBHDS snapshots,
   21,165 facility-measure rows, 728 state-measure rows, and 1,411 facilities
 - Warehouse: 10 analytical tables
-- Tests: 25 passing
+- Tests: 26 passing
 - Reconciliation: 17 checks passing
 - CI: passing
 - Deployment: live and browser-verified
+- Latest GitHub CI: `https://github.com/hwen020/behavioral-health-analytics-lab/actions/runs/47229980330`
+- Latest Render deployment commit: `e62927ada90b4f0340747ceff50d5830bcb0efee`
+- NSDUH raw interactive exports remain outside Git; versioned curated aggregates and checksums are
+  committed.
 
 ## Safe next priorities
 

@@ -7,3 +7,6 @@ timestamp_utc,command,status,passed,failed,skipped,evidence
 2026-12-03T22:48:00Z,ruff check .,PASS,1,0,0,project sources only
 2026-12-04T00:10:00Z,pytest -q,PASS,25,0,0,SAMHSA/DBHDS/report/PowerBI/Snowflake coverage
 2026-12-04T00:10:00Z,build_from_curated,PASS,10,0,0,17 reconciliation checks passed
+2026-12-04T00:40:00Z,pytest -q,PASS,26,0,0,report provenance and export manifest checks added
+2026-12-04T00:43:00Z,GitHub Actions run 47229980330,PASS,26,0,0,clean-checkout CI passed
+2026-12-04T00:47:00Z,public browser acceptance,PASS,1,0,0,NSDUH filter and DBHDS 390px TDO page

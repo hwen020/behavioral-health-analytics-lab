@@ -3,3 +3,5 @@ timestamp_utc,run_id,commit_sha,status,notes
 2026-11-30T20:52:08Z,46510650236,d7547ac1138cb65a8fe44d2879d2e340502a1411,PASS,Module path fix validated
 2026-11-30T20:56:20Z,46511382501,0d288be19a89ee9984b96a83c35ef89b863ab65d,PASS,Render Docker import fix
 2026-12-03T22:53:49Z,47222102040,c60da87b74921a7d28b5ad6b8415830402b95d74,PASS,15 tests and 9 reconciliation checks
+2026-12-03T23:41:52Z,47229697577,c9bc6efeb929da7538b414e4afa056cd349cf6a1,FAIL,Clean CI lacked declared PyMuPDF dependency
+2026-12-03T23:43:43Z,47229980330,e62927ada90b4f0340747ceff50d5830bcb0efee,PASS,26 tests; expanded SAMHSA/DBHDS reports
