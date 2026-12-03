@@ -3,11 +3,11 @@ datasets:
     agency: SAMHSA
     dataset: NSDUH State Estimates
     kind: state_prevalence
-    official_page: https://www.samhsa.gov/data/report/nsduh-substate-and-state-estimates
-    artifact_url: https://www.samhsa.gov/data/sites/default/files/reports/rpt56986/2024-nsduh-sae-state-tabs1/2024-nsduh-sae-state-tabs.htm
-    format: xlsx
+    official_page: https://datatools.samhsa.gov/saes/state
+    artifact_url:
+    format: csv
     observations: 2023-2024 two-year combined state estimates
-    access: Public; verified using browser because direct automated requests receive 403
+    access: Public; official interactive CSV export from datatools.samhsa.gov
     enabled: true
     expected_columns: [state, year, measure_id, estimate, lower_ci, upper_ci]
     notes: Complex-survey estimates and confidence intervals must retain the official methodology.
@@ -47,14 +47,34 @@ datasets:
     agency: Virginia DBHDS
     dataset: State Hospital Census and Waitlist
     kind: hospital_operations
-    official_page: https://dbhds.virginia.gov/research-and-data/
-    artifact_url:
-    format: html
-    observations: snapshot; date determined during extraction
+    official_page: https://dbhds.virginia.gov/about-dbhds/legislative-resources/
+    artifact_url: https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf
+    format: pdf
+    observations: FY2013-FY2024 series and December 23, 2024 forensic snapshot
     access: Public aggregate operational data
     enabled: true
-    expected_columns: [facility, as_of_date, census, licensed_beds, waitlist]
-    notes: A single snapshot is cross-sectional and is not represented as a time series.
+    expected_columns: [fiscal_year, metric_id, value, unit, page, source_url]
+    notes: A single forensic snapshot is cross-sectional; TDO measures are a documented annual series.
+  - id: virginia_dbhds_annual_2024
+    agency: Virginia DBHDS
+    dataset: 2024 Annual Report
+    kind: state_system_performance
+    official_page: https://rga.lis.virginia.gov/Published/2026/RD182/PDF
+    artifact_url: https://rga.lis.virginia.gov/Published/2026/RD182/PDF
+    format: pdf
+    observations: FY2024
+    access: Public; official Virginia legislative repository
+    enabled: true
+  - id: virginia_dbhds_annual_2025
+    agency: Virginia DBHDS
+    dataset: 2025 Annual Report
+    kind: state_system_performance
+    official_page: https://rga.lis.virginia.gov/Published/2026/RD183/PDF
+    artifact_url: https://rga.lis.virginia.gov/Published/2026/RD183/PDF
+    format: pdf
+    observations: FY2025
+    access: Public; official Virginia legislative repository
+    enabled: true
   - id: cms_ipfqr
     agency: CMS
     dataset: Inpatient Psychiatric Facility Quality Reporting

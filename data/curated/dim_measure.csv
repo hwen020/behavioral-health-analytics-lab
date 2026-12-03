@@ -14,3 +14,6 @@ FAPH-7,Follow-up care within 7 days after discharge,percent,higher,Follow-up car
 MEDCONT,Medication continuation after discharge,percent,higher,Medication continuation after discharge,CMS,cms-ipfqr-2026-11-12
 READM-30-IPF,30-day psychiatric facility readmission,percent,lower,30-day psychiatric facility readmission,CMS,cms-ipfqr-2026-11-12
 IMM-2,Influenza immunization,percent,higher,Influenza immunization,CMS,cms-ipfqr-2026-11-12
+nsduh_ami_past_year_adult_18_plus,Any Mental Illness in Past Year,percent,descriptive,Past-year any mental illness among adults aged 18 or older,SAMHSA,samhsa-nsduh-sae-2023-2024
+nsduh_smi_past_year_adult_18_plus,Serious Mental Illness in Past Year,percent,descriptive,Past-year serious mental illness among adults aged 18 or older,SAMHSA,samhsa-nsduh-sae-2023-2024
+nsduh_mde_past_year_adult_18_plus,Major Depressive Episode in Past Year,percent,descriptive,Past-year major depressive episode among adults aged 18 or older,SAMHSA,samhsa-nsduh-sae-2023-2024

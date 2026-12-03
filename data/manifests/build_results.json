@@ -1,12 +1,15 @@
 {
   "row_counts": {
     "dim_geography": 52,
-    "dim_measure": 15,
-    "fact_state_prevalence": 0,
+    "dim_measure": 18,
+    "fact_state_prevalence": 181,
+    "fact_state_system_performance": 14,
+    "fact_tdo_admissions": 10,
+    "fact_dbhds_operational_snapshot": 6,
     "fact_facility_services": 1411,
     "fact_ipf_quality": 21165,
     "fact_state_quality": 728,
-    "fact_data_quality": 6
+    "fact_data_quality": 9
   },
   "reconciliation": {
     "checks": [
@@ -47,6 +50,30 @@
         "status": "PASS"
       },
       {
+        "check": "nsduh_ci_complete",
+        "expected": 0,
+        "actual": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "nsduh_virginia_latest_measures",
+        "expected": 3,
+        "actual": 3,
+        "status": "PASS"
+      },
+      {
+        "check": "dbhds_report_page_provenance",
+        "expected": 0,
+        "actual": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "tdo_years_unique",
+        "expected": 0,
+        "actual": 0,
+        "status": "PASS"
+      },
+      {
         "check": "fact_ipf_quality_warehouse_row_count",
         "expected": 21165,
         "actual": 21165,
@@ -63,9 +90,33 @@
         "expected": 1411,
         "actual": 1411,
         "status": "PASS"
+      },
+      {
+        "check": "fact_state_prevalence_warehouse_row_count",
+        "expected": 181,
+        "actual": 181,
+        "status": "PASS"
+      },
+      {
+        "check": "fact_state_system_performance_warehouse_row_count",
+        "expected": 14,
+        "actual": 14,
+        "status": "PASS"
+      },
+      {
+        "check": "fact_tdo_admissions_warehouse_row_count",
+        "expected": 10,
+        "actual": 10,
+        "status": "PASS"
+      },
+      {
+        "check": "fact_dbhds_operational_snapshot_warehouse_row_count",
+        "expected": 6,
+        "actual": 6,
+        "status": "PASS"
       }
     ],
-    "passed": 9,
+    "passed": 17,
     "failed": 0
   },
   "warehouse": "D:\\prj\\behavioral-health-analytics-lab\\data\\warehouse\\behavioral_health.duckdb"

@@ -1,0 +1,11 @@
+fiscal_year,average_daily_evaluations,average_daily_executed_tdos,average_daily_state_hospital_tdo_admissions,total_evaluations,total_tdos_executed,total_state_hospital_tdo_admissions,percent_evaluations_resulting_in_tdos,estimated_percent_tdo_admits_private_community,percent_tdo_admits_state_hospitals,report_page,source_id,source_url
+2015,229,68,6,83701,24889,2192,29.7,91.2,8.8,1,dbhds-bed-census-2026,https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf
+2016,262,71,9.6,96041,25798,3497,26.9,86.5,13.5,1,dbhds-bed-census-2026,https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf
+2017,256,71,10.5,93482,25852,3827,27.7,84.6,15.4,1,dbhds-bed-census-2026,https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf
+2018,251,70,14.7,91718,25679,5357,28,80.6,19.4,1,dbhds-bed-census-2026,https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf
+2019,239,69,18.2,87490,25205,6649,28.8,76.1,23.9,1,dbhds-bed-census-2026,https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf
+2020,208,64,14.8,75805,23512,5412,31.4,77,23,1,dbhds-bed-census-2026,https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf
+2021,187,63,14.4,68421,22864,5240,33.4,77.1,22.9,1,dbhds-bed-census-2026,https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf
+2022,178,58,8.2,64767,21099,3005,32.6,85.8,14.2,1,dbhds-bed-census-2026,https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf
+2023,159,56,7.2,57980,20255,2642,34.9,87,13,1,dbhds-bed-census-2026,https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf
+2024,156,57,6.5,56895,20725,2378,36.4,88.5,11.5,1,dbhds-bed-census-2026,https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf

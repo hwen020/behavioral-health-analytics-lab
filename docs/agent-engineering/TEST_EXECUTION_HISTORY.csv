@@ -5,3 +5,5 @@ timestamp_utc,command,status,passed,failed,skipped,evidence
 2026-12-03T22:48:00Z,pytest -q,PASS,15,0,0,reconciliation and transform coverage
 2026-12-03T22:48:00Z,privacy_scan.py,PASS,1,0,0,excluded local dependency caches
 2026-12-03T22:48:00Z,ruff check .,PASS,1,0,0,project sources only
+2026-12-04T00:10:00Z,pytest -q,PASS,25,0,0,SAMHSA/DBHDS/report/PowerBI/Snowflake coverage
+2026-12-04T00:10:00Z,build_from_curated,PASS,10,0,0,17 reconciliation checks passed

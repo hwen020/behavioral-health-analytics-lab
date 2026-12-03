@@ -2,6 +2,7 @@ import json
 
 from scripts.build_metadata import main as build_metadata
 from src.analytics.cms_research import write_outputs
+from src.analytics.government_research import write_studies
 from src.paths import MANIFESTS, WAREHOUSE
 from src.reporting.reports import build_all
 from src.validation.reconciliation import reconcile
@@ -13,6 +14,7 @@ def main() -> None:
     row_counts = build_warehouse()
     write_outputs()
     build_all()
+    write_studies()
     validation = reconcile()
     if validation["failed"]:
         raise RuntimeError(f"Reconciliation failed: {validation['failed']} check(s)")

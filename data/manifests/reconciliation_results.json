@@ -37,6 +37,30 @@
       "status": "PASS"
     },
     {
+      "check": "nsduh_ci_complete",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "nsduh_virginia_latest_measures",
+      "expected": 3,
+      "actual": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "dbhds_report_page_provenance",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "tdo_years_unique",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
       "check": "fact_ipf_quality_warehouse_row_count",
       "expected": 21165,
       "actual": 21165,
@@ -53,8 +77,32 @@
       "expected": 1411,
       "actual": 1411,
       "status": "PASS"
+    },
+    {
+      "check": "fact_state_prevalence_warehouse_row_count",
+      "expected": 181,
+      "actual": 181,
+      "status": "PASS"
+    },
+    {
+      "check": "fact_state_system_performance_warehouse_row_count",
+      "expected": 14,
+      "actual": 14,
+      "status": "PASS"
+    },
+    {
+      "check": "fact_tdo_admissions_warehouse_row_count",
+      "expected": 10,
+      "actual": 10,
+      "status": "PASS"
+    },
+    {
+      "check": "fact_dbhds_operational_snapshot_warehouse_row_count",
+      "expected": 6,
+      "actual": 6,
+      "status": "PASS"
     }
   ],
-  "passed": 9,
+  "passed": 17,
   "failed": 0
 }

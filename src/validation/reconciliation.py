@@ -11,6 +11,9 @@ def reconcile() -> dict:
     facility = pd.read_csv(CURATED / "ipf_quality.csv")
     services = pd.read_csv(CURATED / "facility_services.csv")
     measures = pd.read_csv(CURATED / "dim_measure.csv")
+    prevalence = pd.read_csv(CURATED / "state_prevalence.csv")
+    performance = pd.read_csv(CURATED / "state_system_performance.csv")
+    tdo = pd.read_csv(CURATED / "tdo_admissions.csv")
     checks = [
         {
             "check": "facility_measure_key_unique",
@@ -56,6 +59,39 @@ def reconcile() -> dict:
             "actual": int(services["state"].eq("VA").sum()),
             "status": "PASS" if services["state"].eq("VA").sum() == 36 else "FAIL",
         },
+        {
+            "check": "nsduh_ci_complete",
+            "expected": 0,
+            "actual": int(prevalence[["lower_ci", "upper_ci"]].isna().any(axis=1).sum()),
+            "status": (
+                "PASS" if prevalence[["lower_ci", "upper_ci"]].notna().all().all()
+                else "FAIL"
+            ),
+        },
+        {
+            "check": "nsduh_virginia_latest_measures",
+            "expected": 3,
+            "actual": int(len(prevalence[prevalence["state"].eq("Virginia")].drop_duplicates(
+                "measure_id"
+            ))),
+            "status": (
+                "PASS"
+                if prevalence[prevalence["state"].eq("Virginia")]["measure_id"].nunique() == 3
+                else "FAIL"
+            ),
+        },
+        {
+            "check": "dbhds_report_page_provenance",
+            "expected": 0,
+            "actual": int(performance["report_page"].isna().sum()),
+            "status": "PASS" if performance["report_page"].notna().all() else "FAIL",
+        },
+        {
+            "check": "tdo_years_unique",
+            "expected": 0,
+            "actual": int(tdo["fiscal_year"].duplicated().sum()),
+            "status": "PASS" if tdo["fiscal_year"].is_unique else "FAIL",
+        },
     ]
     database = WAREHOUSE / "behavioral_health.duckdb"
     with duckdb.connect(str(database), read_only=True) as connection:
@@ -63,6 +99,12 @@ def reconcile() -> dict:
             "fact_ipf_quality": len(facility),
             "fact_state_quality": len(state),
             "fact_facility_services": len(services),
+            "fact_state_prevalence": len(prevalence),
+            "fact_state_system_performance": len(performance),
+            "fact_tdo_admissions": len(tdo),
+            "fact_dbhds_operational_snapshot": len(
+                pd.read_csv(CURATED / "dbhds_operational_snapshots.csv")
+            ),
         }.items():
             actual = connection.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
             checks.append({

@@ -1,0 +1,39 @@
+{
+  "source": "Virginia DBHDS and Virginia Reports to the General Assembly",
+  "download_method": "bounded direct official HTTPS download",
+  "reports": [
+    {
+      "dataset_id": "virginia_dbhds_hospital_snapshot",
+      "file": "dbhds-bed-census-2026.pdf",
+      "url": "https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf",
+      "publication_year": 2026,
+      "observation_period": "FY2013-FY2024 and 2024-12-23 snapshot",
+      "bytes": 321459,
+      "sha256": "22CEF05C450DADD39DD9796BC66219544E3B9D60289315AE51E9AEACB082C4D9",
+      "pages_extracted": [1, 3, 4],
+      "status": "PASS"
+    },
+    {
+      "dataset_id": "virginia_dbhds_annual_2024",
+      "file": "dbhds-annual-report-2024.pdf",
+      "url": "https://rga.lis.virginia.gov/Published/2026/RD182/PDF",
+      "publication_year": 2026,
+      "observation_period": "FY2024",
+      "bytes": 1973234,
+      "sha256": "CED1C40302F3AB382BFD41FA2A93B3FCB838E857C277687B5520E59DB2CA4341",
+      "pages_extracted": [5, 8],
+      "status": "PASS"
+    },
+    {
+      "dataset_id": "virginia_dbhds_annual_2025",
+      "file": "dbhds-annual-report-2025.pdf",
+      "url": "https://rga.lis.virginia.gov/Published/2026/RD183/PDF",
+      "publication_year": 2026,
+      "observation_period": "FY2025",
+      "bytes": 1230472,
+      "sha256": "72B79C2183F88376B5EDFEB96C1A01A335D600A8309593E234C3893431425D00",
+      "pages_extracted": [7, 9],
+      "status": "PASS"
+    }
+  ]
+}

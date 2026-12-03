@@ -1,0 +1,50 @@
+table FactStatePrevalence
+    lineageTag: fa0c2e22-6a75-4b8e-bbb8-0d3f40c9e2b6
+
+    column Year
+        dataType: int64
+        summarizeBy: none
+        sourceColumn: year
+
+    column State
+        dataType: string
+        summarizeBy: none
+        sourceColumn: state
+
+    column MeasureId
+        dataType: string
+        summarizeBy: none
+        sourceColumn: measure_id
+
+    column Estimate
+        dataType: double
+        summarizeBy: none
+        sourceColumn: estimate
+
+    column LowerCi
+        dataType: double
+        summarizeBy: none
+        sourceColumn: lower_ci
+
+    column UpperCi
+        dataType: double
+        summarizeBy: none
+        sourceColumn: upper_ci
+
+    column NationalEstimate
+        dataType: double
+        summarizeBy: none
+        sourceColumn: national_estimate
+
+    measure `Prevalence Estimate` = AVERAGE(FactStatePrevalence[Estimate])
+        formatString: 0.0
+
+    measure `Prevalence Lower CI` = AVERAGE(FactStatePrevalence[LowerCi])
+        formatString: 0.0
+
+    measure `Prevalence Upper CI` = AVERAGE(FactStatePrevalence[UpperCi])
+        formatString: 0.0
+
+    partition FactStatePrevalence = m
+        mode: import
+        source = Csv.Document(File.Contents(BhaRoot & "data\curated\state_prevalence.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv])

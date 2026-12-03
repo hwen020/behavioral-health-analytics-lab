@@ -23,6 +23,9 @@ def build_workbook(path: Path = DELIVERABLES / "behavioral-health-analysis-workb
     sources = {
         "Executive Summary": _read("state_prevalence.csv"),
         "Virginia Overview": _read("state_prevalence.csv"),
+        "State Hospital Capacity": _read("tdo_admissions.csv"),
+        "CSB Performance": _read("state_system_performance.csv"),
+        "DBHDS Snapshots": _read("dbhds_operational_snapshots.csv"),
         "Facility Services": _read("facility_services.csv"),
         "CMS Quality": _read("ipf_quality.csv"),
         "Data Quality": _read("data_quality.csv"),
@@ -106,6 +109,14 @@ def build_reports() -> None:
             f"{quality[quality['state'].eq('VA')]['facility_id'].nunique()} Virginia facilities."
         ),
         "Missing or suppressed values are not converted to zero. Cross-source results are descriptive and do not establish causality.",
+        (
+            "SAMHSA NSDUH 2023–2024 official state estimates are now included for any mental "
+            "illness, serious mental illness, and major depressive episode among adults."
+        ),
+        (
+            "Virginia DBHDS FY2024/FY2025 annual-report counts and FY2015–FY2024 TDO admissions "
+            "are included with report page citations."
+        ),
         disclaimer,
     ]
     virginia_quality = state_quality[state_quality["state"].eq("VA")]
@@ -142,6 +153,15 @@ def build_reports() -> None:
         quality[quality["state"].eq("VA")][
             ["facility_name", "measure_id", "score_text"]
         ].head(30).astype(str).values.tolist()),
+        ("Virginia State Hospital and System Operations", [
+            "The DBHDS Bed Census 2026 report supports an FY2015–FY2024 TDO/admission series and dated operational snapshots.",
+            "FY2024 and FY2025 annual reports preserve unduplicated client/service counts at their official program definitions.",
+        ], [
+            ["Fiscal year", "State hospital TDO admissions", "Share of TDO admissions to state hospitals"]
+        ] + _read("tdo_admissions.csv")[
+            ["fiscal_year", "total_state_hospital_tdo_admissions",
+             "percent_tdo_admits_state_hospitals"]
+        ].astype(str).values.tolist()),
         ("Data Quality and Limitations", [
             "Reporting coverage, missingness, suppression, measure-direction changes, and period alignment are explicit.",
             "No patient-level matching, diagnosis, or causal inference is performed.",
@@ -162,9 +182,11 @@ def build_reports() -> None:
     ])
     _pdf(REPORTS / "virginia-behavioral-health-case-study.pdf", [
         ("Virginia Behavioral Health Operations Case Study", [
-            "The case study is constrained to verified Virginia aggregate operational snapshots and source periods.",
+            "FY2015–FY2024 DBHDS state-hospital TDO admissions rose from 2,192 to 2,378 overall after peaking at 6,649 in FY2019; the FY2024 count was 64.2% below the peak.",
+            "The FY2024 share of TDO admissions entering state hospitals was 11.5%, compared with 23.9% in FY2019; this is a service-flow measure, not prevalence.",
+            "As of December 23, 2024, 60.2% of Virginia state hospital beds were occupied by patients with a forensic legal status.",
             "Census, licensed capacity, and waitlist are separate operational measures and are not population prevalence.",
-            "Further historical analysis remains unavailable unless a consistent official time series is found and validated.",
+            "No inferential trend model is applied to ten annual aggregate observations.",
         ], []),
     ])
 

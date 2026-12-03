@@ -1,7 +1,10 @@
 check_id,dataset_id,check_name,status,detail,checked_at
-cms_ipfqr-nonempty_facility_rows,cms_ipfqr,nonempty_facility_rows,PASS,21165 long-form quality rows,2026-11-30T21:24:08.581263+00:00
-cms_ipfqr-unique_facility_measure_period,cms_ipfqr,unique_facility_measure_period,PASS,0 duplicate keys,2026-11-30T21:24:08.581263+00:00
-cms_ipfqr-source_id_complete,cms_ipfqr,source_id_complete,PASS,0 missing source IDs,2026-11-30T21:24:08.581263+00:00
-cms_ipfqr-suppressed_scores_preserved,cms_ipfqr,suppressed_scores_preserved,PASS,5036 unavailable numeric scores retained as missing,2026-11-30T21:24:08.581263+00:00
-cms_ipfqr_state-state_benchmark_rows,cms_ipfqr_state,state_benchmark_rows,PASS,728 state-measure rows,2026-11-30T21:24:08.581263+00:00
-cms_ipfqr-virginia_facilities_present,cms_ipfqr,virginia_facilities_present,PASS,36 Virginia facilities,2026-11-30T21:24:08.581263+00:00
+cms_ipfqr-nonempty_facility_rows,cms_ipfqr,nonempty_facility_rows,PASS,21165 long-form quality rows,2026-12-03T23:38:32.852569+00:00
+cms_ipfqr-unique_facility_measure_period,cms_ipfqr,unique_facility_measure_period,PASS,0 duplicate keys,2026-12-03T23:38:32.852569+00:00
+cms_ipfqr-source_id_complete,cms_ipfqr,source_id_complete,PASS,0 missing source IDs,2026-12-03T23:38:32.852569+00:00
+cms_ipfqr-suppressed_scores_preserved,cms_ipfqr,suppressed_scores_preserved,PASS,5036 unavailable numeric scores retained as missing,2026-12-03T23:38:32.852569+00:00
+cms_ipfqr_state-state_benchmark_rows,cms_ipfqr_state,state_benchmark_rows,PASS,728 state-measure rows,2026-12-03T23:38:32.852569+00:00
+cms_ipfqr-virginia_facilities_present,cms_ipfqr,virginia_facilities_present,PASS,36 Virginia facilities,2026-12-03T23:38:32.852569+00:00
+samhsa_nsduh_state-state_estimate_confidence_intervals,samhsa_nsduh_state,state_estimate_confidence_intervals,PASS,181 official state/national estimate rows,2026-12-03T23:38:32.852569+00:00
+samhsa_nsduh_state-virginia_latest_measures_present,samhsa_nsduh_state,virginia_latest_measures_present,PASS,3 Virginia prevalence measures,2026-12-03T23:38:32.852569+00:00
+virginia_dbhds-annual_system_metrics,virginia_dbhds,annual_system_metrics,PASS,14 page-cited state system metrics,2026-12-03T23:38:32.852569+00:00

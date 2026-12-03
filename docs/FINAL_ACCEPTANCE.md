@@ -1,24 +1,24 @@
 # Final Acceptance — Preview Build
 
-This acceptance table reports actual verification as of 2026-11-30. Incomplete capabilities are not
+This acceptance table reports actual verification as of 2026-12-03. Incomplete capabilities are not
 represented as passed.
 
 | Deliverable | Status | Evidence |
 |---|---|---|
-| SAMHSA discovered datasets | PARTIAL | 4 official products in `config/datasets.yml` and source inventory |
-| SAMHSA downloaded datasets | BLOCKED | `data/manifests/samhsa_browser_downloads.jsonl`; AWS WAF challenge |
-| SAMHSA analyzed datasets | BLOCKED | No valid SAMHSA artifact persisted |
-| DBHDS discovered datasets | PARTIAL | Census/waitlist and CSB dashboard official pages verified |
-| DBHDS downloaded/extracted datasets | BLOCKED | No public bulk export or REST endpoint discovered |
-| DBHDS analyzed datasets | BLOCKED | No validated DBHDS aggregate |
+| SAMHSA discovered datasets | PARTIAL | 4 report products plus official Data Tools route in `config/datasets.yml` |
+| SAMHSA downloaded datasets | PARTIAL | 5 official Data Tools CSV exports; main-report assets remain WAF-blocked |
+| SAMHSA analyzed datasets | PARTIAL | NSDUH AMI, SMI, and MDE state/national aggregate estimates |
+| DBHDS discovered datasets | PARTIAL | Dashboards, FY2024/FY2025 annual reports, and Bed Census report |
+| DBHDS downloaded/extracted datasets | PARTIAL | 3 static PDFs and 20 page-cited aggregate rows |
+| DBHDS analyzed datasets | PARTIAL | TDO operations, FY2024/FY2025 service counts, and dated capacity snapshots |
 | CMS discovered datasets | PASS | 3 IPFQR CSV artifacts and official catalog pages |
 | CMS downloaded datasets | PASS | 3 files with checksums in `data/manifests/download_manifest.jsonl` |
 | CMS analyzed datasets | PASS | `research/studies/cms_ipfqr_study.md` |
-| Actual dataset years | PASS | 2022–2025 CMS measure windows; 2026-11-12 catalog release |
-| Actual raw file count | PASS | 3 CMS CSV files persisted locally and excluded from Git |
-| Actual ingested rows | PASS | 21,165 facility-measure, 728 state-measure, 1,411 facilities |
-| Warehouse tables | PASS | 7 tables in `data/warehouse/row_counts.json` |
-| Research studies completed | PARTIAL | Study 3 and Study 7; remaining studies lack required legal inputs |
+| Actual dataset years | PASS | NSDUH 2023–2024 plus historical national series; DBHDS FY2015–FY2025; CMS 2022–2025 |
+| Actual raw file count | PASS | 3 CMS CSV, 5 NSDUH exports, and 3 DBHDS PDFs persisted locally |
+| Actual ingested rows | PASS | 181 NSDUH, 14 state-system, 10 TDO, 6 snapshots, 21,165 CMS facility, 728 CMS state, 1,411 facilities |
+| Warehouse tables | PASS | 10 tables in `data/warehouse/row_counts.json` |
+| Research studies completed | PARTIAL | Studies 1, 2, 3, and 7; remaining studies lack required legal inputs |
 | Snowflake runtime verification | BLOCKED | No configured account; `sql/snowflake/` provided |
 | Power BI Desktop verification | BLOCKED | Microsoft installer reached required Windows UAC |
 | PBIX availability | NOT_APPLICABLE | No PBIX fabricated |
@@ -26,7 +26,7 @@ represented as passed.
 | DAX validation | PARTIAL | Static source validation only; Desktop runtime unavailable |
 | Excel validation | PASS | Automated workbook/tab validation |
 | PDF validation | PASS | Four generated nonempty PDFs |
-| Automated tests | PASS | 11 passed, 0 failed |
+| Automated tests | PASS | 25 passed, 0 failed; 17 reconciliation checks |
 | GitHub Actions | PASS | https://github.com/hwen020/behavioral-health-analytics-lab/actions |
 | Latest verified commit | PASS | Final tagged commit on `main`; exact SHA and CI link are recorded in `CI_HISTORY.csv` |
 | Release version | PASS | `v0.1.0-preview` (honest preview because blocked inputs/runtime integrations remain) |

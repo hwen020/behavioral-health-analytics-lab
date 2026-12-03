@@ -8,9 +8,10 @@ with a Virginia focus and official national benchmarks.
 
 ## Status
 
-**Preview release:** the current build is a live, tested CMS IPFQR implementation. SAMHSA, Virginia
-DBHDS, Snowflake runtime, and Power BI Desktop runtime limitations are recorded rather than
-represented as complete. Large raw government files are not committed. Official source URLs,
+**Preview release:** the current build is a live, tested CMS IPFQR, SAMHSA NSDUH, and Virginia DBHDS
+aggregate implementation. Remaining SAMHSA products, dashboard-only DBHDS measures, Snowflake
+runtime, and Power BI Desktop limitations are recorded rather than represented as complete. Large
+raw government files are not committed. Official source URLs,
 checksums, observation periods, row counts, and methodological limitations are recorded before
 results enter the public demo.
 
@@ -30,6 +31,11 @@ results enter the public demo.
 - Virginia screening for metabolic disorders: 90% versus 81% national
 - Virginia 30-day follow-up: 57.7% versus 60.1% national
 - Virginia medication continuation: 74.1% versus 77.0% national
+- SAMHSA NSDUH 2023–2024 Virginia any mental illness: 23.1% (95% CI 21.0–25.4)
+- Virginia serious mental illness: 5.5% (95% CI 4.6–6.6)
+- Virginia major depressive episode: 8.3% (95% CI 7.1–9.6)
+- DBHDS FY2024 state-hospital TDO admissions: 2,378, down 64.2% from the FY2019 peak
+- December 23, 2024 forensic-status share of Virginia state-hospital beds: 60.2%
 
 These are descriptive CMS quality measures with distinct reporting periods and are not a composite
 hospital ranking.

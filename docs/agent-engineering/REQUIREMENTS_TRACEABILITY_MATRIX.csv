@@ -9,5 +9,5 @@ R007,Power BI source assets,PARTIAL,powerbi,DAX/M/theme and PBIP present; Deskto
 R008,Responsive Streamlit dashboard,IMPLEMENTED,app/streamlit_app.py,Desktop and 390px public browser acceptance passed
 R009,Excel workbook,IMPLEMENTED,src/reporting/reports.py,Generated after data ingestion
 R010,PDF reports,IMPLEMENTED,src/reporting/reports.py,Generated after data ingestion
-R011,Automated tests,IMPLEMENTED,tests,11 tests pass locally and in GitHub CI
+R011,Automated tests,IMPLEMENTED,tests,25 tests pass locally; CI pending checkpoint rerun
 R012,Free deployment,IMPLEMENTED,render.yaml,Live HTTPS Render service and health endpoint verified

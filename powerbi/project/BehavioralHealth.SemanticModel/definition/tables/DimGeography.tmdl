@@ -1,0 +1,21 @@
+table DimGeography
+    lineageTag: 0f8d3c7e-ea0c-4e6a-a65d-d1e50cba50f4
+
+    column GeographyCode
+        dataType: string
+        summarizeBy: none
+        sourceColumn: state
+
+    column GeographyName
+        dataType: string
+        summarizeBy: none
+        sourceColumn: geography_name
+
+    column GeographyType
+        dataType: string
+        summarizeBy: none
+        sourceColumn: geography_type
+
+    partition DimGeography = m
+        mode: import
+        source = Csv.Document(File.Contents(BhaRoot & "data\curated\dim_geography.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv])

@@ -23,19 +23,22 @@ ruff check .
 - Live demo: `https://behavioral-health-analytics-lab.onrender.com`
 - Preview release: `v0.1.0-preview`
 - CMS artifacts: 3 downloaded and checksummed
-- Curated data: 21,165 facility-measure, 728 state-measure, 1,411 facility rows
-- Warehouse: 7 analytical tables
-- Tests: 15 passing
-- Reconciliation: 9 checks passing
+- SAMHSA official interactive exports: 5 CSV exports
+- DBHDS official PDFs: 3 reports downloaded and page-cited
+- Curated data: 181 NSDUH rows, 14 state-system rows, 10 TDO years, 6 DBHDS snapshots,
+  21,165 facility-measure rows, 728 state-measure rows, and 1,411 facilities
+- Warehouse: 10 analytical tables
+- Tests: 25 passing
+- Reconciliation: 17 checks passing
 - CI: passing
 - Deployment: live and browser-verified
 
 ## Safe next priorities
 
-1. Add a small official SAMHSA aggregate only if a lawful machine-readable URL becomes available.
-2. Add verified DBHDS aggregate only if an official public export/static document is found.
+1. Extend SAMHSA through the official Data Tools export controls for additional lawful outcomes.
+2. Extend DBHDS only from official static reports or a confirmed public export.
 3. Improve coverage-oriented tests and research documentation without inventing observations.
-4. Run Power BI validation after a human approves the official installer UAC prompt.
+4. Run Power BI validation after a human approves the official installer UAC prompt and disk has space.
 5. Run Snowflake validation only if authorized environment variables are explicitly configured.
 
 ## Do not redo

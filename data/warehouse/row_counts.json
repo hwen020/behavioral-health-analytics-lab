@@ -1,9 +1,12 @@
 {
   "dim_geography": 52,
-  "dim_measure": 15,
-  "fact_state_prevalence": 0,
+  "dim_measure": 18,
+  "fact_state_prevalence": 181,
+  "fact_state_system_performance": 14,
+  "fact_tdo_admissions": 10,
+  "fact_dbhds_operational_snapshot": 6,
   "fact_facility_services": 1411,
   "fact_ipf_quality": 21165,
   "fact_state_quality": 728,
-  "fact_data_quality": 6
+  "fact_data_quality": 9
 }

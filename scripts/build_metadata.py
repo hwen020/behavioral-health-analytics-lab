@@ -51,7 +51,7 @@ def main() -> None:
         }
         for code, name in STATE_NAMES.items()
     ]).to_csv(CURATED / "dim_geography.csv", index=False)
-    pd.DataFrame([{
+    cms_measures = pd.DataFrame([{
         "measure_id": measure_id,
         "measure_label": LABELS[measure_id],
         "unit": unit,
@@ -59,12 +59,44 @@ def main() -> None:
         "definition": LABELS[measure_id],
         "source_agency": "CMS",
         "source_id": SOURCE_ID,
-    } for measure_id, _, unit, direction, _, _ in MEASURES]).to_csv(
+    } for measure_id, _, unit, direction, _, _ in MEASURES])
+    public_measures = pd.DataFrame([
+        {
+            "measure_id": "nsduh_ami_past_year_adult_18_plus",
+            "measure_label": "Any Mental Illness in Past Year",
+            "unit": "percent",
+            "direction": "descriptive",
+            "definition": "Past-year any mental illness among adults aged 18 or older",
+            "source_agency": "SAMHSA",
+            "source_id": "samhsa-nsduh-sae-2023-2024",
+        },
+        {
+            "measure_id": "nsduh_smi_past_year_adult_18_plus",
+            "measure_label": "Serious Mental Illness in Past Year",
+            "unit": "percent",
+            "direction": "descriptive",
+            "definition": "Past-year serious mental illness among adults aged 18 or older",
+            "source_agency": "SAMHSA",
+            "source_id": "samhsa-nsduh-sae-2023-2024",
+        },
+        {
+            "measure_id": "nsduh_mde_past_year_adult_18_plus",
+            "measure_label": "Major Depressive Episode in Past Year",
+            "unit": "percent",
+            "direction": "descriptive",
+            "definition": "Past-year major depressive episode among adults aged 18 or older",
+            "source_agency": "SAMHSA",
+            "source_id": "samhsa-nsduh-sae-2023-2024",
+        },
+    ])
+    pd.concat([cms_measures, public_measures], ignore_index=True).to_csv(
         CURATED / "dim_measure.csv", index=False
     )
     quality = pd.read_csv(CURATED / "ipf_quality.csv")
     facility = pd.read_csv(CURATED / "facility_services.csv")
     cms_state = pd.read_csv(CURATED / "cms_state_quality.csv")
+    prevalence = pd.read_csv(CURATED / "state_prevalence.csv")
+    dbhds_system = pd.read_csv(CURATED / "state_system_performance.csv")
     checks = [
         ("cms_ipfqr", "nonempty_facility_rows", "PASS" if len(quality) else "FAIL",
          f"{len(quality)} long-form quality rows"),
@@ -82,6 +114,15 @@ def main() -> None:
         ("cms_ipfqr", "virginia_facilities_present",
          "PASS" if facility["state"].eq("VA").any() else "FAIL",
          f"{facility.state.eq('VA').sum()} Virginia facilities"),
+        ("samhsa_nsduh_state", "state_estimate_confidence_intervals",
+         "PASS" if prevalence[["lower_ci", "upper_ci"]].notna().all().all() else "FAIL",
+         f"{len(prevalence)} official state/national estimate rows"),
+        ("samhsa_nsduh_state", "virginia_latest_measures_present",
+         "PASS" if len(prevalence[prevalence.state.eq("Virginia")]) == 3 else "FAIL",
+         f"{len(prevalence[prevalence.state.eq('Virginia')])} Virginia prevalence measures"),
+        ("virginia_dbhds", "annual_system_metrics",
+         "PASS" if dbhds_system["report_page"].notna().all() else "FAIL",
+         f"{len(dbhds_system)} page-cited state system metrics"),
     ]
     checked_at = datetime.now(timezone.utc).isoformat()
     pd.DataFrame([{
@@ -94,15 +135,10 @@ def main() -> None:
     } for source, name, status, detail in checks]).to_csv(
         CURATED / "data_quality.csv", index=False
     )
-    pd.DataFrame(columns=[
-        "year", "state", "measure_id", "estimate", "lower_ci", "upper_ci",
-        "national_estimate", "measure_label", "unit", "observation_period",
-        "population_group", "source_agency", "source_id",
-    ]).to_csv(CURATED / "state_prevalence.csv", index=False)
     result = {
         "sources": len(source_catalog),
         "geographies": len(STATE_NAMES),
-        "measures": len(MEASURES),
+        "measures": len(cms_measures) + len(public_measures),
         "quality_checks": len(checks),
     }
     MANIFESTS.mkdir(parents=True, exist_ok=True)

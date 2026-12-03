@@ -1,0 +1,31 @@
+table DimMeasure
+    lineageTag: 8f13e6c4-6bd7-45db-afb5-2b1abfb2a101
+
+    column MeasureId
+        dataType: string
+        summarizeBy: none
+        sourceColumn: measure_id
+
+    column MeasureLabel
+        dataType: string
+        summarizeBy: none
+        sourceColumn: measure_label
+
+    column Unit
+        dataType: string
+        summarizeBy: none
+        sourceColumn: unit
+
+    column Direction
+        dataType: string
+        summarizeBy: none
+        sourceColumn: direction
+
+    column Definition
+        dataType: string
+        summarizeBy: none
+        sourceColumn: definition
+
+    partition DimMeasure = m
+        mode: import
+        source = Csv.Document(File.Contents(BhaRoot & "data\curated\dim_measure.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv])

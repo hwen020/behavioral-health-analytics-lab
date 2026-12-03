@@ -53,6 +53,9 @@ quality = load_curated("ipf_quality")
 facilities = load_curated("facility_services")
 quality_checks = load_curated("data_quality")
 sources = load_curated("source_catalog")
+state_system = load_curated("state_system_performance")
+tdo_admissions = load_curated("tdo_admissions")
+dbhds_snapshots = load_curated("dbhds_operational_snapshots")
 
 
 def export_table(frame: pd.DataFrame, stem: str) -> None:
@@ -145,12 +148,57 @@ elif page == "CMS Quality Benchmarking":
     st.dataframe(selected, hide_index=True, use_container_width=True)
     source_caption(selected)
     export_table(selected, "cms-quality")
-elif page in {"Virginia State Hospitals", "Community Services Boards"}:
-    st.info("No verified, versioned aggregate dataset for this view is available in the current build.")
-    st.write(
-        "The repository records official discovery evidence and does not substitute invented "
-        "census, capacity, waitlist, or CSB performance values."
+elif page == "Virginia State Hospitals":
+    metric = st.selectbox(
+        "Operational measure",
+        sorted(tdo_admissions.columns.intersection({
+            "average_daily_state_hospital_tdo_admissions",
+            "total_state_hospital_tdo_admissions",
+            "percent_tdo_admits_state_hospitals",
+        })),
+        format_func=lambda value: value.replace("_", " ").title(),
     )
+    st.plotly_chart(
+        px.line(
+            tdo_admissions,
+            x="fiscal_year",
+            y=metric,
+            markers=True,
+            labels={"fiscal_year": "Fiscal year", metric: metric.replace("_", " ").title()},
+            title=f"Virginia state-hospital TDO indicator: {metric.replace('_', ' ').title()}",
+        ),
+        use_container_width=True,
+    )
+    st.caption("Source: Virginia DBHDS, Bed Census 2026, page 1. Observation: FY2015–FY2024.")
+    st.subheader("Verified capacity and forensic-status snapshots")
+    st.dataframe(dbhds_snapshots, hide_index=True, use_container_width=True)
+    st.caption(
+        "Snapshots retain their exact dates and do not represent a fabricated daily or monthly series."
+    )
+    export_table(tdo_admissions, "virginia-tdo-admissions")
+elif page == "Community Services Boards":
+    csb = state_system[
+        state_system["metric_id"].eq("dbhds_csb_unduplicated_people")
+        | state_system["metric_id"].eq("dbhds_state_facility_people")
+    ]
+    st.plotly_chart(
+        px.bar(
+            csb,
+            x="fiscal_year",
+            y="value",
+            color="metric_label",
+            barmode="group",
+            labels={"value": "Unduplicated people"},
+            title="Public system service recipients: CSBs and state facilities",
+        ),
+        use_container_width=True,
+    )
+    st.caption(
+        "Source: Virginia DBHDS FY2024 and FY2025 annual reports. "
+        "The two client populations may overlap and are not added into unique people."
+    )
+    st.dataframe(state_system, hide_index=True, use_container_width=True)
+    export_table(state_system, "virginia-state-system")
 elif page == "Treatment Episodes":
     st.info("Treatment episode microdata are intentionally not bundled with the public demo.")
     st.write(
@@ -198,11 +246,22 @@ elif page == "Data Quality":
 elif page == "Data Explorer":
     dataset = st.selectbox(
         "Dataset",
-        {"Prevalence": prevalence, "Facility services": facilities, "CMS quality": quality},
+        {
+            "Prevalence": prevalence,
+            "Facility services": facilities,
+            "CMS quality": quality,
+            "DBHDS system": state_system,
+            "DBHDS TDO admissions": tdo_admissions,
+        },
         format_func=lambda value: value,
     )
-    selected = {"Prevalence": prevalence, "Facility services": facilities,
-                "CMS quality": quality}[dataset]
+    selected = {
+        "Prevalence": prevalence,
+        "Facility services": facilities,
+        "CMS quality": quality,
+        "DBHDS system": state_system,
+        "DBHDS TDO admissions": tdo_admissions,
+    }[dataset]
     st.dataframe(selected, hide_index=True, use_container_width=True)
     export_table(selected, dataset.lower().replace(" ", "-"))
 elif page == "Source Catalog":

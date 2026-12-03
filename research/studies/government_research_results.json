@@ -1,0 +1,52 @@
+{
+  "nsduh": {
+    "population": "Adults aged 18 or older",
+    "latest_period": "2023-2024",
+    "virginia_measures": 3,
+    "state_rows": 153,
+    "national_series_rows": 28,
+    "results": [
+      {
+        "measure_id": "nsduh_ami_past_year_adult_18_plus",
+        "measure_label": "Any Mental Illness in Past Year",
+        "estimate": 23.1353258,
+        "lower_ci": 21.02367167,
+        "upper_ci": 25.39088857,
+        "national_estimate": 23.11562704,
+        "absolute_gap_pp": 0.019698760000000703,
+        "observation_period": "2023\u201324"
+      },
+      {
+        "measure_id": "nsduh_mde_past_year_adult_18_plus",
+        "measure_label": "Major Depressive Episode in Past Year",
+        "estimate": 8.25733564,
+        "lower_ci": 7.10778061,
+        "upper_ci": 9.57364918,
+        "national_estimate": NaN,
+        "absolute_gap_pp": NaN,
+        "observation_period": "2023\u201324"
+      },
+      {
+        "measure_id": "nsduh_smi_past_year_adult_18_plus",
+        "measure_label": "Serious Mental Illness in Past Year",
+        "estimate": 5.53051725,
+        "lower_ci": 4.60882109,
+        "upper_ci": 6.62373989,
+        "national_estimate": 5.61710224,
+        "absolute_gap_pp": -0.08658499000000042,
+        "observation_period": "2023\u201324"
+      }
+    ]
+  },
+  "dbhds": {
+    "period": "FY2015-FY2024",
+    "rows": 10,
+    "latest_fiscal_year": 2024,
+    "latest_tdo_admissions": 2378,
+    "latest_state_hospital_share_pct": 11.5,
+    "peak_fiscal_year": 2019,
+    "peak_tdo_admissions": 6649,
+    "decline_from_peak_pct": 64.23522334185591,
+    "snapshot_rows": 6
+  }
+}
