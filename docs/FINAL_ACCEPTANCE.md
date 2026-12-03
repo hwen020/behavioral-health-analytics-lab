@@ -29,7 +29,7 @@ represented as passed.
 | Automated tests | PASS | 25 passed, 0 failed; 17 reconciliation checks |
 | GitHub Actions | PASS | https://github.com/hwen020/behavioral-health-analytics-lab/actions |
 | Latest verified commit | PASS | Final tagged commit on `main`; exact SHA and CI link are recorded in `CI_HISTORY.csv` |
-| Release version | PASS | `v0.1.0-preview` (honest preview because blocked inputs/runtime integrations remain) |
+| Release version | PASS | `v0.2.0-preview` with 8 assets; honest preview because blocked inputs/runtime integrations remain |
 | Render deployment | PASS | `https://behavioral-health-analytics-lab.onrender.com` |
 | HTTPS and health | PASS | HTTPS home and `/_stcore/health` both returned 200 |
 | Live demo verification | PASS | Real browser rendered Executive and CMS Quality pages |

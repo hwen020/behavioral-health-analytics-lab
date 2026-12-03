@@ -21,7 +21,7 @@ ruff check .
 
 - Repository: `https://github.com/hwen020/behavioral-health-analytics-lab`
 - Live demo: `https://behavioral-health-analytics-lab.onrender.com`
-- Preview release: `v0.1.0-preview`
+- Current preview release: `v0.2.0-preview`
 - CMS artifacts: 3 downloaded and checksummed
 - SAMHSA official interactive exports: 5 CSV exports
 - DBHDS official PDFs: 3 reports downloaded and page-cited
@@ -32,7 +32,7 @@ ruff check .
 - Reconciliation: 17 checks passing
 - CI: passing
 - Deployment: live and browser-verified
-- Latest GitHub CI: `https://github.com/hwen020/behavioral-health-analytics-lab/actions/runs/47229980330`
+- Latest GitHub CI: `https://github.com/hwen020/behavioral-health-analytics-lab/actions/runs/47231417239`
 - Latest Render deployment commit: `e62927ada90b4f0340747ceff50d5830bcb0efee`
 - NSDUH raw interactive exports remain outside Git; versioned curated aggregates and checksums are
   committed.

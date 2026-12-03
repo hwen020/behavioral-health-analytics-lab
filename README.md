@@ -19,6 +19,8 @@ results enter the public demo.
 
 [https://behavioral-health-analytics-lab.onrender.com](https://behavioral-health-analytics-lab.onrender.com)
 
+[Download the current v0.2.0 preview release](https://github.com/hwen020/behavioral-health-analytics-lab/releases/tag/v0.2.0-preview)
+
 ![Desktop dashboard](docs/screenshots/dashboard-desktop.png)
 
 ![390px mobile dashboard](docs/screenshots/dashboard-mobile-390.png)
