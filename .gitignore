@@ -1,6 +1,9 @@
 .venv/
 .deps/
 .ruff/
+.testdeps/
+.deps-audit/
+.venv-audit/
 __pycache__/
 .pytest_cache/
 .ruff_cache/

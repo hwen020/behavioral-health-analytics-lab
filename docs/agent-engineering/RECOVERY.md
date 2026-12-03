@@ -25,7 +25,8 @@ ruff check .
 - CMS artifacts: 3 downloaded and checksummed
 - Curated data: 21,165 facility-measure, 728 state-measure, 1,411 facility rows
 - Warehouse: 7 analytical tables
-- Tests: 11 passing
+- Tests: 15 passing
+- Reconciliation: 9 checks passing
 - CI: passing
 - Deployment: live and browser-verified
 

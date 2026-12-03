@@ -2,3 +2,6 @@ timestamp_utc,command,status,passed,failed,skipped,evidence
 2026-11-30T20:02:00Z,pytest -q,PASS,10,0,0,terminal execution
 2026-11-30T20:07:00Z,privacy_scan.py,PASS,1,0,0,terminal execution
 2026-11-30T20:12:00Z,Streamlit AppTest smoke,PASS,1,0,0,terminal execution
+2026-12-03T22:48:00Z,pytest -q,PASS,15,0,0,reconciliation and transform coverage
+2026-12-03T22:48:00Z,privacy_scan.py,PASS,1,0,0,excluded local dependency caches
+2026-12-03T22:48:00Z,ruff check .,PASS,1,0,0,project sources only

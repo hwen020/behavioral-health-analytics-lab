@@ -8,5 +8,65 @@
     "fact_state_quality": 728,
     "fact_data_quality": 6
   },
+  "reconciliation": {
+    "checks": [
+      {
+        "check": "facility_measure_key_unique",
+        "expected": 0,
+        "actual": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "facility_directory_unique",
+        "expected": 0,
+        "actual": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "state_measure_key_unique",
+        "expected": 0,
+        "actual": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "quality_period_complete",
+        "expected": 0,
+        "actual": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "measure_metadata_covered",
+        "expected": 0,
+        "actual": 0,
+        "status": "PASS"
+      },
+      {
+        "check": "virginia_facilities_present",
+        "expected": 36,
+        "actual": 36,
+        "status": "PASS"
+      },
+      {
+        "check": "fact_ipf_quality_warehouse_row_count",
+        "expected": 21165,
+        "actual": 21165,
+        "status": "PASS"
+      },
+      {
+        "check": "fact_state_quality_warehouse_row_count",
+        "expected": 728,
+        "actual": 728,
+        "status": "PASS"
+      },
+      {
+        "check": "fact_facility_services_warehouse_row_count",
+        "expected": 1411,
+        "actual": 1411,
+        "status": "PASS"
+      }
+    ],
+    "passed": 9,
+    "failed": 0
+  },
   "warehouse": "D:\\prj\\behavioral-health-analytics-lab\\data\\warehouse\\behavioral_health.duckdb"
 }

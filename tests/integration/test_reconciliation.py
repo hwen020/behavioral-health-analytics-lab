@@ -1,0 +1,25 @@
+import duckdb
+import pandas as pd
+
+from src.paths import CURATED, WAREHOUSE
+from src.validation.reconciliation import reconcile
+
+
+def test_curated_grains_reconcile_to_warehouse():
+    result = reconcile()
+    assert result["failed"] == 0
+    facility = pd.read_csv(CURATED / "ipf_quality.csv")
+    state = pd.read_csv(CURATED / "cms_state_quality.csv")
+    services = pd.read_csv(CURATED / "facility_services.csv")
+    with duckdb.connect(str(WAREHOUSE / "behavioral_health.duckdb"), read_only=True) as db:
+        assert db.execute("SELECT COUNT(*) FROM fact_ipf_quality").fetchone()[0] == len(facility)
+        assert db.execute("SELECT COUNT(*) FROM fact_state_quality").fetchone()[0] == len(state)
+        assert db.execute("SELECT COUNT(*) FROM fact_facility_services").fetchone()[0] == len(
+            services
+        )
+
+
+def test_measure_metadata_covers_every_quality_row():
+    quality = pd.read_csv(CURATED / "ipf_quality.csv")
+    measures = pd.read_csv(CURATED / "dim_measure.csv")
+    assert set(quality.measure_id) <= set(measures.measure_id)

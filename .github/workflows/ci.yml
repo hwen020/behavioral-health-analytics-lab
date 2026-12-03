@@ -20,6 +20,7 @@ jobs:
       - run: ruff check .
       - run: python -m scripts.build_from_curated
       - run: pytest -q
+      - run: python scripts/validate_outputs.py
       - name: Validate generated deliverables
         run: pytest -q tests/integration/test_deliverables.py
       - name: Privacy scan

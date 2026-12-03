@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-11-30T21:22:00Z",
+  "updated_at_utc": "2026-12-03T22:48:00Z",
   "overall_status": "PREVIEW_COMPLETE_WITH_BLOCKERS",
   "phases": {
     "phase0": {"status": "PASS", "evidence": "docs/agent-engineering/EXECUTION_TIMELINE.jsonl"},
     "phase1": {"status": "PASS", "discovered": 11, "evidence": "data/manifests/source_inventory.json"},
     "phase2": {"status": "PARTIAL", "cms_downloaded": 3, "samhsa_blocked": 4, "dbhds_export_blocked": 2},
-    "phase3": {"status": "PASS", "warehouse_tables": 7, "evidence": "data/warehouse/row_counts.json"},
+    "phase3": {"status": "PASS", "warehouse_tables": 7, "reconciliation_checks": 9, "evidence": "data/manifests/reconciliation_results.json"},
     "phase4": {"status": "PARTIAL", "completed_studies": 2, "evidence": "research/studies/cms_ipfqr_study.md"},
     "phase5": {"status": "PARTIAL", "runtime": "NOT_CONFIGURED", "evidence": "sql/snowflake"},
     "phase6": {"status": "BLOCKED", "runtime": "UAC_REQUIRED", "source_project": "PARTIAL", "evidence": "powerbi/project"},
     "phase7": {"status": "PASS", "local_smoke_test": "PASS", "public_browser_test": "PASS"},
     "phase8": {"status": "PASS", "workbook": "PASS", "pdf": "PASS"},
-    "phase9": {"status": "PASS", "tests_passed": 11, "privacy_scan": "PASS", "browser_e2e": "PASS"},
+    "phase9": {"status": "PASS", "tests_passed": 15, "privacy_scan": "PASS", "browser_e2e": "PASS"},
     "phase10": {"status": "PASS", "github_ci": "PASS", "release": "v0.1.0-preview"},
     "phase11": {"status": "PASS", "live_url": "https://behavioral-health-analytics-lab.onrender.com"},
     "phase12": {"status": "PASS", "evidence": "docs/FINAL_ACCEPTANCE.md"}

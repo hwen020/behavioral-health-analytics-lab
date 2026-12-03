@@ -32,6 +32,7 @@ addopts = "-ra"
 [tool.ruff]
 line-length = 100
 target-version = "py311"
+exclude = [".deps", ".deps-audit", ".ruff", ".testdeps", ".venv", ".venv-audit"]
 
 [tool.setuptools.packages.find]
 where = ["."]

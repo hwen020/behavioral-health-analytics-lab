@@ -3,7 +3,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SKIP = {".git", ".venv", "__pycache__", "data/raw", "data/warehouse"}
+SKIP = {
+    ".git", ".venv", ".deps", ".deps-audit", ".testdeps", ".ruff",
+    ".venv-audit", "__pycache__", "data/raw", "data/warehouse",
+}
 PATTERNS = {
     "private key": re.compile(rb"-----BEGIN (?:RSA |OPENSSH )?PRIVATE KEY-----"),
     "GitHub token": re.compile(rb"gh[pousr]_[A-Za-z0-9_]{20,}"),
