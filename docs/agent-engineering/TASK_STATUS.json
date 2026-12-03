@@ -1,11 +1,11 @@
 {
-  "updated_at_utc": "2026-12-03T22:48:00Z",
+  "updated_at_utc": "2026-12-03T22:55:00Z",
   "overall_status": "PREVIEW_COMPLETE_WITH_BLOCKERS",
   "phases": {
     "phase0": {"status": "PASS", "evidence": "docs/agent-engineering/EXECUTION_TIMELINE.jsonl"},
     "phase1": {"status": "PASS", "discovered": 11, "evidence": "data/manifests/source_inventory.json"},
     "phase2": {"status": "PARTIAL", "cms_downloaded": 3, "samhsa_blocked": 4, "dbhds_export_blocked": 2},
-    "phase3": {"status": "PASS", "warehouse_tables": 7, "reconciliation_checks": 9, "evidence": "data/manifests/reconciliation_results.json"},
+    "phase3": {"status": "PASS", "warehouse_tables": 7, "reconciliation_checks": 9, "evidence": "data/manifests/reconciliation_results.json", "ci_run": "https://github.com/hwen020/behavioral-health-analytics-lab/actions/runs/47222102040"},
     "phase4": {"status": "PARTIAL", "completed_studies": 2, "evidence": "research/studies/cms_ipfqr_study.md"},
     "phase5": {"status": "PARTIAL", "runtime": "NOT_CONFIGURED", "evidence": "sql/snowflake"},
     "phase6": {"status": "BLOCKED", "runtime": "UAC_REQUIRED", "source_project": "PARTIAL", "evidence": "powerbi/project"},
