@@ -6,3 +6,4 @@ timestamp_utc,run_id,commit_sha,status,notes
 2026-12-03T23:41:52Z,47229697577,c9bc6efeb929da7538b414e4afa056cd349cf6a1,FAIL,Clean CI lacked declared PyMuPDF dependency
 2026-12-03T23:43:43Z,47229980330,e62927ada90b4f0340747ceff50d5830bcb0efee,PASS,26 tests; expanded SAMHSA/DBHDS reports
 2026-12-04T00:58:00Z,47231417239,e40af6df15f1b5a211fe4cdb180fee3f057f4e0c,PASS,v0.2.0-preview release validation
+2026-12-04T01:05:00Z,47231664258,a0a7c9edf5de0e54dc7c520a390dfe7c05b486a6,PASS,final v0.2 recovery metadata checkpoint

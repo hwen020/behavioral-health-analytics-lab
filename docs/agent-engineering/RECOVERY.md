@@ -32,7 +32,7 @@ ruff check .
 - Reconciliation: 17 checks passing
 - CI: passing
 - Deployment: live and browser-verified
-- Latest GitHub CI: `https://github.com/hwen020/behavioral-health-analytics-lab/actions/runs/47231417239`
+- Latest GitHub CI: `https://github.com/hwen020/behavioral-health-analytics-lab/actions/runs/47231664258`
 - Latest Render deployment commit: `e62927ada90b4f0340747ceff50d5830bcb0efee`
 - NSDUH raw interactive exports remain outside Git; versioned curated aggregates and checksums are
   committed.
