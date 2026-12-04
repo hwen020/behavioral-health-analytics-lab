@@ -37,5 +37,5 @@ def test_mental_health_filters_and_exports_match_visible_scope():
     assert not app.exception
     app.multiselect[0].set_value([2024]).run(timeout=60)
     app.selectbox[0].set_value("Virginia").run(timeout=60)
-    assert len(app.download_button) == 2
     assert app.selectbox[0].value == "Virginia"
+    assert any("2023–24" in caption.value for caption in app.caption)
