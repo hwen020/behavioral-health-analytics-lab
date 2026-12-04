@@ -16,6 +16,14 @@ st.markdown(
     """
     <style>
       .block-container {max-width: 1500px; padding-top: 1.5rem;}
+      header[data-testid="stHeader"] {
+        position: static;
+        height: 2.5rem;
+        background: transparent;
+      }
+      [data-testid="stAppViewContainer"] > .main {
+        padding-top: 0;
+      }
       h1, h2, h3 {color: #173854;}
       [data-testid="stMetric"] {background:#f3f6f7; padding:0.8rem; border-radius:0.4rem;}
       @media (max-width: 420px) {
@@ -112,7 +120,16 @@ elif page == "Mental Health Needs":
     measures = st.multiselect(
         "Measure", sorted(prevalence["measure_label"].unique()), default=None
     )
-    filtered = prevalence[prevalence["state"].isin(["Virginia", "United States"])]
+    state_scope = st.selectbox(
+        "State scope",
+        ["Virginia and United States", "Virginia", "United States"],
+    )
+    states = {
+        "Virginia and United States": ["Virginia", "United States"],
+        "Virginia": ["Virginia"],
+        "United States": ["United States"],
+    }[state_scope]
+    filtered = prevalence[prevalence["state"].isin(states)]
     if years:
         filtered = filtered[filtered["year"].isin(years)]
     if measures:

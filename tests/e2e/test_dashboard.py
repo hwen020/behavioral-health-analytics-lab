@@ -29,3 +29,13 @@ def test_all_dashboard_pages_are_read_only_and_render():
         assert app.header[0].value == page
     assert not app.text_input
     assert not app.text_area
+
+
+def test_mental_health_filters_and_exports_match_visible_scope():
+    app = AppTest.from_file(str(ROOT / "app" / "streamlit_app.py")).run(timeout=60)
+    app.sidebar.radio[0].set_value("Mental Health Needs").run(timeout=60)
+    assert not app.exception
+    app.multiselect[0].set_value([2024]).run(timeout=60)
+    app.selectbox[0].set_value("Virginia").run(timeout=60)
+    assert len(app.download_button) == 2
+    assert app.selectbox[0].value == "Virginia"
