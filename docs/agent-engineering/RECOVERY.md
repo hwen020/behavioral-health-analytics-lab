@@ -19,6 +19,11 @@ ruff check .
 
 ## Verified checkpoint
 
+For the newer isolated worktree at `8ddbaa2`, see
+[continuation evidence](CONTINUATION_2026-12-08.md). The checkpoint below describes the
+historical preview and includes raw artifacts and a warehouse that are absent from the isolated
+checkout.
+
 - Repository: `https://github.com/hwen020/behavioral-health-analytics-lab`
 - Live demo: `https://behavioral-health-analytics-lab.onrender.com`
 - Current preview release: `v0.2.0-preview`

@@ -119,5 +119,5 @@
     "passed": 17,
     "failed": 0
   },
-  "warehouse": "D:\\prj\\behavioral-health-analytics-lab\\data\\warehouse\\behavioral_health.duckdb"
+  "warehouse": "data/warehouse/behavioral_health.duckdb"
 }

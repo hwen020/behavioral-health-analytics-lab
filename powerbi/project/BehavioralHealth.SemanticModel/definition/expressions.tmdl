@@ -1,1 +1,11 @@
 expression BhaRoot = "<SET_LOCAL_REPOSITORY_ROOT>\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+expression LoadCuratedCsv =
+    (file as text) as table =>
+        Table.PromoteHeaders(
+            Csv.Document(
+                File.Contents(BhaRoot & "data\curated\" & file),
+                [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]
+            ),
+            [PromoteAllScalars=true]
+        )

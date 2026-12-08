@@ -4,42 +4,40 @@ from pathlib import Path
 import openpyxl
 import pandas as pd
 import pymupdf
+from openpyxl.utils.cell import range_boundaries
 
 from src.paths import CURATED, DELIVERABLES, REPORTS
-
-
-def _workbook_rows(workbook: openpyxl.Workbook, sheet: str, expected_columns: int) -> int:
-    worksheet = workbook[sheet]
-    first_data_row = 4
-    last_row = worksheet.max_row
-    assert all(worksheet.cell(3, column).value for column in range(1, expected_columns + 1))
-    return max(0, last_row - first_data_row + 1)
 
 
 def test_workbook_matches_curated_row_counts():
     workbook = openpyxl.load_workbook(
         DELIVERABLES / "behavioral-health-analysis-workbook.xlsx",
-        read_only=True,
         data_only=False,
     )
     try:
         expected = {
-            "Virginia Overview": len(pd.read_csv(CURATED / "state_prevalence.csv")),
-            "State Hospital Capacity": len(pd.read_csv(CURATED / "tdo_admissions.csv")),
-            "CSB Performance": len(pd.read_csv(CURATED / "state_system_performance.csv")),
-            "DBHDS Snapshots": len(
-                pd.read_csv(CURATED / "dbhds_operational_snapshots.csv")
-            ),
-            "Facility Services": len(pd.read_csv(CURATED / "facility_services.csv")),
-            "CMS Quality": len(pd.read_csv(CURATED / "ipf_quality.csv")),
-            "Data Quality": len(pd.read_csv(CURATED / "data_quality.csv")),
-            "Data Sources": len(pd.read_csv(CURATED / "source_catalog.csv")),
-            "KPI Definitions": len(pd.read_csv(CURATED / "dim_measure.csv")),
-            "Geography": len(pd.read_csv(CURATED / "dim_geography.csv")),
+            "Virginia Overview": "state_prevalence.csv",
+            "State Hospital Capacity": "tdo_admissions.csv",
+            "State System Performance": "state_system_performance.csv",
+            "DBHDS Snapshots": "dbhds_operational_snapshots.csv",
+            "Facility Services": "facility_services.csv",
+            "CMS Quality": "ipf_quality.csv",
+            "Data Quality": "data_quality.csv",
+            "Data Sources": "source_catalog.csv",
+            "KPI Definitions": "dim_measure.csv",
+            "Geography": "dim_geography.csv",
         }
-        for sheet, row_count in expected.items():
-            columns = workbook[sheet].max_column
-            assert _workbook_rows(workbook, sheet, columns) == row_count
+        for sheet, filename in expected.items():
+            frame = pd.read_csv(CURATED / filename)
+            worksheet = workbook[sheet]
+            table, = worksheet.tables.values()
+            first_column, first_row, last_column, last_row = range_boundaries(table.ref)
+            assert (first_column, first_row, last_column, last_row) == (
+                1, 3, len(frame.columns), len(frame) + 3
+            ), sheet
+            assert [cell.value for cell in worksheet[3][:last_column]] == list(frame.columns), sheet
+        assert workbook["CSB Performance"]["A3"].value == "Availability"
+        assert "CSB-level" in workbook["CSB Performance"]["A4"].value
     finally:
         workbook.close()
 

@@ -29,6 +29,34 @@ These descriptive gaps are not a composite hospital ranking. Risk-adjusted CMS c
 
 Facility measures retain unavailable values as missing, include CMS footnotes in the source file, and separate facility, state, and national grains. Different reporting windows are explicit and are not treated as one common period.
 
+The curated facility release has 0 duplicate record IDs and 4 distinct measure windows.
+
+| Geography | Facility-measure rows | Unavailable numeric scores |
+|---|---:|---:|
+| All reporting geographies | 21,165 | 5,036 |
+| Virginia | 540 | 62 |
+| Outside Virginia | 20,625 | 4,974 |
+
+| Virginia measure | Numeric scores | Unavailable numeric scores |
+|---|---:|---:|
+| FAPH-30 | 24 | 12 |
+| FAPH-7 | 24 | 12 |
+| HBIPS-2 | 36 | 0 |
+| HBIPS-3 | 36 | 0 |
+| IMM-2 | 36 | 0 |
+| MEDCONT | 16 | 20 |
+| READM-30-IPF | 36 | 0 |
+| SMD | 36 | 0 |
+| SUB-2 | 34 | 2 |
+| SUB-2a | 34 | 2 |
+| SUB-3 | 34 | 2 |
+| SUB-3a | 34 | 2 |
+| TOB-3 | 31 | 5 |
+| TOB-3a | 31 | 5 |
+| TR-1 | 36 | 0 |
+
+An unavailable numeric score can reflect suppression or another CMS reporting reason. Counts describe coverage within this release. Evaluating changes in coverage requires comparable historical releases.
+
 ## Limitations
 
 - The IPFQR release includes public quality measures, not all Virginia hospital operations.

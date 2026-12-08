@@ -46,6 +46,22 @@ def summarize() -> tuple[pd.DataFrame, dict]:
 
 def write_outputs() -> Path:
     virginia, findings = summarize()
+    facility = pd.read_csv(CURATED / "ipf_quality.csv")
+    groups = {
+        "All reporting geographies": facility,
+        "Virginia": facility.loc[facility["state"].eq("VA")],
+        "Outside Virginia": facility.loc[facility["state"].ne("VA")],
+    }
+    coverage = [
+        f"| {label} | {len(rows):,} | {rows['score_numeric'].isna().sum():,} |"
+        for label, rows in groups.items()
+    ]
+    virginia_coverage = [
+        f"| {row.measure_id} | {row.observed} | {row.unavailable} |"
+        for row in pd.DataFrame(findings["facility_distributions"]).itertuples()
+    ]
+    duplicate_ids = facility["record_id"].duplicated().sum()
+    windows = facility[["start_date", "end_date"]].drop_duplicates().shape[0]
     output = ROOT / "research" / "studies"
     output.mkdir(parents=True, exist_ok=True)
     (output / "cms_research_results.json").write_text(
@@ -87,6 +103,21 @@ def write_outputs() -> Path:
             "source file, and separate facility, state, and national grains. Different reporting "
             "windows are explicit and are not treated as one common period."
         ),
+        "",
+        f"The curated facility release has {duplicate_ids:,} duplicate record IDs and "
+        f"{windows} distinct measure windows.",
+        "",
+        "| Geography | Facility-measure rows | Unavailable numeric scores |",
+        "|---|---:|---:|",
+        *coverage,
+        "",
+        "| Virginia measure | Numeric scores | Unavailable numeric scores |",
+        "|---|---:|---:|",
+        *virginia_coverage,
+        "",
+        "An unavailable numeric score can reflect suppression or another CMS reporting reason. "
+        "Counts describe coverage within this release. Evaluating changes in coverage requires "
+        "comparable historical releases.",
         "",
         "## Limitations",
         "",

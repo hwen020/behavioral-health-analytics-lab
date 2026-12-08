@@ -1,12 +1,13 @@
 from pathlib import Path
+from xml.sax.saxutils import escape, quoteattr
 
 import pandas as pd
+from openpyxl.chart import LineChart, Reference
 from openpyxl.formatting.rule import ColorScaleRule
 from openpyxl.styles import Font, PatternFill
-from reportlab.lib import colors
-from reportlab.lib.pagesizes import letter
-from reportlab.lib.styles import getSampleStyleSheet
-from reportlab.platypus import PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from openpyxl.utils import get_column_letter
+from openpyxl.worksheet.datavalidation import DataValidation
+from openpyxl.worksheet.table import Table as ExcelTable
 
 from src.paths import CURATED, DELIVERABLES, REPORTS
 
@@ -20,27 +21,55 @@ def _read(name: str) -> pd.DataFrame:
 
 def build_workbook(path: Path = DELIVERABLES / "behavioral-health-analysis-workbook.xlsx") -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    benchmarks = _read("cms_state_quality.csv")
+    virginia_benchmarks = benchmarks.loc[
+        benchmarks["state"].eq("VA") & benchmarks["national_estimate"].notna(),
+        ["measure_label", "estimate", "national_estimate", "unit", "observation_period"],
+    ].copy()
+    virginia_benchmarks["Virginia minus national"] = [
+        f'=IF(COUNT(B{row}:C{row})=2,B{row}-C{row},"")'
+        for row in range(4, 4 + len(virginia_benchmarks))
+    ]
     sources = {
         "Executive Summary": _read("state_prevalence.csv"),
         "Virginia Overview": _read("state_prevalence.csv"),
         "State Hospital Capacity": _read("tdo_admissions.csv"),
-        "CSB Performance": _read("state_system_performance.csv"),
+        "State System Performance": _read("state_system_performance.csv"),
+        "CSB Performance": pd.DataFrame({
+            "Availability": ["An approved public export is required for CSB-level measures."],
+        }),
+        "Treatment Episodes": pd.DataFrame({
+            "Availability": ["A verified official aggregate TEDS artifact is required."],
+        }),
         "DBHDS Snapshots": _read("dbhds_operational_snapshots.csv"),
         "Facility Services": _read("facility_services.csv"),
         "CMS Quality": _read("ipf_quality.csv"),
+        "National Benchmark": virginia_benchmarks,
+        "SAMHSA State Estimates": _read("state_prevalence.csv"),
         "Data Quality": _read("data_quality.csv"),
         "Data Sources": _read("source_catalog.csv"),
         "KPI Definitions": _read("dim_measure.csv"),
         "Geography": _read("dim_geography.csv"),
+        "Methodology": pd.DataFrame({
+            "Comparison rule": [
+                "CMS benchmarks use the published measure, unit and reporting window.",
+                "NSDUH confidence intervals are the published survey intervals.",
+                "TDO admissions count events. DBHDS forensic snapshots apply to the stated date.",
+            ],
+        }),
     }
     with pd.ExcelWriter(path, engine="openpyxl") as writer:
-        for sheet, frame in sources.items():
+        for index, (sheet, frame) in enumerate(sources.items(), start=1):
             frame.to_excel(writer, sheet_name=sheet, index=False, startrow=2)
             worksheet = writer.sheets[sheet]
             worksheet["A1"] = f"Behavioral Health Analytics — {sheet}"
             worksheet["A1"].font = Font(bold=True, size=15, color=NAVY)
             worksheet.freeze_panes = "A4"
-            worksheet.auto_filter.ref = worksheet.dimensions
+            if not frame.empty:
+                table_range = f"A3:{worksheet.cell(3 + len(frame), len(frame.columns)).coordinate}"
+                worksheet.add_table(
+                    ExcelTable(displayName=f"BehavioralHealth{index}", ref=table_range)
+                )
             if frame.shape[1]:
                 worksheet.row_dimensions[3].height = 24
                 for cell in worksheet[3]:
@@ -61,12 +90,57 @@ def build_workbook(path: Path = DELIVERABLES / "behavioral-health-analysis-workb
                     ColorScaleRule(start_type="min", start_color="F7FBFF",
                                    end_type="max", end_color="177E89"),
                 )
+            if sheet == "Data Sources":
+                for name in ("official_page", "artifact_url"):
+                    column = frame.columns.get_loc(name) + 1
+                    for (cell,) in worksheet.iter_rows(min_row=4, min_col=column, max_col=column):
+                        if isinstance(cell.value, str) and cell.value.startswith("https://"):
+                            cell.hyperlink = cell.value
+                            cell.style = "Hyperlink"
+            if sheet == "National Benchmark" and len(frame):
+                last_row = 3 + len(frame)
+                worksheet["H3"] = "Select a CMS measure"
+                worksheet["H4"] = frame["measure_label"].iat[0]
+                worksheet["I3"] = "Virginia minus national"
+                worksheet["J3"] = "Source unit"
+                worksheet["I4"] = (
+                    f'=IFERROR(INDEX(F4:F{last_row},MATCH(H4,A4:A{last_row},0)),"")'
+                )
+                worksheet["J4"] = (
+                    f'=IFERROR(INDEX(D4:D{last_row},MATCH(H4,A4:A{last_row},0)),"")'
+                )
+                worksheet.column_dimensions["H"].width = 45
+                worksheet.column_dimensions["I"].width = 25
+                worksheet.column_dimensions["J"].width = 32
+                selector = DataValidation(type="list", formula1=f"$A$4:$A${last_row}")
+                selector.showErrorMessage = True
+                worksheet.add_data_validation(selector)
+                selector.add("H4")
+            if sheet == "State Hospital Capacity" and len(frame):
+                year = frame.columns.get_loc("fiscal_year") + 1
+                admissions = frame.columns.get_loc("total_state_hospital_tdo_admissions") + 1
+                chart = LineChart()
+                chart.title = "Virginia state hospital TDO admissions"
+                chart.x_axis.title = "Fiscal year"
+                chart.y_axis.title = "Admissions"
+                chart.add_data(Reference(worksheet, min_col=admissions, min_row=3,
+                                         max_row=3 + len(frame)), titles_from_data=True)
+                chart.set_categories(Reference(worksheet, min_col=year, min_row=4,
+                                               max_row=3 + len(frame)))
+                anchor = f"{get_column_letter(len(frame.columns) + 2)}3"
+                worksheet.add_chart(chart, anchor)
 
 
 def _pdf(path: Path, pages: list[tuple[str, list[str], list[list[str]]]]) -> None:
+    from reportlab.lib import colors
+    from reportlab.lib.pagesizes import letter
+    from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
+    from reportlab.platypus import PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+
     styles = getSampleStyleSheet()
     styles["BodyText"].fontSize = 9.5
     styles["BodyText"].leading = 13
+    cell_style = ParagraphStyle("TableCell", parent=styles["BodyText"], fontSize=8, leading=10)
     story = []
     for index, (title, paragraphs, rows) in enumerate(pages):
         if index:
@@ -77,7 +151,14 @@ def _pdf(path: Path, pages: list[tuple[str, list[str], list[list[str]]]]) -> Non
             story.append(Paragraph(paragraph, styles["BodyText"]))
             story.append(Spacer(1, 6))
         if rows:
-            table = Table(rows, repeatRows=1, hAlign="LEFT")
+            cells = [[Paragraph(cell, cell_style) for cell in row] for row in rows]
+            column_count = len(rows[0])
+            first_column = 200
+            table = Table(
+                cells, repeatRows=1, hAlign="LEFT",
+                colWidths=[first_column] + [(456 - first_column) / (column_count - 1)]
+                * (column_count - 1),
+            )
             table.setStyle(TableStyle([
                 ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#D4E8EE")),
                 ("GRID", (0, 0), (-1, -1), 0.25, colors.HexColor("#8AA6AE")),
@@ -90,7 +171,7 @@ def _pdf(path: Path, pages: list[tuple[str, list[str], list[list[str]]]]) -> Non
     SimpleDocTemplate(str(path), pagesize=letter, title=pages[0][0]).build(story)
 
 
-def build_reports() -> None:
+def build_reports(output_dir: Path = REPORTS) -> None:
     prevalence = _read("state_prevalence.csv")
     quality = _read("ipf_quality.csv")
     state_quality = _read("cms_state_quality.csv")
@@ -100,8 +181,11 @@ def build_reports() -> None:
         "Not affiliated with or endorsed by SAMHSA, Virginia DBHDS, or CMS."
     )
     provenance_rows = [["Agency", "Dataset", "Year / period"]]
-    provenance_rows.extend(sources[["agency", "dataset", "observation_period"]]
-                           .fillna("Not available").astype(str).values.tolist())
+    for row in sources.itertuples():
+        label = escape(row.dataset)
+        if isinstance(row.official_page, str) and row.official_page.startswith("https://"):
+            label = f'<link href={quoteattr(row.official_page)} color="#177E89">{label}</link>'
+        provenance_rows.append([escape(row.agency), label, escape(row.observation_period)])
     summary = [
         (
             f"This build analyzes {len(quality):,} verified CMS facility-measure observations "
@@ -129,8 +213,16 @@ def build_reports() -> None:
         )[["measure_label", "estimate", "national_estimate", "gap", "unit"]]
         .astype(str).values.tolist()
     )
-    _pdf(REPORTS / "management-executive-brief.pdf", [
-        ("Management Executive Brief", summary, provenance_rows),
+    _pdf(output_dir / "management-executive-brief.pdf", [
+        ("Management Executive Brief", [
+            "Objective. Summarize Virginia behavioral health needs, inpatient quality and "
+            "state hospital operations using official aggregate releases.",
+            *summary,
+            "Use the DBHDS admissions series alongside dated capacity snapshots when planning "
+            "hospital operations. Compare CMS measures within their own reporting windows.",
+            "Next steps. Obtain a verified DBHDS community services export to assess access "
+            "and use comparable historical releases to measure changes in reporting coverage.",
+        ], []),
     ])
     research_pages = [
         ("Abstract and Scope", summary, []),
@@ -164,23 +256,40 @@ def build_reports() -> None:
         ].astype(str).values.tolist()),
         ("Data Quality and Limitations", [
             "Reporting coverage, missingness, suppression, measure-direction changes, and period alignment are explicit.",
+            f"Of {len(quality):,} CMS facility-measure rows, "
+            f"{quality['score_numeric'].isna().sum():,} have an unavailable numeric score.",
             "No patient-level matching, diagnosis, or causal inference is performed.",
             "Snowflake and Power BI runtime validation are separate from DuckDB and source-archive validation.",
         ], []),
+        ("Community Access, Treatment Episodes and Utilization", [
+            "The community access study requires official service measures mapped to verified CSB "
+            "catchments. Statewide DBHDS program counts describe a different geography.",
+            "The treatment episode study requires official aggregate TEDS admissions and "
+            "discharges. The reporting unit is an episode and one person can have multiple episodes.",
+            "The utilization study requires year-, geography-, and age-aligned Original Medicare "
+            "aggregates. Medicare beneficiaries, NSDUH survey respondents and DBHDS service "
+            "populations have different denominators.",
+        ], []),
     ]
-    _pdf(REPORTS / "behavioral-health-research-report.pdf", research_pages)
-    _pdf(REPORTS / "data-systems-architecture-report.pdf", [
+    _pdf(output_dir / "behavioral-health-research-report.pdf", research_pages)
+    _pdf(output_dir / "data-systems-architecture-report.pdf", [
         ("Data and Systems Architecture", [
             "Official discovery feeds immutable raw artifacts, schema profiling, staging, analytical tables, and governed exports.",
             "DuckDB is the reproducible local warehouse; Snowflake DDL mirrors the logical model for optional deployment.",
             "The public demo consumes only verified aggregate CSV data and exposes read-only downloads.",
-        ], []),
+        ], [
+            ["Pipeline stage", "Input or output"],
+            ["Discovery and acquisition", "Official agency catalogs → checksummed source artifacts"],
+            ["Transformation", "Validated source artifacts → curated aggregate CSV tables"],
+            ["Warehouse and quality", "Curated tables → DuckDB facts, dimensions and reconciliation"],
+            ["Delivery", "Curated data and reconciled results → dashboard, workbook and PDF reports"],
+        ]),
         ("Quality, Privacy, and Recovery", [
             "Downloads use bounded retries, content-length checks, SHA-256 checksums, idempotent manifesting, and atomic warehouse publication.",
             "Public content excludes PHI, credentials, and raw restricted files. Failed ingestion does not replace previously validated outputs.",
         ], []),
     ])
-    _pdf(REPORTS / "virginia-behavioral-health-case-study.pdf", [
+    _pdf(output_dir / "virginia-behavioral-health-case-study.pdf", [
         ("Virginia Behavioral Health Operations Case Study", [
             "FY2015–FY2024 DBHDS state-hospital TDO admissions rose from 2,192 to 2,378 overall after peaking at 6,649 in FY2019; the FY2024 count was 64.2% below the peak.",
             "The FY2024 share of TDO admissions entering state hospitals was 11.5%, compared with 23.9% in FY2019; this is a service-flow measure, not prevalence.",

@@ -22,13 +22,15 @@ PAGES = [
 
 
 def test_all_dashboard_pages_are_read_only_and_render():
-    app = AppTest.from_file(str(ROOT / "app" / "streamlit_app.py")).run(timeout=60)
     for page in PAGES:
+        # Start at the dashboard each time so AppTest need not serialize another
+        # page's formatted widget choices during navigation.
+        app = AppTest.from_file(str(ROOT / "app" / "streamlit_app.py")).run(timeout=60)
         app.sidebar.radio[0].set_value(page).run(timeout=60)
         assert not app.exception, f"{page}: {app.exception}"
         assert app.header[0].value == page
-    assert not app.text_input
-    assert not app.text_area
+        assert not app.text_input, page
+        assert not app.text_area, page
 
 
 def test_mental_health_filters_and_exports_match_visible_scope():

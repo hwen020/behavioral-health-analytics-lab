@@ -3,6 +3,11 @@
 This acceptance table reports actual verification as of 2026-12-03. Incomplete capabilities are not
 represented as passed.
 
+The table below records historical preview checks. See
+[the isolated continuation evidence](agent-engineering/CONTINUATION_2026-12-08.md) for current
+test results, the distinction between recorded and present artifacts, and outstanding original
+acceptance criteria.
+
 | Deliverable | Status | Evidence |
 |---|---|---|
 | SAMHSA discovered datasets | PARTIAL | 4 report products plus official Data Tools route in `config/datasets.yml` |
@@ -26,7 +31,7 @@ represented as passed.
 | DAX validation | PARTIAL | Static source validation only; Desktop runtime unavailable |
 | Excel validation | PASS | Automated workbook/tab validation |
 | PDF validation | PASS | Four generated nonempty PDFs |
-| Automated tests | PASS | 25 passed, 0 failed; 17 reconciliation checks |
+| Automated tests | PASS | Last recorded preview suite had 26 passing tests; 17 historical reconciliation checks |
 | GitHub Actions | PASS | https://github.com/hwen020/behavioral-health-analytics-lab/actions |
 | Latest verified commit | PASS | Final tagged commit on `main`; exact SHA and CI link are recorded in `CI_HISTORY.csv` |
 | Release version | PASS | `v0.2.0-preview` with 8 assets; honest preview because blocked inputs/runtime integrations remain |

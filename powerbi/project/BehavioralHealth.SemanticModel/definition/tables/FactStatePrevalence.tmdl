@@ -47,4 +47,4 @@ table FactStatePrevalence
 
     partition FactStatePrevalence = m
         mode: import
-        source = Csv.Document(File.Contents(BhaRoot & "data\curated\state_prevalence.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv])
+        source = LoadCuratedCsv("state_prevalence.csv")

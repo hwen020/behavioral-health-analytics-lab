@@ -1,7 +1,9 @@
 # Power BI Project Source
 
-Open `BehavioralHealth.pbip` with a supported Power BI Desktop release. Set the local
-`BHA_ROOT` Power Query environment parameter to this repository root before refresh.
+Open `BehavioralHealth.pbip` with a supported Power BI Desktop release. Set the
+`BhaRoot` Power Query parameter to this repository root with a trailing backslash before
+refresh. The model imports the curated CSVs through a shared query that promotes their header
+rows to the named columns used by the model.
 
 This source archive provides model, DAX, M, theme, and configuration artifacts. No PBIX is fabricated.
 Runtime refresh and PBIX save require Power BI Desktop; this environment reached a Windows UAC

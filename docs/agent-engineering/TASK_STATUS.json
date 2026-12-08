@@ -1,6 +1,14 @@
 {
   "updated_at_utc": "2026-12-04T01:02:00Z",
   "overall_status": "PREVIEW_COMPLETE_WITH_BLOCKERS",
+  "isolated_continuation": {
+    "base_commit": "8ddbaa2",
+    "status": "INCOMPLETE",
+    "evidence": "docs/agent-engineering/CONTINUATION_2026-12-08.md",
+    "tests_passed": 30,
+    "reconciliation_passed": 17,
+    "reconciliation_failed": 0
+  },
   "phases": {
     "phase0": {"status": "PASS", "evidence": "docs/agent-engineering/EXECUTION_TIMELINE.jsonl"},
     "phase1": {"status": "PASS", "discovered": 11, "evidence": "data/manifests/source_inventory.json"},
