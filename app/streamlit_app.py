@@ -216,12 +216,24 @@ elif page == "Community Services Boards":
     )
     st.dataframe(state_system, hide_index=True, use_container_width=True)
     export_table(state_system, "virginia-state-system")
-elif page == "Treatment Episodes":
-    st.info("Treatment episode microdata are intentionally not bundled with the public demo.")
-    st.write(
-        "Admissions and discharges are treatment events, not necessarily unique individuals; "
-        "no cross-file person matching is attempted."
+    csb_history = load_curated("virginia_csb_statewide_history")
+    st.subheader("Historical statewide CSB service recipients")
+    st.line_chart(csb_history, x="fiscal_year", y="individuals")
+    st.caption(
+        "DBHDS FY2023 CSB Overview, p. 23. Counts are deduplicated across boards. "
+        "Statewide totals do not measure local access or wait times."
     )
+    export_table(csb_history, "virginia-csb-statewide-history")
+elif page == "Treatment Episodes":
+    admissions = load_curated("virginia_teds_admissions")
+    st.subheader("Virginia reported treatment admissions, ages 12 and older")
+    st.line_chart(admissions, x="year", y="admissions")
+    st.caption(
+        "SAMHSA 2024 TEDS Detailed Tables, Table 5.1a. Counts represent reported "
+        "admissions. Reporting coverage can change; these counts do not measure outcomes."
+    )
+    st.dataframe(admissions, hide_index=True, use_container_width=True)
+    export_table(admissions, "virginia-teds-admissions")
 elif page == "Geographic Analysis":
     geographic = facilities[facilities[["latitude", "longitude"]].notna().all(axis=1)]
     if geographic.empty:

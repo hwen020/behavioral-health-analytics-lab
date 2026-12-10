@@ -21,6 +21,18 @@ PAGES = [
 ]
 
 
+def test_virginia_aggregate_pages_expose_published_counts():
+    app = AppTest.from_file(str(ROOT / "app" / "streamlit_app.py")).run(timeout=60)
+    app.sidebar.radio[0].set_value("Treatment Episodes").run(timeout=60)
+    assert not app.exception
+    admissions = app.dataframe[0].value
+    assert admissions["year"].tolist() == list(range(2014, 2025))
+    assert admissions.iloc[-1]["admissions"] == 17602
+    app.sidebar.radio[0].set_value("Community Services Boards").run(timeout=60)
+    assert not app.exception
+    assert any("deduplicated across boards" in caption.value for caption in app.caption)
+
+
 def test_all_dashboard_pages_are_read_only_and_render():
     for page in PAGES:
         # Start at the dashboard each time so AppTest need not serialize another

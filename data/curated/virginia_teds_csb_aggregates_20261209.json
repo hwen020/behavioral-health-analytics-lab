@@ -1,0 +1,21 @@
+{
+  "TEDS": {
+    "source": "https://www.samhsa.gov/data/sites/default/files/reports/rpt57364/2024-teds-annual-detailed-tables.pdf#page=158",
+    "table": "5.1a, Virginia row",
+    "unit": "reported substance use treatment admissions, age 12 and older",
+    "years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+    "admissions": [25060, 22974, 24109, 24359, 25020, 25833, 19524, 17656, 16432, 16646, 17602],
+    "crosscheck": "https://www.samhsa.gov/data/sites/default/files/reports/rpt57179/2024-teds-annual-report.pdf#page=70",
+    "limits": "Counts represent reported events. Coverage varies across states and time. These rows do not measure treatment outcomes or individuals. The publicly indexed official table was readable. The local PDF request returned HTTP 403."
+  },
+  "DBHDS": {
+    "source": "https://dbhds.virginia.gov/wp-content/uploads/2024/11/FY2023-CSB-Overview-Revised10.04.2023.pdf",
+    "sha256": "93e212a7e04c85d0ea7a7c56c3467a3b4848d2b1db3edbb59d527f34cc28b1c2",
+    "page": 23,
+    "unit": "individuals receiving services statewide, unduplicated across CSBs beginning FY2016",
+    "fiscal_years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023],
+    "individuals": [216270, 218121, 218894, 218851, 214066, 208596, 210078, 206286],
+    "regional_roster": {"page": 7, "csbs_by_region": [9, 5, 10, 7, 9]},
+    "limits": "Historical statewide totals and regional roster do not provide catchment-level service access, wait times, capacity, or current locality-by-CSB outcomes."
+  }
+}
