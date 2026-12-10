@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000003",
+  "position": {
+    "x": 30,
+    "y": 145,
+    "width": 1220,
+    "height": 545,
+    "z": 3000,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOperationalSnapshot"
+                    }
+                  },
+                  "Property": "AsOfDate"
+                }
+              },
+              "queryRef": "FactOperationalSnapshot.AsOfDate",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOperationalSnapshot"
+                    }
+                  },
+                  "Property": "Metric"
+                }
+              },
+              "queryRef": "FactOperationalSnapshot.Metric",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOperationalSnapshot"
+                    }
+                  },
+                  "Property": "Value"
+                }
+              },
+              "queryRef": "FactOperationalSnapshot.Value",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOperationalSnapshot"
+                    }
+                  },
+                  "Property": "Unit"
+                }
+              },
+              "queryRef": "FactOperationalSnapshot.Unit",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOperationalSnapshot"
+                    }
+                  },
+                  "Property": "Scope"
+                }
+              },
+              "queryRef": "FactOperationalSnapshot.Scope",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactOperationalSnapshot"
+                    }
+                  },
+                  "Property": "ReportPage"
+                }
+              },
+              "queryRef": "FactOperationalSnapshot.ReportPage",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

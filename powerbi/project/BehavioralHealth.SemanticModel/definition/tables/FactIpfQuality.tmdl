@@ -1,81 +1,85 @@
 table FactIpfQuality
-    lineageTag: 2e84d6ca-e4ce-401e-92a1-a734d4b5f25d
+	lineageTag: 2e84d6ca-e4ce-401e-92a1-a734d4b5f25d
 
-    column RecordId
-        dataType: string
-        isHidden
-        summarizeBy: none
-        sourceColumn: record_id
+	column RecordId
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: record_id
 
-    column FacilityId
-        dataType: string
-        summarizeBy: none
-        sourceColumn: facility_id
+	column FacilityId
+		dataType: string
+		summarizeBy: none
+		sourceColumn: facility_id
 
-    column FacilityName
-        dataType: string
-        summarizeBy: none
-        sourceColumn: facility_name
+	column FacilityName
+		dataType: string
+		summarizeBy: none
+		sourceColumn: facility_name
 
-    column State
-        dataType: string
-        summarizeBy: none
-        sourceColumn: state
+	column State
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
 
-    column MeasureId
-        dataType: string
-        summarizeBy: none
-        sourceColumn: measure_id
+	column MeasureId
+		dataType: string
+		summarizeBy: none
+		sourceColumn: measure_id
 
-    column Score
-        dataType: double
-        summarizeBy: none
-        sourceColumn: score_numeric
+	column Score
+		dataType: double
+		summarizeBy: none
+		sourceColumn: score_numeric
 
-    column Denominator
-        dataType: double
-        summarizeBy: none
-        sourceColumn: denominator
+	column Denominator
+		dataType: double
+		summarizeBy: none
+		sourceColumn: denominator
 
-    column StartDate
-        dataType: dateTime
-        summarizeBy: none
-        sourceColumn: start_date
+	column StartDate
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: start_date
 
-    column EndDate
-        dataType: dateTime
-        summarizeBy: none
-        sourceColumn: end_date
+	column EndDate
+		dataType: dateTime
+		summarizeBy: none
+		sourceColumn: end_date
 
-    column ObservationPeriod
-        dataType: string
-        summarizeBy: none
-        sourceColumn: observation_period
+	column ObservationPeriod
+		dataType: string
+		summarizeBy: none
+		sourceColumn: observation_period
 
-    column SourceId
-        dataType: string
-        isHidden
-        summarizeBy: none
-        sourceColumn: source_id
+	column SourceId
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: source_id
 
-    measure `Valid Facility Count` = DISTINCTCOUNT(FactIpfQuality[FacilityId])
-        formatString: 0
+	measure 'Valid Facility Count' = DISTINCTCOUNT(FactIpfQuality[FacilityId])
+		formatString: 0
 
-    measure `Observed Quality Rows` = COUNT(FactIpfQuality[Score])
-        formatString: 0
+	measure 'Observed Quality Rows' = COUNT(FactIpfQuality[Score])
+		formatString: 0
 
-    measure `Unavailable Quality Rows` = COUNTROWS(FILTER(FactIpfQuality, ISBLANK(FactIpfQuality[Score])))
-        formatString: 0
+	measure 'Unavailable Quality Rows' = COUNTROWS(FILTER(FactIpfQuality, ISBLANK(FactIpfQuality[Score])))
+		formatString: 0
 
-    measure `Reporting Completeness` = DIVIDE([Observed Quality Rows], COUNTROWS(FactIpfQuality))
-        formatString: 0.0%
+	measure 'Reporting Completeness' = DIVIDE([Observed Quality Rows], COUNTROWS(FactIpfQuality))
+		formatString: 0.0%
 
-    measure `Virginia vs National Gap` =
-            VAR VirginiaValue = AVERAGE(FactStateQuality[Estimate])
-            VAR NationalValue = AVERAGE(FactStateQuality[NationalEstimate])
-            RETURN VirginiaValue - NationalValue
-        formatString: 0.0
+	measure 'Virginia vs National Gap' =
+			CALCULATE([Absolute Benchmark Gap], KEEPFILTERS(FactStateQuality[State] = "VA"))
+		formatString: 0.00##
 
-    partition FactIpfQuality = m
-        mode: import
-        source = LoadCuratedCsv("ipf_quality.csv")
+	partition FactIpfQuality = m
+		mode: import
+		source =
+			Table.TransformColumns(
+				LoadCuratedCsv("ipf_quality.csv"),
+				{
+					{"score_numeric", each if _ = null or Text.Trim(_) = "" then null else Number.FromText(_, "en-US"), type nullable number}
+				}
+			)

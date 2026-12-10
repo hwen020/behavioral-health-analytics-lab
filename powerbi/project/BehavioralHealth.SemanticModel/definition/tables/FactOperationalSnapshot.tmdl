@@ -1,0 +1,36 @@
+table FactOperationalSnapshot
+	lineageTag: 69699d4b-7a8e-5f14-9a17-feb0e805fb50
+
+	column AsOfDate
+		dataType: string
+		summarizeBy: none
+		sourceColumn: as_of_date
+
+	column Metric
+		dataType: string
+		summarizeBy: none
+		sourceColumn: metric_label
+
+	column Value
+		dataType: double
+		summarizeBy: none
+		sourceColumn: value
+
+	column Unit
+		dataType: string
+		summarizeBy: none
+		sourceColumn: unit
+
+	column Scope
+		dataType: string
+		summarizeBy: none
+		sourceColumn: scope
+
+	column ReportPage
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: report_page
+
+	partition FactOperationalSnapshot = m
+		mode: import
+		source = Table.TransformColumnTypes(LoadCuratedCsv("dbhds_operational_snapshots.csv"), {{"value", type number}, {"report_page", Int64.Type}}, "en-US")

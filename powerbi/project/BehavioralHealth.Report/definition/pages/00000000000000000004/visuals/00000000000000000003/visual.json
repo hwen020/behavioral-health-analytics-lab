@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000003",
+  "position": {
+    "x": 30,
+    "y": 145,
+    "width": 1220,
+    "height": 545,
+    "z": 3000,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateSystemPerformance"
+                    }
+                  },
+                  "Property": "FiscalYear"
+                }
+              },
+              "queryRef": "FactStateSystemPerformance.FiscalYear",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateSystemPerformance"
+                    }
+                  },
+                  "Property": "Metric"
+                }
+              },
+              "queryRef": "FactStateSystemPerformance.Metric",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateSystemPerformance"
+                    }
+                  },
+                  "Property": "Value"
+                }
+              },
+              "queryRef": "FactStateSystemPerformance.Value",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateSystemPerformance"
+                    }
+                  },
+                  "Property": "Unit"
+                }
+              },
+              "queryRef": "FactStateSystemPerformance.Unit",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateSystemPerformance"
+                    }
+                  },
+                  "Property": "Population"
+                }
+              },
+              "queryRef": "FactStateSystemPerformance.Population",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateSystemPerformance"
+                    }
+                  },
+                  "Property": "ReportPage"
+                }
+              },
+              "queryRef": "FactStateSystemPerformance.ReportPage",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+table FactFacilityServices
+	lineageTag: 08083b97-f138-5edd-bd50-97ce082c7c0e
+
+	column Facility
+		dataType: string
+		summarizeBy: none
+		sourceColumn: facility_name
+
+	column FacilityId
+		dataType: string
+		summarizeBy: none
+		sourceColumn: facility_id
+
+	column State
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
+
+	column City
+		dataType: string
+		summarizeBy: none
+		sourceColumn: city
+
+	column Service
+		dataType: string
+		summarizeBy: none
+		sourceColumn: service_type
+
+	column ReportingPeriod
+		dataType: string
+		summarizeBy: none
+		sourceColumn: observation_period
+
+	partition FactFacilityServices = m
+		mode: import
+		source = LoadCuratedCsv("facility_services.csv")

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000002",
+  "position": {
+    "x": 30,
+    "y": 145,
+    "width": 1220,
+    "height": 255,
+    "z": 2000,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTdoAdmissions"
+                    }
+                  },
+                  "Property": "FiscalYear"
+                }
+              },
+              "queryRef": "FactTdoAdmissions.FiscalYear",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTdoAdmissions"
+                    }
+                  },
+                  "Property": "Reported TDO Admissions"
+                }
+              },
+              "queryRef": "FactTdoAdmissions.Reported TDO Admissions",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

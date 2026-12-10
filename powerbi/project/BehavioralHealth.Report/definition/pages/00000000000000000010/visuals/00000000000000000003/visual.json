@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000003",
+  "position": {
+    "x": 30,
+    "y": 145,
+    "width": 1220,
+    "height": 85,
+    "z": 3000,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "SourceId"
+                }
+              },
+              "queryRef": "FactIpfQuality.SourceId",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "MeasureId"
+                }
+              },
+              "queryRef": "FactIpfQuality.MeasureId",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "ObservationPeriod"
+                }
+              },
+              "queryRef": "FactIpfQuality.ObservationPeriod",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "Observed Quality Rows"
+                }
+              },
+              "queryRef": "FactIpfQuality.Observed Quality Rows",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "Unavailable Quality Rows"
+                }
+              },
+              "queryRef": "FactIpfQuality.Unavailable Quality Rows",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "Reporting Completeness"
+                }
+              },
+              "queryRef": "FactIpfQuality.Reporting Completeness",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

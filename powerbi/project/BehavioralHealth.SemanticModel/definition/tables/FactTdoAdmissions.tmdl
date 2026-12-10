@@ -1,37 +1,37 @@
 table FactTdoAdmissions
-    lineageTag: c5dbff43-ce2c-476b-94e8-7e6e5a8b8327
+	lineageTag: c5dbff43-ce2c-476b-94e8-7e6e5a8b8327
 
-    column FiscalYear
-        dataType: int64
-        summarizeBy: none
-        sourceColumn: fiscal_year
+	column FiscalYear
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: fiscal_year
 
-    column TotalStateHospitalTdoAdmissions
-        dataType: int64
-        summarizeBy: sum
-        sourceColumn: total_state_hospital_tdo_admissions
+	column TotalStateHospitalTdoAdmissions
+		dataType: int64
+		summarizeBy: sum
+		sourceColumn: total_state_hospital_tdo_admissions
 
-    column AverageDailyStateHospitalTdoAdmissions
-        dataType: double
-        summarizeBy: average
-        sourceColumn: average_daily_state_hospital_tdo_admissions
+	column AverageDailyStateHospitalTdoAdmissions
+		dataType: double
+		summarizeBy: average
+		sourceColumn: average_daily_state_hospital_tdo_admissions
 
-    column PercentTdoAdmitsStateHospitals
-        dataType: double
-        summarizeBy: average
-        sourceColumn: percent_tdo_admits_state_hospitals
+	column PercentTdoAdmitsStateHospitals
+		dataType: double
+		summarizeBy: average
+		sourceColumn: percent_tdo_admits_state_hospitals
 
-    measure `Reported TDO Admissions` = SUM(FactTdoAdmissions[TotalStateHospitalTdoAdmissions])
-        formatString: #,0
+	measure 'Reported TDO Admissions' = SUM(FactTdoAdmissions[TotalStateHospitalTdoAdmissions])
+		formatString: #,0
 
-    measure `Prior-year TDO Admissions` =
-            VAR CurrentYear = MAX(FactTdoAdmissions[FiscalYear])
-            RETURN CALCULATE([Reported TDO Admissions], FactTdoAdmissions[FiscalYear] = CurrentYear - 1)
-        formatString: #,0
+	measure 'Prior-year TDO Admissions' =
+			VAR CurrentYear = MAX(FactTdoAdmissions[FiscalYear])
+			RETURN CALCULATE([Reported TDO Admissions], FactTdoAdmissions[FiscalYear] = CurrentYear - 1)
+		formatString: #,0
 
-    measure `TDO Year-over-Year Change` = DIVIDE([Reported TDO Admissions] - [Prior-year TDO Admissions], [Prior-year TDO Admissions])
-        formatString: 0.0%
+	measure 'TDO Year-over-Year Change' = DIVIDE([Reported TDO Admissions] - [Prior-year TDO Admissions], [Prior-year TDO Admissions])
+		formatString: 0.0%
 
-    partition FactTdoAdmissions = m
-        mode: import
-        source = LoadCuratedCsv("tdo_admissions.csv")
+	partition FactTdoAdmissions = m
+		mode: import
+		source = LoadCuratedCsv("tdo_admissions.csv")

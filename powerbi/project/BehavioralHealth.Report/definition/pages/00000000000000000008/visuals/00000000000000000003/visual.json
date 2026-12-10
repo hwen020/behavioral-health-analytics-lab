@@ -1,0 +1,121 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000003",
+  "position": {
+    "x": 30,
+    "y": 280,
+    "width": 1220,
+    "height": 198,
+    "z": 3000,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateQuality"
+                    }
+                  },
+                  "Property": "State"
+                }
+              },
+              "queryRef": "FactStateQuality.State",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateQuality"
+                    }
+                  },
+                  "Property": "MeasureId"
+                }
+              },
+              "queryRef": "FactStateQuality.MeasureId",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateQuality"
+                    }
+                  },
+                  "Property": "ObservationPeriod"
+                }
+              },
+              "queryRef": "FactStateQuality.ObservationPeriod",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateQuality"
+                    }
+                  },
+                  "Property": "Unit"
+                }
+              },
+              "queryRef": "FactStateQuality.Unit",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateQuality"
+                    }
+                  },
+                  "Property": "Estimate"
+                }
+              },
+              "queryRef": "FactStateQuality.Estimate",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateQuality"
+                    }
+                  },
+                  "Property": "NationalEstimate"
+                }
+              },
+              "queryRef": "FactStateQuality.NationalEstimate",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateQuality"
+                    }
+                  },
+                  "Property": "Absolute Benchmark Gap"
+                }
+              },
+              "queryRef": "FactStateQuality.Absolute Benchmark Gap",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

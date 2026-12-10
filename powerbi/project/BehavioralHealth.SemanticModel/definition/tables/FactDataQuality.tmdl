@@ -1,0 +1,26 @@
+table FactDataQuality
+	lineageTag: d6dc1be4-0b01-5f82-9e30-2553c5654596
+
+	column Dataset
+		dataType: string
+		summarizeBy: none
+		sourceColumn: dataset_id
+
+	column Check
+		dataType: string
+		summarizeBy: none
+		sourceColumn: check_name
+
+	column Status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: status
+
+	column Detail
+		dataType: string
+		summarizeBy: none
+		sourceColumn: detail
+
+	partition FactDataQuality = m
+		mode: import
+		source = LoadCuratedCsv("data_quality.csv")

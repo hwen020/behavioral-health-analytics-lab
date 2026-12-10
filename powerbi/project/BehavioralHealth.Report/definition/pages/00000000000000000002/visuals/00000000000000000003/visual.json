@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000003",
+  "position": {
+    "x": 30,
+    "y": 414,
+    "width": 1220,
+    "height": 276,
+    "z": 3000,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTdoAdmissions"
+                    }
+                  },
+                  "Property": "FiscalYear"
+                }
+              },
+              "queryRef": "FactTdoAdmissions.FiscalYear",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTdoAdmissions"
+                    }
+                  },
+                  "Property": "TotalStateHospitalTdoAdmissions"
+                }
+              },
+              "queryRef": "FactTdoAdmissions.TotalStateHospitalTdoAdmissions",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTdoAdmissions"
+                    }
+                  },
+                  "Property": "AverageDailyStateHospitalTdoAdmissions"
+                }
+              },
+              "queryRef": "FactTdoAdmissions.AverageDailyStateHospitalTdoAdmissions",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTdoAdmissions"
+                    }
+                  },
+                  "Property": "PercentTdoAdmitsStateHospitals"
+                }
+              },
+              "queryRef": "FactTdoAdmissions.PercentTdoAdmitsStateHospitals",
+              "active": true
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactTdoAdmissions"
+                    }
+                  },
+                  "Property": "TDO Year-over-Year Change"
+                }
+              },
+              "queryRef": "FactTdoAdmissions.TDO Year-over-Year Change",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

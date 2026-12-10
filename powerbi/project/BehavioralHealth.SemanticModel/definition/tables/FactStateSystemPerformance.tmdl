@@ -1,0 +1,36 @@
+table FactStateSystemPerformance
+	lineageTag: 3af9edf0-fd9e-50b4-9f96-6c17c27289b8
+
+	column FiscalYear
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: fiscal_year
+
+	column Metric
+		dataType: string
+		summarizeBy: none
+		sourceColumn: metric_label
+
+	column Value
+		dataType: double
+		summarizeBy: none
+		sourceColumn: value
+
+	column Unit
+		dataType: string
+		summarizeBy: none
+		sourceColumn: unit
+
+	column Population
+		dataType: string
+		summarizeBy: none
+		sourceColumn: population
+
+	column ReportPage
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: report_page
+
+	partition FactStateSystemPerformance = m
+		mode: import
+		source = Table.TransformColumnTypes(LoadCuratedCsv("state_system_performance.csv"), {{"fiscal_year", Int64.Type}, {"value", type number}, {"report_page", Int64.Type}}, "en-US")

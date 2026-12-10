@@ -1,0 +1,49 @@
+table FactMedicareUtilization
+	lineageTag: ff032426-3c70-5734-b524-572b16074708
+
+	column CalendarYear
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: YEAR
+
+	column AgeGroup
+		dataType: string
+		summarizeBy: none
+		sourceColumn: BENE_AGE_LVL
+
+	column GeographyLevel
+		dataType: string
+		summarizeBy: none
+		sourceColumn: BENE_GEO_LVL
+
+	column Geography
+		dataType: string
+		summarizeBy: none
+		sourceColumn: BENE_GEO_DESC
+
+	column EligibleBeneficiaries
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: BENES_OM_CNT
+
+	column InpatientStaysPer1000
+		dataType: double
+		summarizeBy: none
+		sourceColumn: IP_CVRD_STAYS_PER_1000_BENES
+		formatString: #,0.0000
+
+	column EmergencyVisitsPer1000
+		dataType: double
+		summarizeBy: none
+		sourceColumn: ER_VISITS_PER_1000_BENES
+		formatString: #,0.0000
+
+	column StandardizedPaymentPerBeneficiary
+		dataType: double
+		summarizeBy: none
+		sourceColumn: TOT_MDCR_STDZD_PYMT_PC
+		formatString: #,0.00
+
+	partition FactMedicareUtilization = m
+		mode: import
+		source = Table.TransformColumnTypes(Table.FromRecords(Json.Document(File.Contents(BhaRoot & "data\curated\cms_geographic_variation_2024.json"))[rows]), {{"YEAR", Int64.Type}, {"BENES_OM_CNT", Int64.Type}, {"IP_CVRD_STAYS_PER_1000_BENES", type number}, {"ER_VISITS_PER_1000_BENES", type number}, {"TOT_MDCR_STDZD_PYMT_PC", type number}}, "en-US")

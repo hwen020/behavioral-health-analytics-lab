@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000003",
+  "position": {
+    "x": 30,
+    "y": 145,
+    "width": 1220,
+    "height": 545,
+    "z": 3000,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "FacilityName"
+                }
+              },
+              "queryRef": "FactIpfQuality.FacilityName",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "State"
+                }
+              },
+              "queryRef": "FactIpfQuality.State",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "MeasureId"
+                }
+              },
+              "queryRef": "FactIpfQuality.MeasureId",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "ObservationPeriod"
+                }
+              },
+              "queryRef": "FactIpfQuality.ObservationPeriod",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "Score"
+                }
+              },
+              "queryRef": "FactIpfQuality.Score",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactIpfQuality"
+                    }
+                  },
+                  "Property": "Denominator"
+                }
+              },
+              "queryRef": "FactIpfQuality.Denominator",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

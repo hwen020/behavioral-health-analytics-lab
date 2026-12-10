@@ -1,0 +1,26 @@
+table SourceCatalog
+	lineageTag: 66decd0b-3477-5675-92fd-b94abda445b4
+
+	column Agency
+		dataType: string
+		summarizeBy: none
+		sourceColumn: agency
+
+	column Dataset
+		dataType: string
+		summarizeBy: none
+		sourceColumn: dataset
+
+	column ReportingPeriod
+		dataType: string
+		summarizeBy: none
+		sourceColumn: observation_period
+
+	column OfficialPage
+		dataType: string
+		summarizeBy: none
+		sourceColumn: official_page
+
+	partition SourceCatalog = m
+		mode: import
+		source = LoadCuratedCsv("source_catalog.csv")

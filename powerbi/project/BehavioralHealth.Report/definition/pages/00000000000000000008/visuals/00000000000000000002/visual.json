@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000002",
+  "position": {
+    "x": 30,
+    "y": 145,
+    "width": 250,
+    "height": 120,
+    "z": 2000,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactStateQuality"
+                    }
+                  },
+                  "Property": "State"
+                }
+              },
+              "queryRef": "FactStateQuality.State",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

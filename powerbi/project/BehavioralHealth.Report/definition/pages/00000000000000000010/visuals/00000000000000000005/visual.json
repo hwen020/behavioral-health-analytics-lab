@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000005",
+  "position": {
+    "x": 30,
+    "y": 465,
+    "width": 1220,
+    "height": 215,
+    "z": 5000,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SourceCatalog"
+                    }
+                  },
+                  "Property": "Agency"
+                }
+              },
+              "queryRef": "SourceCatalog.Agency",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SourceCatalog"
+                    }
+                  },
+                  "Property": "Dataset"
+                }
+              },
+              "queryRef": "SourceCatalog.Dataset",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SourceCatalog"
+                    }
+                  },
+                  "Property": "ReportingPeriod"
+                }
+              },
+              "queryRef": "SourceCatalog.ReportingPeriod",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "SourceCatalog"
+                    }
+                  },
+                  "Property": "OfficialPage"
+                }
+              },
+              "queryRef": "SourceCatalog.OfficialPage",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

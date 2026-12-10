@@ -1,0 +1,107 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000003",
+  "position": {
+    "x": 30,
+    "y": 145,
+    "width": 1220,
+    "height": 545,
+    "z": 3000,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactFacilityServices"
+                    }
+                  },
+                  "Property": "Facility"
+                }
+              },
+              "queryRef": "FactFacilityServices.Facility",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactFacilityServices"
+                    }
+                  },
+                  "Property": "FacilityId"
+                }
+              },
+              "queryRef": "FactFacilityServices.FacilityId",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactFacilityServices"
+                    }
+                  },
+                  "Property": "State"
+                }
+              },
+              "queryRef": "FactFacilityServices.State",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactFacilityServices"
+                    }
+                  },
+                  "Property": "City"
+                }
+              },
+              "queryRef": "FactFacilityServices.City",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactFacilityServices"
+                    }
+                  },
+                  "Property": "Service"
+                }
+              },
+              "queryRef": "FactFacilityServices.Service",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactFacilityServices"
+                    }
+                  },
+                  "Property": "ReportingPeriod"
+                }
+              },
+              "queryRef": "FactFacilityServices.ReportingPeriod",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

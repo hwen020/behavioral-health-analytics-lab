@@ -1,23 +1,23 @@
 relationship DimMeasure_FactStateQuality
-    fromColumn: FactStateQuality.MeasureId
-    toColumn: DimMeasure.MeasureId
+	fromColumn: FactStateQuality.MeasureId
+	toColumn: DimMeasure.MeasureId
 
 relationship DimMeasure_FactIpfQuality
-    fromColumn: FactIpfQuality.MeasureId
-    toColumn: DimMeasure.MeasureId
+	fromColumn: FactIpfQuality.MeasureId
+	toColumn: DimMeasure.MeasureId
 
 relationship DimGeography_FactStateQuality
-    fromColumn: FactStateQuality.State
-    toColumn: DimGeography.GeographyCode
+	fromColumn: FactStateQuality.State
+	toColumn: DimGeography.GeographyCode
 
 relationship DimGeography_FactIpfQuality
-    fromColumn: FactIpfQuality.State
-    toColumn: DimGeography.GeographyCode
+	fromColumn: FactIpfQuality.State
+	toColumn: DimGeography.GeographyCode
 
 relationship DimMeasure_FactStatePrevalence
-    fromColumn: FactStatePrevalence.MeasureId
-    toColumn: DimMeasure.MeasureId
+	fromColumn: FactStatePrevalence.MeasureId
+	toColumn: DimMeasure.MeasureId
 
 relationship DimGeography_FactStatePrevalence
-    fromColumn: FactStatePrevalence.State
-    toColumn: DimGeography.GeographyName
+	fromColumn: FactStatePrevalence.State
+	toColumn: DimGeography.GeographyName

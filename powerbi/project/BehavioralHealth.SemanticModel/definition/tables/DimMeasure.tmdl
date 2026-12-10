@@ -1,31 +1,31 @@
 table DimMeasure
-    lineageTag: 8f13e6c4-6bd7-45db-afb5-2b1abfb2a101
+	lineageTag: 8f13e6c4-6bd7-45db-afb5-2b1abfb2a101
 
-    column MeasureId
-        dataType: string
-        summarizeBy: none
-        sourceColumn: measure_id
+	column MeasureId
+		dataType: string
+		summarizeBy: none
+		sourceColumn: measure_id
 
-    column MeasureLabel
-        dataType: string
-        summarizeBy: none
-        sourceColumn: measure_label
+	column MeasureLabel
+		dataType: string
+		summarizeBy: none
+		sourceColumn: measure_label
 
-    column Unit
-        dataType: string
-        summarizeBy: none
-        sourceColumn: unit
+	column Unit
+		dataType: string
+		summarizeBy: none
+		sourceColumn: unit
 
-    column Direction
-        dataType: string
-        summarizeBy: none
-        sourceColumn: direction
+	column Direction
+		dataType: string
+		summarizeBy: none
+		sourceColumn: direction
 
-    column Definition
-        dataType: string
-        summarizeBy: none
-        sourceColumn: definition
+	column Definition
+		dataType: string
+		summarizeBy: none
+		sourceColumn: definition
 
-    partition DimMeasure = m
-        mode: import
-        source = LoadCuratedCsv("dim_measure.csv")
+	partition DimMeasure = m
+		mode: import
+		source = LoadCuratedCsv("dim_measure.csv")

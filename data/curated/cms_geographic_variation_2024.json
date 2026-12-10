@@ -1,0 +1,32 @@
+﻿{
+    "sources":  [
+                    "https://data.cms.gov/data-api/v1/dataset/1e426446-7192-4c40-bb9c-c9d801bdf671/data?size=3\u0026filter%5BYEAR%5D=2024\u0026filter%5BBENE_AGE_LVL%5D=All\u0026filter%5BBENE_GEO_LVL%5D=State\u0026filter%5BBENE_GEO_DESC%5D=VA",
+                    "https://data.cms.gov/data-api/v1/dataset/1e426446-7192-4c40-bb9c-c9d801bdf671/data?size=3\u0026filter%5BYEAR%5D=2024\u0026filter%5BBENE_AGE_LVL%5D=All\u0026filter%5BBENE_GEO_LVL%5D=National"
+                ],
+    "retrievedAt":  "2026-12-08T21:43:29.4862091+00:00",
+    "scope":  "CMS Original Medicare, all published ages, all-cause utilization; no diagnosis-specific or population-wide inference",
+    "rows":  [
+                 {
+                     "YEAR":  "2024",
+                     "BENE_GEO_LVL":  "State",
+                     "BENE_GEO_DESC":  "VA",
+                     "BENE_GEO_CD":  "51",
+                     "BENE_AGE_LVL":  "All",
+                     "BENES_OM_CNT":  "878101",
+                     "IP_CVRD_STAYS_PER_1000_BENES":  "207.2358",
+                     "ER_VISITS_PER_1000_BENES":  "597.5873",
+                     "TOT_MDCR_STDZD_PYMT_PC":  "11442.78"
+                 },
+                 {
+                     "YEAR":  "2024",
+                     "BENE_GEO_LVL":  "National",
+                     "BENE_GEO_DESC":  "National",
+                     "BENE_GEO_CD":  "",
+                     "BENE_AGE_LVL":  "All",
+                     "BENES_OM_CNT":  "27732177",
+                     "IP_CVRD_STAYS_PER_1000_BENES":  "224.8391",
+                     "ER_VISITS_PER_1000_BENES":  "590.5484",
+                     "TOT_MDCR_STDZD_PYMT_PC":  "12553.26"
+                 }
+             ]
+}

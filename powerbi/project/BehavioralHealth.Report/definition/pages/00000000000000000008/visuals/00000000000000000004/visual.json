@@ -1,0 +1,135 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "00000000000000000004",
+  "position": {
+    "x": 30,
+    "y": 490,
+    "width": 1220,
+    "height": 190,
+    "z": 4000,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMedicareUtilization"
+                    }
+                  },
+                  "Property": "CalendarYear"
+                }
+              },
+              "queryRef": "FactMedicareUtilization.CalendarYear",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMedicareUtilization"
+                    }
+                  },
+                  "Property": "AgeGroup"
+                }
+              },
+              "queryRef": "FactMedicareUtilization.AgeGroup",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMedicareUtilization"
+                    }
+                  },
+                  "Property": "GeographyLevel"
+                }
+              },
+              "queryRef": "FactMedicareUtilization.GeographyLevel",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMedicareUtilization"
+                    }
+                  },
+                  "Property": "Geography"
+                }
+              },
+              "queryRef": "FactMedicareUtilization.Geography",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMedicareUtilization"
+                    }
+                  },
+                  "Property": "EligibleBeneficiaries"
+                }
+              },
+              "queryRef": "FactMedicareUtilization.EligibleBeneficiaries",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMedicareUtilization"
+                    }
+                  },
+                  "Property": "InpatientStaysPer1000"
+                }
+              },
+              "queryRef": "FactMedicareUtilization.InpatientStaysPer1000",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMedicareUtilization"
+                    }
+                  },
+                  "Property": "EmergencyVisitsPer1000"
+                }
+              },
+              "queryRef": "FactMedicareUtilization.EmergencyVisitsPer1000",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactMedicareUtilization"
+                    }
+                  },
+                  "Property": "StandardizedPaymentPerBeneficiary"
+                }
+              },
+              "queryRef": "FactMedicareUtilization.StandardizedPaymentPerBeneficiary",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

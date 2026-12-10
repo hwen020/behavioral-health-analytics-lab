@@ -1,43 +1,54 @@
 table FactStateQuality
-    lineageTag: bdd20b78-a1dd-47e3-b3f6-d5dc2d9bd01d
+	lineageTag: bdd20b78-a1dd-47e3-b3f6-d5dc2d9bd01d
 
-    column State
-        dataType: string
-        summarizeBy: none
-        sourceColumn: state
+	column State
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
 
-    column MeasureId
-        dataType: string
-        summarizeBy: none
-        sourceColumn: measure_id
+	column MeasureId
+		dataType: string
+		summarizeBy: none
+		sourceColumn: measure_id
 
-    column Estimate
-        dataType: double
-        summarizeBy: none
-        sourceColumn: estimate
+	column Estimate
+		dataType: double
+		summarizeBy: none
+		sourceColumn: estimate
 
-    column NationalEstimate
-        dataType: double
-        summarizeBy: none
-        sourceColumn: national_estimate
+	column NationalEstimate
+		dataType: double
+		summarizeBy: none
+		sourceColumn: national_estimate
 
-    column ObservationPeriod
-        dataType: string
-        summarizeBy: none
-        sourceColumn: observation_period
+	column ObservationPeriod
+		dataType: string
+		summarizeBy: none
+		sourceColumn: observation_period
 
-    measure `State Estimate` = AVERAGE(FactStateQuality[Estimate])
-        formatString: 0.0
+	column Unit
+		dataType: string
+		summarizeBy: none
+		sourceColumn: unit
 
-    measure `National Estimate` = AVERAGE(FactStateQuality[NationalEstimate])
-        formatString: 0.0
+	measure 'State Estimate' =
+			IF(COUNTROWS(FactStateQuality) = 1, SELECTEDVALUE(FactStateQuality[Estimate]))
+		formatString: 0.00##
 
-    measure `Absolute Benchmark Gap` = [State Estimate] - [National Estimate]
-        formatString: 0.0
+	measure 'National Estimate' =
+			IF(COUNTROWS(FactStateQuality) = 1, SELECTEDVALUE(FactStateQuality[NationalEstimate]))
+		formatString: 0.00##
 
-    measure `Relative Benchmark Gap` = DIVIDE([Absolute Benchmark Gap], [National Estimate])
-        formatString: 0.0%
+	measure 'Absolute Benchmark Gap' =
+			VAR StateValue = [State Estimate]
+			VAR NationalValue = [National Estimate]
+			RETURN
+				IF(NOT ISBLANK(StateValue) && NOT ISBLANK(NationalValue), StateValue - NationalValue)
+		formatString: 0.00##
 
-    partition FactStateQuality = m
-        mode: import
-        source = LoadCuratedCsv("cms_state_quality.csv")
+	measure 'Relative Benchmark Gap' = DIVIDE([Absolute Benchmark Gap], [National Estimate])
+		formatString: 0.0%
+
+	partition FactStateQuality = m
+		mode: import
+		source = LoadCuratedCsv("cms_state_quality.csv")

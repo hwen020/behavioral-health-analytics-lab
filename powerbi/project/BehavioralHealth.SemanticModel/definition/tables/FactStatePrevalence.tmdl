@@ -1,50 +1,53 @@
 table FactStatePrevalence
-    lineageTag: fa0c2e22-6a75-4b8e-bbb8-0d3f40c9e2b6
+	lineageTag: fa0c2e22-6a75-4b8e-bbb8-0d3f40c9e2b6
 
-    column Year
-        dataType: int64
-        summarizeBy: none
-        sourceColumn: year
+	column Year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: year
 
-    column State
-        dataType: string
-        summarizeBy: none
-        sourceColumn: state
+	column State
+		dataType: string
+		summarizeBy: none
+		sourceColumn: state
 
-    column MeasureId
-        dataType: string
-        summarizeBy: none
-        sourceColumn: measure_id
+	column MeasureId
+		dataType: string
+		summarizeBy: none
+		sourceColumn: measure_id
 
-    column Estimate
-        dataType: double
-        summarizeBy: none
-        sourceColumn: estimate
+	column Estimate
+		dataType: double
+		summarizeBy: none
+		sourceColumn: estimate
 
-    column LowerCi
-        dataType: double
-        summarizeBy: none
-        sourceColumn: lower_ci
+	column LowerCi
+		dataType: double
+		summarizeBy: none
+		sourceColumn: lower_ci
 
-    column UpperCi
-        dataType: double
-        summarizeBy: none
-        sourceColumn: upper_ci
+	column UpperCi
+		dataType: double
+		summarizeBy: none
+		sourceColumn: upper_ci
 
-    column NationalEstimate
-        dataType: double
-        summarizeBy: none
-        sourceColumn: national_estimate
+	column NationalEstimate
+		dataType: double
+		summarizeBy: none
+		sourceColumn: national_estimate
 
-    measure `Prevalence Estimate` = AVERAGE(FactStatePrevalence[Estimate])
-        formatString: 0.0
+	measure 'Prevalence Estimate' =
+			IF(COUNTROWS(FactStatePrevalence) = 1, SELECTEDVALUE(FactStatePrevalence[Estimate]))
+		formatString: 0.0
 
-    measure `Prevalence Lower CI` = AVERAGE(FactStatePrevalence[LowerCi])
-        formatString: 0.0
+	measure 'Prevalence Lower CI' =
+			IF(COUNTROWS(FactStatePrevalence) = 1, SELECTEDVALUE(FactStatePrevalence[LowerCi]))
+		formatString: 0.0
 
-    measure `Prevalence Upper CI` = AVERAGE(FactStatePrevalence[UpperCi])
-        formatString: 0.0
+	measure 'Prevalence Upper CI' =
+			IF(COUNTROWS(FactStatePrevalence) = 1, SELECTEDVALUE(FactStatePrevalence[UpperCi]))
+		formatString: 0.0
 
-    partition FactStatePrevalence = m
-        mode: import
-        source = LoadCuratedCsv("state_prevalence.csv")
+	partition FactStatePrevalence = m
+		mode: import
+		source = LoadCuratedCsv("state_prevalence.csv")
