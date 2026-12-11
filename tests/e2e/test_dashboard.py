@@ -33,6 +33,19 @@ def test_virginia_aggregate_pages_expose_published_counts():
     assert any("deduplicated across boards" in caption.value for caption in app.caption)
 
 
+def test_virginia_facility_survey_matches_published_counts():
+    app = AppTest.from_file(str(ROOT / "app" / "streamlit_app.py")).run(timeout=60)
+    app.sidebar.radio[0].set_value("Facilities and Access").run(timeout=60)
+    app.selectbox[0].set_value("VA").run(timeout=60)
+    assert not app.exception
+    survey = app.dataframe[1].value
+    assert survey["facilities"].tolist() == [383, 309]
+    assert survey["telehealth_facilities"].tolist() == [308, 253]
+    assert (100 * survey["telehealth_facilities"] / survey["facilities"]).round(1).equals(
+        survey["telehealth_pct"]
+    )
+
+
 def test_all_dashboard_pages_are_read_only_and_render():
     for page in PAGES:
         # Start at the dashboard each time so AppTest need not serialize another

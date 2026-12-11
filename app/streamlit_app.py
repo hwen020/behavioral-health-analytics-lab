@@ -151,6 +151,15 @@ elif page == "Facilities and Access":
     st.dataframe(filtered, hide_index=True, use_container_width=True)
     source_caption(filtered)
     export_table(filtered, "facility-services")
+    if state == "VA":
+        survey = load_curated("virginia_nsumhss_2025")
+        st.subheader("Virginia treatment facility survey, 2025")
+        st.dataframe(survey, hide_index=True, use_container_width=True)
+        st.caption(
+            "SAMHSA N-SUMHSS. Clients are counted on March 31, 2025. "
+            "Facility groups may overlap and reported services do not measure access."
+        )
+        export_table(survey, "virginia-nsumhss-2025")
 elif page == "CMS Quality Benchmarking":
     va_only = st.checkbox("Virginia facilities only", value=True)
     filtered = quality[quality["state"].eq("VA")] if va_only else quality
