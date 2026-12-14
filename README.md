@@ -101,10 +101,10 @@ See [DATA_LICENSES.md](DATA_LICENSES.md), [SECURITY.md](SECURITY.md), and
 
 ## Optional Snowflake and Power BI
 
-The repository includes executable Snowflake SQL and Power BI source artifacts. A runtime connection
-requires an authorized, separately managed Snowflake account. Power BI Desktop and PBIX generation
-are platform-dependent and will be reported as `POWER_BI_RUNTIME_NOT_VERIFIED` unless independently
-opened and tested. The project does not create paid services.
+See the [Snowflake development manual](docs/SNOWFLAKE_DEVELOPMENT.md),
+[test report](docs/SNOWFLAKE_TEST_REPORT.md) and [handoff](HANDOFF.md) for the isolated runtime evidence
+and remaining task-owner gate. The recorded Power BI Desktop and PBIX evidence is independent of the
+Snowflake task scheduler. The project does not create paid services.
 
 ## Tests
 

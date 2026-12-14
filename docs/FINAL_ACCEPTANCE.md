@@ -8,6 +8,9 @@ The table below records historical preview checks. See
 test results, the distinction between recorded and present artifacts, and outstanding original
 acceptance criteria.
 
+For current Snowflake runtime results and the outstanding automation gate, see the
+[Snowflake test report](SNOWFLAKE_TEST_REPORT.md). The table below remains the dated preview baseline.
+
 | Deliverable | Status | Evidence |
 |---|---|---|
 | SAMHSA discovered datasets | PARTIAL | 4 report products plus official Data Tools route in `config/datasets.yml` |

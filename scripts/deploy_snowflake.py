@@ -1,6 +1,6 @@
-import os
 import io
-from pathlib import Path
+import os
+import re
 
 from src.paths import ROOT
 
@@ -13,6 +13,33 @@ SQL_ORDER = [
     "005_copy_and_validation.sql",
     "006_public_aggregate_facts.sql",
 ]
+
+
+def migration_targets(database: str, warehouse: str) -> dict[str, str]:
+    database, warehouse = database.upper(), warehouse.upper()
+    reader = "BH_READER" if database == "BEHAVIORAL_HEALTH_ANALYTICS" else f"{database}_READER"
+    targets = {
+        "BEHAVIORAL_HEALTH_ANALYTICS": database,
+        "BH_XS": warehouse,
+        "BH_READER": reader,
+    }
+    if any(not re.fullmatch(r"[A-Z_][A-Z0-9_$]{0,254}", value) for value in targets.values()):
+        raise ValueError("Snowflake deployment requires unquoted database and warehouse identifiers.")
+    return targets
+
+
+def apply_migrations(connection, targets: dict[str, str] | None = None) -> None:
+    tokens = re.compile(r"\b(?:BEHAVIORAL_HEALTH_ANALYTICS|BH_XS|BH_READER)\b")
+    for name in SQL_ORDER:
+        path = ROOT / "sql" / "snowflake" / name
+        sql = path.read_text(encoding="utf-8")
+        if targets:
+            sql = tokens.sub(lambda token: targets[token.group()], sql)
+        for cursor in connection.execute_stream(io.StringIO(sql), remove_comments=True):
+            try:
+                print(f"{name}: {cursor.sfqid}")
+            finally:
+                cursor.close()
 
 
 def required_environment() -> dict[str, str]:
@@ -31,21 +58,19 @@ def required_environment() -> dict[str, str]:
 
 def main() -> None:
     values = required_environment()
+    targets = migration_targets(values["SNOWFLAKE_DATABASE"], values["SNOWFLAKE_WAREHOUSE"])
     import snowflake.connector
 
     with snowflake.connector.connect(
         account=values["SNOWFLAKE_ACCOUNT"],
         user=values["SNOWFLAKE_USER"],
         password=values["SNOWFLAKE_PASSWORD"],
-        warehouse=values["SNOWFLAKE_WAREHOUSE"],
-        database=values["SNOWFLAKE_DATABASE"],
+        warehouse=targets["BH_XS"],
+        database=targets["BEHAVIORAL_HEALTH_ANALYTICS"],
         role=values["SNOWFLAKE_ROLE"],
         autocommit=False,
     ) as connection:
-        cursor = connection.cursor()
-        for name in SQL_ORDER:
-            path = Path(ROOT / "sql" / "snowflake" / name)
-            cursor.execute_stream(io.StringIO(path.read_text(encoding="utf-8")))
+        apply_migrations(connection, targets)
         connection.commit()
     print("Snowflake deployment completed for the configured authorized account.")
 

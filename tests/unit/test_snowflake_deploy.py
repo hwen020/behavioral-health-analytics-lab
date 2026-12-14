@@ -1,6 +1,6 @@
 import pytest
 
-from scripts.deploy_snowflake import SQL_ORDER, required_environment
+from scripts.deploy_snowflake import SQL_ORDER, apply_migrations, migration_targets, required_environment
 
 
 def test_snowflake_environment_fails_closed(monkeypatch):
@@ -22,3 +22,36 @@ def test_snowflake_deployment_order_is_complete():
         "005_copy_and_validation.sql",
         "006_public_aggregate_facts.sql",
     ]
+
+
+def test_migration_stream_is_consumed_and_copies_before_merge():
+    scripts = []
+    closed = []
+
+    class Cursor:
+        sfqid = "test-query"
+
+        def close(self):
+            closed.append(self.sfqid)
+
+    class Connection:
+        def execute_stream(self, stream, *, remove_comments):
+            assert remove_comments
+            scripts.append(stream.read())
+            yield Cursor()
+
+    apply_migrations(Connection(), migration_targets("BHA_QA", "BHA_QA_XS"))
+
+    assert len(scripts) == len(SQL_ORDER) == len(closed)
+    assert "USE DATABASE BHA_QA;" in scripts[0]
+    assert "GRANT USAGE ON WAREHOUSE BHA_QA_XS TO ROLE BHA_QA_READER;" in scripts[2]
+    assert "WAREHOUSE = BHA_QA_XS" in scripts[4]
+    assert "MERGE INTO CORE.FACT_STATE_QUALITY" not in scripts[3]
+    assert scripts[4].index("COPY INTO STAGING.STATE_QUALITY_DELTA") < scripts[4].index(
+        "MERGE INTO CORE.FACT_STATE_QUALITY"
+    )
+
+
+def test_snowflake_targets_reject_sql_fragments():
+    with pytest.raises(ValueError, match="unquoted"):
+        migration_targets("BHA_QA; SELECT 1", "BHA_QA_XS")

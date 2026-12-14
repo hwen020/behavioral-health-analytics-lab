@@ -1,0 +1,52 @@
+# Snowflake development manual
+
+## Isolated runtime
+
+Use the existing Snowsight Workspaces worksheet. Verify `CURRENT_ROLE()`, `CURRENT_DATABASE()` and
+`CURRENT_WAREHOUSE()`. Run changes only against the acceptance environment described in
+[HANDOFF](../HANDOFF.md). Capture the statement and actual output using the protected step index.
+
+1. Stage the public CMS CSV from `data/curated/cms_state_quality.csv` using **Ingestion → Load files
+   into a Stage**. The proven isolated path is `VALIDATION.PUBLIC_DATA/cms_state_quality.csv`.
+2. Prepare the staging table and CSV format. Run the COPY with explicit column mapping,
+   fixed-scale decimal conversion, `ON_ERROR=ABORT_STATEMENT` and `FORCE=FALSE`.
+3. Run the CMS MERGE after COPY. Verify row count, distinct keys, missing values, fractional
+   estimates and reported zeros. Keep any acceptance replay out of the existing verified CORE table.
+4. Check the authorized MART reads with secondary roles disabled and record the expected CORE write
+   denial. Remove temporary user role assignments after testing.
+5. Confirm the warehouse returns to `SUSPENDED`. See the [test report](SNOWFLAKE_TEST_REPORT.md)
+   for Query IDs and evidence locations.
+
+## Failures and fixes
+
+### Manual Task acceptance step 1
+
+In the existing Snowsight worksheet, the operator selected and ran only the session-context SELECT.
+The result grid returned one row in 45 ms with `SYSADMIN`, `BHA_ACCEPTANCE_20261211`, and `AUDIT`.
+The protected screenshot and operation metadata are in `20261214T2325093600508Z-passed`.
+The operator reported an earlier `unexpected SELECT` error because adjacent SQL statements lacked a
+semicolon. Adding the delimiter and selecting only the intended statement corrected it. The original
+error screenshot was not available. The successful readback is contemporaneous.
+
+### Task configuration readback
+
+From the existing worksheet, `SHOW TASKS` found `VALIDATE_PUBLIC_LOADS`. Projecting the four
+metadata columns from `RESULT_SCAN` first failed because the warehouse was suspended. After
+temporarily resuming only the dedicated warehouse, the query returned owner `SYSADMIN`, state
+`suspended`, warehouse `BHA_ACCEPTANCE_XS_20261211`, and no schedule. The warehouse was suspended
+again. Evidence: `20261214T2327515224236Z-checkpoint` and `20261214T2328227505336Z-passed`.
+
+| Failure | Cause | Fix and evidence |
+| --- | --- | --- |
+| Missing live Virginia benchmark views | An outer `QUALIFY` lacked a window function in its query block. | Replaced it with an ordinary `WHERE` predicate. Live counts were 3 prevalence and 14 CMS rows. |
+| Potential precision loss in staged estimates | The prior conversion used the default scale of `TRY_TO_NUMBER`. | Use `TRY_TO_DECIMAL(..., 18, 6)`. The live test preserved 12.340000, NULL and 0.000000. |
+| Deployment script did not execute migration streams | It called the API on a cursor and did not iterate the result. | Use and consume `connection.execute_stream`, close yielded cursors, and log actual Query IDs. |
+| CMS merge operated on an empty staging table | Migration 004 merged before migration 005 loaded the file. | Move the merge after COPY in 005 and specify the target columns, leaving `loaded_at` to its default. |
+| COPY rejected `HBIPS-2` | A deliberate test cast a nonnumeric measure key to NUMBER. | The test correctly aborted the statement. The temporary target stayed empty. |
+| Snowflake Task could not execute | The existing owner lacks account-level `EXECUTE TASK`. | The direct SQL check passed. Configure an approved task owner and confirm scheduled history before closing automation. |
+
+For automated execution, use the existing task owner review process. See
+[Snowflake task troubleshooting](https://docs.snowflake.com/en/user-guide/tasks-ts) and
+[Python connector API](https://docs.snowflake.com/en/developer-guide/python-connector/python-connector-api).
+Original evidence is protected. Any manual illustration should be a separately annotated and
+irreversibly redacted copy.

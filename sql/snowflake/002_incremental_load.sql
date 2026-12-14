@@ -41,6 +41,5 @@ SELECT measure_id, year, estimate, national_estimate,
        estimate - national_estimate AS absolute_gap,
        DIV0NULL(estimate - national_estimate, national_estimate) AS relative_gap
 FROM latest
-WHERE rn = 1
-QUALIFY estimate IS NOT NULL
+WHERE rn = 1 AND estimate IS NOT NULL
 ORDER BY measure_id;
