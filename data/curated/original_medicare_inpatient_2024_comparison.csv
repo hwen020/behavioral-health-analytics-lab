@@ -1,0 +1,7 @@
+year,geography,age_band,original_medicare_beneficiaries,covered_inpatient_stays_per_1000,covered_inpatient_days_per_1000,standardized_inpatient_payment_per_capita_usd
+2024,VA,All,878101,207.2358,1056.473,2680.46
+2024,VA,<65,55057,258.4594,1778.5023,3733.62
+2024,VA,>=65,823044,203.8093,1008.1733,2610.01
+2024,National,All,27732177,224.8391,1210.1907,2878.8
+2024,National,<65,2526927,272.4586,1862.3795,3824.34
+2024,National,>=65,25205250,220.0651,1144.8062,2784

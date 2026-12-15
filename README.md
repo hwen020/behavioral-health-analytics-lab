@@ -18,6 +18,10 @@ results enter the public demo.
 
 **Maintenance freeze:** development closed December 15, 2026. The [final acceptance record](docs/FINAL_ACCEPTANCE.md) lists verified delivery and remaining research limits.
 
+The original-gap closeout includes [final workbook and PDF verification](docs/DELIVERABLE_CLOSEOUT.md)
+and [Virginia community access, treatment episodes and utilization findings](research/studies/virginia_access_treatment_utilization.md).
+The repository contains the final deliverables. The tagged preview preserves its historical files.
+
 ## Live Demo
 
 [https://behavioral-health-analytics-lab.onrender.com](https://behavioral-health-analytics-lab.onrender.com)

@@ -8,8 +8,9 @@ receives 403; challenge responses were not ingested. The separate official
 for NSDUH state and national aggregates. No CAPTCHA, authentication bypass, or security-control
 circumvention is attempted.
 
-Impact: NSDUH AMI, SMI, and MDE aggregates were analyzed; URS, TEDS, and N-SUMHSS files remain
-discovered but not downloaded or analyzed.
+The closeout obtained the official CY2024 TEDS reports and reused the Virginia FY2025 URS and
+2025 N-SUMHSS PDFs. Those aggregate results join the prior NSDUH analysis. Other product
+vintages and detailed comparable outcome series remain incomplete.
 
 Required resolution for the remaining products: a user-executed official browser download, a
 SAMHSA-approved data transfer path, or a direct machine-readable source supplied by SAMHSA.
@@ -21,23 +22,28 @@ confirmed public bulk export or REST endpoint. Static official sources now provi
 annual reports and 2026 Bed Census aggregates; those are ingested with page citations. No dashboard
 values or invented time series were substituted.
 
-Required resolution for dashboard-only measures: a lawful bulk-export link, another official static
-aggregate publication, or an authorized DBHDS data request.
+The public Locations Served directory now supplies 40 board/authority entries and their listed
+localities. It does not supply deployment dates, population denominators or board-level metrics.
+Dashboard-only measures still require a lawful bulk export, a comparable official publication
+or an authorized DBHDS data request.
 
-## Power BI Desktop runtime
+## Historical Power BI Desktop installation checkpoint
 
 Microsoft's official Power BI Desktop installer was located and hash-verified. It required Windows
 administrator/UAC confirmation; the unattended install was stopped at that boundary and did not
 complete. PBIP/DAX/M/theme source artifacts remain available, but runtime refresh and PBIX export are
 not yet verified.
 
-Required human action: approve the Windows UAC prompt for official Microsoft Power BI Desktop setup,
-then rerun the Power BI validation script.
+Subsequent Desktop refresh, slicer and PBIX evidence closed this runtime item.
+See the [final acceptance matrix](../FINAL_ACCEPTANCE.md).
 
-## Snowflake runtime
+## Historical Snowflake runtime checkpoint
 
 No Snowflake account environment configuration is available. SQL is executable but has not been
 connected, and no paid service has been created.
+
+The subsequent isolated runtime, two-pass CLI, scheduled Task and cleanup checks passed.
+See the [Snowflake test report](../SNOWFLAKE_TEST_REPORT.md).
 
 ## Public deployment
 

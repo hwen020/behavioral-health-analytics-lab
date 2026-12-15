@@ -44,7 +44,8 @@ def test_generated_workbook_preserves_benchmark_and_source_scope(tmp_path):
         assert "H4" in benchmark.data_validations.dataValidation[0]
         assert workbook["State Hospital Capacity"]._charts
         assert workbook["Data Sources"]["E4"].hyperlink.target.startswith("https://")
-        assert workbook["CSB Performance"]["A3"].value == "Availability"
+        assert "statewide" in workbook["CSB Performance"]["A2"].value
+        assert workbook["Treatment Episodes"]["A2"].hyperlink.target.endswith("#page=764")
     finally:
         workbook.close()
 

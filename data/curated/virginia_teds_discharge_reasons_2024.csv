@@ -1,0 +1,8 @@
+year,geography,reason,discharges,denominator_discharges,published_percent,count_pdf_page,percent_pdf_page
+2024,VA,Completed,4962,14774,33.6,764,766
+2024,VA,Transferred,28,14774,0.2,764,766
+2024,VA,Dropped out,23,14774,0.2,764,766
+2024,VA,Terminated,5033,14774,34.1,764,766
+2024,VA,Incarcerated,499,14774,3.4,764,766
+2024,VA,Death,64,14774,0.4,764,766
+2024,VA,Other,4165,14774,28.2,764,766

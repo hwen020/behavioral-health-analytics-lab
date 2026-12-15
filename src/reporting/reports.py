@@ -4,8 +4,7 @@ from xml.sax.saxutils import escape, quoteattr
 import pandas as pd
 from openpyxl.chart import LineChart, Reference
 from openpyxl.formatting.rule import ColorScaleRule
-from openpyxl.styles import Font, PatternFill
-from openpyxl.utils import get_column_letter
+from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.worksheet.table import Table as ExcelTable
 
@@ -13,6 +12,17 @@ from src.paths import CURATED, DELIVERABLES, REPORTS
 
 NAVY = "173854"
 TEAL = "177E89"
+TEDS_DETAIL = (
+    "https://www.samhsa.gov/data/sites/default/files/reports/rpt57364/"
+    "2024-teds-annual-detailed-tables.pdf"
+)
+DBHDS_CSB_DIRECTORY = "https://dbhds.virginia.gov/developmental-services/training-centers/"
+DBHDS_BED_CENSUS = "https://dbhds.virginia.gov/wp-content/uploads/2026/01/Bed-Census-2026.pdf"
+URS_VIRGINIA = "https://www.samhsa.gov/data/sites/default/files/reports/rpt57241/Virginia.pdf"
+CMS_GEOGRAPHIC = (
+    "https://data.cms.gov/summary-statistics-on-use-and-payments/"
+    "medicare-geographic-comparisons/medicare-geographic-variation-by-national-state-county"
+)
 
 
 def _read(name: str) -> pd.DataFrame:
@@ -35,12 +45,8 @@ def build_workbook(path: Path = DELIVERABLES / "behavioral-health-analysis-workb
         "Virginia Overview": _read("state_prevalence.csv"),
         "State Hospital Capacity": _read("tdo_admissions.csv"),
         "State System Performance": _read("state_system_performance.csv"),
-        "CSB Performance": pd.DataFrame({
-            "Availability": ["An approved public export is required for CSB-level measures."],
-        }),
-        "Treatment Episodes": pd.DataFrame({
-            "Availability": ["A verified official aggregate TEDS artifact is required."],
-        }),
+        "CSB Performance": _read("virginia_csb_statewide_history.csv"),
+        "Treatment Episodes": _read("virginia_teds_discharge_reasons_2024.csv"),
         "DBHDS Snapshots": _read("dbhds_operational_snapshots.csv"),
         "Facility Services": _read("facility_services.csv"),
         "CMS Quality": _read("ipf_quality.csv"),
@@ -71,10 +77,11 @@ def build_workbook(path: Path = DELIVERABLES / "behavioral-health-analysis-workb
                     ExcelTable(displayName=f"BehavioralHealth{index}", ref=table_range)
                 )
             if frame.shape[1]:
-                worksheet.row_dimensions[3].height = 24
+                worksheet.row_dimensions[3].height = 36
                 for cell in worksheet[3]:
                     cell.font = Font(bold=True, color="FFFFFF")
                     cell.fill = PatternFill("solid", fgColor=TEAL)
+                    cell.alignment = Alignment(wrap_text=True, vertical="center")
             for column in worksheet.columns:
                 values = [len(str(cell.value or "")) for cell in column]
                 worksheet.column_dimensions[column[0].column_letter].width = min(
@@ -97,6 +104,14 @@ def build_workbook(path: Path = DELIVERABLES / "behavioral-health-analysis-workb
                         if isinstance(cell.value, str) and cell.value.startswith("https://"):
                             cell.hyperlink = cell.value
                             cell.style = "Hyperlink"
+            if sheet == "CSB Performance":
+                worksheet["A2"] = "Historical statewide counts. Board-level performance remains unavailable."
+                worksheet["A2"].hyperlink = DBHDS_CSB_DIRECTORY
+                worksheet["A2"].style = "Hyperlink"
+            if sheet == "Treatment Episodes":
+                worksheet["A2"] = "Reported 2024 Virginia discharges, age 12+. Tables 19.3a and 19.3b."
+                worksheet["A2"].hyperlink = f"{TEDS_DETAIL}#page=764"
+                worksheet["A2"].style = "Hyperlink"
             if sheet == "National Benchmark" and len(frame):
                 last_row = 3 + len(frame)
                 worksheet["H3"] = "Select a CMS measure"
@@ -112,6 +127,9 @@ def build_workbook(path: Path = DELIVERABLES / "behavioral-health-analysis-workb
                 worksheet.column_dimensions["H"].width = 45
                 worksheet.column_dimensions["I"].width = 25
                 worksheet.column_dimensions["J"].width = 32
+                for cell, in worksheet.iter_rows(min_row=4, max_row=last_row, max_col=1):
+                    cell.alignment = Alignment(wrap_text=True, vertical="center")
+                    worksheet.row_dimensions[cell.row].height = 30
                 selector = DataValidation(type="list", formula1=f"$A$4:$A${last_row}")
                 selector.showErrorMessage = True
                 worksheet.add_data_validation(selector)
@@ -120,14 +138,21 @@ def build_workbook(path: Path = DELIVERABLES / "behavioral-health-analysis-workb
                 year = frame.columns.get_loc("fiscal_year") + 1
                 admissions = frame.columns.get_loc("total_state_hospital_tdo_admissions") + 1
                 chart = LineChart()
-                chart.title = "Virginia state hospital TDO admissions"
-                chart.x_axis.title = "Fiscal year"
-                chart.y_axis.title = "Admissions"
+                chart.title = "Virginia state hospital TDO admissions by fiscal year"
                 chart.add_data(Reference(worksheet, min_col=admissions, min_row=3,
                                          max_row=3 + len(frame)), titles_from_data=True)
                 chart.set_categories(Reference(worksheet, min_col=year, min_row=4,
                                                max_row=3 + len(frame)))
-                anchor = f"{get_column_letter(len(frame.columns) + 2)}3"
+                chart.legend = None
+                chart.varyColors = False
+                chart.series[0].smooth = False
+                chart.series[0].graphicalProperties.line.solidFill = TEAL
+                chart.y_axis.scaling.min = 0
+                chart.x_axis.delete = False
+                chart.y_axis.delete = False
+                chart.x_axis.tickLblPos = "low"
+                chart.y_axis.tickLblPos = "nextTo"
+                anchor = f"A{len(frame) + 6}"
                 worksheet.add_chart(chart, anchor)
 
 
@@ -176,6 +201,10 @@ def build_reports(output_dir: Path = REPORTS) -> None:
     quality = _read("ipf_quality.csv")
     state_quality = _read("cms_state_quality.csv")
     sources = _read("source_catalog.csv")
+    discharges = _read("virginia_teds_discharge_reasons_2024.csv")
+    directory = _read("virginia_csb_official_directory_20261215.csv")
+    readmissions = _read("virginia_urs_civil_readmissions_fy2025.csv")
+    medicare = _read("original_medicare_inpatient_2024_comparison.csv")
     disclaimer = (
         "Independent research project based on publicly available government data. "
         "Not affiliated with or endorsed by SAMHSA, Virginia DBHDS, or CMS."
@@ -186,6 +215,12 @@ def build_reports(output_dir: Path = REPORTS) -> None:
         if isinstance(row.official_page, str) and row.official_page.startswith("https://"):
             label = f'<link href={quoteattr(row.official_page)} color="#177E89">{label}</link>'
         provenance_rows.append([escape(row.agency), label, escape(row.observation_period)])
+    provenance_rows.extend([
+        ["SAMHSA", f'<link href="{TEDS_DETAIL}#page=764">Virginia discharge reasons</link>', "CY2024"],
+        ["SAMHSA", f'<link href="{URS_VIRGINIA}#page=29">Virginia URS civil readmissions</link>', "FY2025"],
+        ["DBHDS", f'<link href="{DBHDS_CSB_DIRECTORY}">CSB/BHA locations served</link>', "Checked December 2026"],
+        ["CMS", f'<link href="{CMS_GEOGRAPHIC}">Original Medicare geographic variation</link>', "CY2024"],
+    ])
     summary = [
         (
             f"This build analyzes {len(quality):,} verified CMS facility-measure observations "
@@ -211,6 +246,7 @@ def build_reports(output_dir: Path = REPORTS) -> None:
         ].dropna(subset=["national_estimate"]).assign(
             gap=lambda frame: frame["estimate"] - frame["national_estimate"]
         )[["measure_label", "estimate", "national_estimate", "gap", "unit"]]
+        .assign(gap=lambda frame: frame["gap"].map(lambda value: f"{value:.2f}"))
         .astype(str).values.tolist()
     )
     _pdf(output_dir / "management-executive-brief.pdf", [
@@ -220,6 +256,7 @@ def build_reports(output_dir: Path = REPORTS) -> None:
             *summary,
             "Use the DBHDS admissions series alongside dated capacity snapshots when planning "
             "hospital operations. Compare CMS measures within their own reporting windows.",
+            f'<link href="{DBHDS_BED_CENSUS}">Source: DBHDS Bed Census 2026.</link>',
             "Next steps. Obtain a verified DBHDS community services export to assess access "
             "and use comparable historical releases to measure changes in reporting coverage.",
         ], []),
@@ -235,7 +272,9 @@ def build_reports(output_dir: Path = REPORTS) -> None:
             "The curated prevalence table preserves each official estimate, unit, confidence interval, and source identifier.",
             "Virginia-to-national gaps are calculated only when the geographic and reporting-period definitions align.",
         ], [["Year", "State", "Measure", "Estimate"]] +
-        prevalence[["year", "state", "measure_id", "estimate"]].astype(str).values.tolist()),
+        prevalence[["year", "state", "measure_id", "estimate"]].assign(
+            estimate=lambda frame: frame["estimate"].map(lambda value: f"{value:.2f}")
+        ).astype(str).values.tolist()),
         ("Facility and Quality Evidence", [
             "Facility service and CMS quality results are displayed without creating an unsupported composite hospital ranking.",
         ], benchmark_rows),
@@ -262,20 +301,37 @@ def build_reports(output_dir: Path = REPORTS) -> None:
             "Snowflake and Power BI runtime validation are separate from DuckDB and source-archive validation.",
         ], []),
         ("Community Access, Treatment Episodes and Utilization", [
-            "The community access study requires official service measures mapped to verified CSB "
-            "catchments. Statewide DBHDS program counts describe a different geography.",
-            "The treatment episode study requires official aggregate TEDS admissions and "
-            "discharges. The reporting unit is an episode and one person can have multiple episodes.",
-            "The utilization study requires year-, geography-, and age-aligned Original Medicare "
-            "aggregates. Medicare beneficiaries, NSDUH survey respondents and DBHDS service "
-            "populations have different denominators.",
-        ], []),
+            f'<link href="{DBHDS_CSB_DIRECTORY}">DBHDS lists {len(directory)} CSBs/BHAs and '
+            "their service locations</link>. The directory supports geographic context. Board-level "
+            "service use, waiting times and catchment population denominators remain unavailable.",
+            f'<link href="{TEDS_DETAIL}#page=764">TEDS Tables 19.3a/b</link> report '
+            f"{discharges['discharges'].sum():,} Virginia discharge episodes aged 12 or older in 2024. "
+            "Admissions and discharges are separate event counts. The published percentages use the "
+            "reported discharge total as denominator.",
+            f'<link href="{URS_VIRGINIA}#page=29">Virginia FY2025 URS</link> reports civil '
+            f"state-hospital readmissions of {readmissions.iloc[0].published_percent}% within 30 days "
+            f"and {readmissions.iloc[1].published_percent}% within 180 days. These are separate "
+            "from TEDS discharge dispositions. Virginia reports missing community admissions "
+            "from some providers in May and June during a system transition.",
+            f'<link href="{CMS_GEOGRAPHIC}">CMS Original Medicare</link> reports all-cause inpatient '
+            "covered stays per 1,000 beneficiaries. The comparison below matches year and age band. "
+            "Psychiatric-specific utilization and matched NSDUH/DBHDS denominators remain unavailable.",
+        ], [["Geography", "Age", "Original Medicare beneficiaries", "Covered stays per 1,000"]] +
+        medicare[["geography", "age_band", "original_medicare_beneficiaries",
+                  "covered_inpatient_stays_per_1000"]].assign(
+            age_band=lambda frame: frame["age_band"].map(escape),
+            covered_inpatient_stays_per_1000=lambda frame:
+                frame["covered_inpatient_stays_per_1000"].map(lambda value: f"{value:.2f}"),
+        ).astype(str).values.tolist()),
     ]
     _pdf(output_dir / "behavioral-health-research-report.pdf", research_pages)
     _pdf(output_dir / "data-systems-architecture-report.pdf", [
         ("Data and Systems Architecture", [
             "Official discovery feeds immutable raw artifacts, schema profiling, staging, analytical tables, and governed exports.",
             "DuckDB is the reproducible local warehouse; Snowflake DDL mirrors the logical model for optional deployment.",
+            "The isolated Snowflake acceptance exercised real migration and scheduled quality checks. "
+            "Power BI Desktop refreshed its published aggregate model. The public dashboard reads "
+            "its verified curated files independently.",
             "The public demo consumes only verified aggregate CSV data and exposes read-only downloads.",
         ], [
             ["Pipeline stage", "Input or output"],
@@ -296,6 +352,7 @@ def build_reports(output_dir: Path = REPORTS) -> None:
             "As of December 23, 2024, 60.2% of Virginia state hospital beds were occupied by patients with a forensic legal status.",
             "Census, licensed capacity, and waitlist are separate operational measures and are not population prevalence.",
             "No inferential trend model is applied to ten annual aggregate observations.",
+            f'<link href="{DBHDS_BED_CENSUS}">Source: DBHDS Bed Census 2026.</link>',
         ], []),
     ])
 

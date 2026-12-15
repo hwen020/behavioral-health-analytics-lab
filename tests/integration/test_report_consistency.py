@@ -19,6 +19,8 @@ def test_workbook_matches_curated_row_counts():
             "Virginia Overview": "state_prevalence.csv",
             "State Hospital Capacity": "tdo_admissions.csv",
             "State System Performance": "state_system_performance.csv",
+            "CSB Performance": "virginia_csb_statewide_history.csv",
+            "Treatment Episodes": "virginia_teds_discharge_reasons_2024.csv",
             "DBHDS Snapshots": "dbhds_operational_snapshots.csv",
             "Facility Services": "facility_services.csv",
             "CMS Quality": "ipf_quality.csv",
@@ -36,8 +38,9 @@ def test_workbook_matches_curated_row_counts():
                 1, 3, len(frame.columns), len(frame) + 3
             ), sheet
             assert [cell.value for cell in worksheet[3][:last_column]] == list(frame.columns), sheet
-        assert workbook["CSB Performance"]["A3"].value == "Availability"
-        assert "CSB-level" in workbook["CSB Performance"]["A4"].value
+        assert "Board-level performance remains unavailable" in workbook["CSB Performance"]["A2"].value
+        discharges = workbook["Treatment Episodes"]
+        assert sum(discharges.cell(row, 4).value for row in range(4, 11)) == 14_774
     finally:
         workbook.close()
 

@@ -100,6 +100,9 @@ and warehouse and revoke test-only assignments and privileges under the approved
 
 ## Closeout evidence and release trace
 
+The later original-gap closeout records the Excel Desktop steps, PDF page review, GitHub privacy
+scope and annotated evidence in the [deliverable closeout guide](DELIVERABLE_CLOSEOUT.md).
+
 The trial owner approved a bounded execution. The temporary owner used account-level
 `EXECUTE TASK`, warehouse and schema `USAGE`, one CORE read and one AUDIT insert. The
 temporary role relationship to ACCOUNTADMIN let the operator pause the task and restore

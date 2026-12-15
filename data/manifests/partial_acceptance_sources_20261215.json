@@ -1,0 +1,55 @@
+{
+  "checked_date": "2026-12-15",
+  "scope": "Public aggregate excerpts. Source originals are retained locally.",
+  "artifacts": [
+    {
+      "file": "teds-2024-annual.pdf",
+      "url": "https://www.samhsa.gov/data/sites/default/files/reports/rpt57179/2024-teds-annual-report.pdf",
+      "bytes": 6488388,
+      "sha256": "64ce1114cc730ab28afc11385a2e377162f103667df15f3cccd7c8a9c23c06f9",
+      "verified_locator": "PDF p.87, Table E-7"
+    },
+    {
+      "file": "teds-2024-detailed.pdf",
+      "url": "https://www.samhsa.gov/data/sites/default/files/reports/rpt57364/2024-teds-annual-detailed-tables.pdf",
+      "bytes": 12346054,
+      "sha256": "73ddb2d6cf53591d32bf8715cb9418ae1d172943213ae3317764e631f4910e34",
+      "verified_locator": "PDF pp.764, 766, Tables 19.3a/b"
+    },
+    {
+      "file": "samhsa_urs_virginia.pdf",
+      "url": "https://www.samhsa.gov/data/sites/default/files/reports/rpt57241/Virginia.pdf",
+      "bytes": 7617841,
+      "sha256": "d6b6ed42965d8757ed984f0c2b1068461e1a70677e3a7f20e13bc118765d33fe",
+      "verified_locator": "PDF pp.5, 29, 30, 40"
+    },
+    {
+      "file": "dbhds-csb-directory.html",
+      "url": "https://dbhds.virginia.gov/developmental-services/training-centers/",
+      "bytes": 108275,
+      "sha256": "4c580b0fa49cf7f5ea9f1a2ae956d4d6bd1bb34651aaa320489b53661fb573fe",
+      "verified_locator": "Locations Served table, first two columns only"
+    },
+    {
+      "file": "cms-omgv-2024-dictionary.pdf",
+      "url": "https://data.cms.gov/sites/default/files/2026-05/267755af-8e26-4bcd-a3ea-fef41c96b7fc/2014-2024%20Original%20Medicare%20Geographic%20Variation%20by%20National%20State%20%26%20County%20Data%20Dictionary.pdf",
+      "bytes": 563924,
+      "sha256": "75a8d4bef07d1900a50732c78a2aec688ba3ca132dad1dc6cab1a9243d55109f",
+      "verified_locator": "PDF pp.1?2"
+    },
+    {
+      "file": "cms-omgv-2024-State51.json",
+      "url": "https://data.cms.gov/data-api/v1/dataset/6219697b-8f6c-4164-bed4-cd9317c58ebc/data?filter%5BYEAR%5D=2024&filter%5BBENE_GEO_LVL%5D=State&filter%5BBENE_GEO_CD%5D=51&size=10",
+      "bytes": 24679,
+      "sha256": "9cee5e18b76f11c0aeab96b8d8c8024f4a852b753647e30e77db2d231da4ff0a",
+      "verified_locator": "FIPS 51, 3 age strata"
+    },
+    {
+      "file": "cms-omgv-2024-National.json",
+      "url": "https://data.cms.gov/data-api/v1/dataset/6219697b-8f6c-4164-bed4-cd9317c58ebc/data?filter%5BYEAR%5D=2024&filter%5BBENE_GEO_LVL%5D=National&size=10",
+      "bytes": 25027,
+      "sha256": "d233fd6d0385dad5c78a4745609e413cec66235aef0faa9cb6189f8d89f7c403",
+      "verified_locator": "National, 3 age strata"
+    }
+  ]
+}

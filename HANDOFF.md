@@ -7,6 +7,12 @@ change the dashboard, published datasets or Power BI input tables.
 
 ## Maintenance freeze
 
+The original-gap closeout verified Excel Desktop, the four repository PDFs and the expanded
+SAMHSA and DBHDS source inventories. The original matrix now records 27 PASS and 6 PARTIAL.
+Review [the evidence and remaining limits](docs/DELIVERABLE_CLOSEOUT.md) before any future
+maintenance. The Studies 4–6 additions serve the workbook and reports, with no change to the
+core application or operational acceptance.
+
 The December 15 full CLI replay is complete. Connector 5.4.0 ran migrations 001?006 twice on one
 browser-authenticated SYSADMIN connection in `BHA_REPLAY_20261215`, with the approved
 `BHA_ACCEPTANCE_READER_20261211` scoped to that replay. The second pass preserved both fact tables.
