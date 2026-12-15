@@ -26,15 +26,27 @@ Protected screenshot checkpoints for COPY, MERGE and readback are
 - Previously verified baseline tests, CI, PBIX and Render deployment were reused. This run did not
   trigger CI or publish a new release.
 
-## Open gates
+## December 15 scheduled quality task acceptance
 
-- No scheduled task run with a successful Task History entry is available. The owner lacks
-  `EXECUTE TASK` and the previously proposed persistent grant was rejected by automated review.
-  Closeout readback confirmed SYSADMIN still owns the task and no role matching
-  `BHA_ACCEPTANCE_TASK_OWNER%` was visible. Screenshot checkpoint:
-  `20261214T2319251019746Z-checkpoint`.
-  The subsequent task readback showed `suspended`, warehouse `BHA_ACCEPTANCE_XS_20261211` and
-  no schedule. Screenshot: `20261214T2328227505336Z-passed`. The warehouse was suspended again.
+| Result | Evidence |
+| --- | --- |
+| Automatic trigger at 14:14 PST | Task History `SCHEDULE / SUCCEEDED`, Query ID `01c91876-020a-7a07-0014-052a0004d0d6` |
+| Persisted quality result | `state-quality-unique-2026-12-15 14:14:00.376 -0800`, `cms_ipfqr_state`, `PASS`, `0 duplicate keys` |
+| Cleanup | Task suspended with SYSADMIN ownership restored and test schedule removed. Temporary role count 0. Warehouse suspended, with `AUTO_RESUME=FALSE` restored and 60-second auto-suspend preserved. |
+
+The preceding scheduled runs failed with warehouse error `000608`, Query IDs
+`01c9177f-030a-8151-0014-052a0004c0ea` and `01c91873-020a-75c8-0014-052a0004301a`.
+The warehouse readback showed `AUTO_RESUME=FALSE` and a 60-second auto-suspend. The separately
+approved correction enabled auto-resume only for one isolated schedule window and restored it
+during cleanup. The isolated role had account-level `EXECUTE TASK`, scoped warehouse and data
+privileges, and a temporary grant to ACCOUNTADMIN for operator access and cleanup. The trial owner
+explicitly authorized the role relationship after the earlier review rejection.
+
+Protected checkpoints: warehouse error/configuration `20261215T2212208188286Z-failed`,
+permission and configuration `20261215T2212590312384Z-development`, scheduled history
+`20261215T2214298071901Z-checkpoint`, quality row `20261215T2214357850758Z-checkpoint`,
+rollback `20261215T2214478350628Z-checkpoint`, Task and Warehouse readbacks
+`20261215T2215059694713Z-passed` and `20261215T2215120012235Z-passed`.
 
 ## December 15 complete CLI replay
 

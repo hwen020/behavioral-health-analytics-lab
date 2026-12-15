@@ -77,6 +77,17 @@ checkpoints are `20261215T1744315370587Z-failed` and `20261215T1744318245677Z-fi
 
 ### Administrator review request for Task acceptance
 
+This request is retained as the approval record. The trial registrant confirmed ownership and
+explicitly approved the temporary inheritance relationship to ACCOUNTADMIN for operator access
+and rollback. Following formal Agent approval, the task used its dedicated owner and the
+minimum privileges below. Two real scheduled attempts received warehouse error `000608`.
+The warehouse used a 60-second auto-suspend with auto-resume disabled. A separately approved
+one-window change enabled `AUTO_RESUME` and the task passed at 14:14 PST
+(`01c91876-020a-7a07-0014-052a0004d0d6`). Cleanup restored the original warehouse setting and task owner,
+removed the test schedule and role, and suspended both resources.
+See the [test report](SNOWFLAKE_TEST_REPORT.md#december-15-scheduled-quality-task-acceptance)
+for screenshots and runtime evidence.
+
 Approve a dedicated owner of `BHA_ACCEPTANCE_20261211.AUDIT.VALIDATE_PUBLIC_LOADS` with account-level
 `EXECUTE TASK`, `USAGE` on the isolated database, its CORE and AUDIT schemas and
 `BHA_ACCEPTANCE_XS_20261211`, `SELECT` on `CORE.FACT_STATE_QUALITY`, and `INSERT` on
@@ -85,3 +96,37 @@ an administrator role to the owner. The account-level grant allows that role to 
 so approve the role hierarchy, ownership and cleanup plan together. A bounded scheduling test may
 consume trial compute. Capture a successful scheduled run and its Query ID, then suspend the task
 and warehouse and revoke test-only assignments and privileges under the approved plan.
+
+
+## Closeout evidence and release trace
+
+The trial owner approved a bounded execution. The temporary owner used account-level
+`EXECUTE TASK`, warehouse and schema `USAGE`, one CORE read and one AUDIT insert. The
+temporary role relationship to ACCOUNTADMIN let the operator pause the task and restore
+ownership. The approved test created no new permanent role or warehouse.
+
+In the existing Snowsight worksheet, **Run selected** executed the scoped SQL and displayed the
+result grid. The task definition is in [migration 005](../sql/snowflake/005_copy_and_validation.sql).
+The first two scheduled runs reached Task History with `FAILED` and error `000608`.
+The third temporarily set `AUTO_RESUME=TRUE`, used a calendar-specific UTC schedule, and queried
+`INFORMATION_SCHEMA.TASK_HISTORY` for the exact scheduled minute. The operator then read the
+persisted `AUDIT.FACT_DATA_QUALITY` row, suspended the task, restored SYSADMIN ownership, removed
+the schedule and temporary role, restored `AUTO_RESUME=FALSE`, and suspended the warehouse.
+
+1. [Scheduled failure and error evidence](screenshots/snowflake-closeout/01-scheduled-failure.png)
+2. [Warehouse configuration fix](screenshots/snowflake-closeout/02-auto-resume-fix.png)
+3. [Task History scheduled success](screenshots/snowflake-closeout/03-scheduled-success.png)
+4. [Persisted quality audit result](screenshots/snowflake-closeout/04-quality-audit.png)
+5. [Cleanup and role-count readback](screenshots/snowflake-closeout/05-cleanup.png)
+
+The copies contain annotated excerpts from contemporaneous captures. Cropping removed the browser
+chrome, account URL, other tabs, and unrelated workspace details. The complete original captures
+and associated SQL remain in protected local storage. See the [test report](SNOWFLAKE_TEST_REPORT.md)
+for the capture IDs and exact Query IDs.
+
+For the release chain, [CI run 49606639064](https://github.com/hwen020/behavioral-health-analytics-lab/actions/runs/49606639064)
+verified runtime commit `52bea6c`. The [final acceptance record](FINAL_ACCEPTANCE.md) ties the
+previously verified Render live deployment to `c840e19`, Power BI Desktop and PBIX to `3520676`,
+and the published preview to its release. The [development history](agent-engineering/EXECUTION_TIMELINE.jsonl),
+[CI history](agent-engineering/CI_HISTORY.csv), and [deployment history](agent-engineering/DEPLOYMENT_HISTORY.csv)
+retain earlier steps and attempts. The [project handoff](../HANDOFF.md) records the maintenance freeze.

@@ -15,6 +15,8 @@ raw government files are not committed. Official source URLs,
 checksums, observation periods, row counts, and methodological limitations are recorded before
 results enter the public demo.
 
+**Maintenance freeze:** development closed December 15, 2026. The [final acceptance record](docs/FINAL_ACCEPTANCE.md) lists verified delivery and remaining research limits.
+
 ## Live Demo
 
 [https://behavioral-health-analytics-lab.onrender.com](https://behavioral-health-analytics-lab.onrender.com)
@@ -103,13 +105,13 @@ See [DATA_LICENSES.md](DATA_LICENSES.md), [SECURITY.md](SECURITY.md), and
 
 See the [Snowflake development manual](docs/SNOWFLAKE_DEVELOPMENT.md),
 [test report](docs/SNOWFLAKE_TEST_REPORT.md) and [handoff](HANDOFF.md) for the isolated runtime evidence
-and remaining task-owner gate. The recorded Power BI Desktop and PBIX evidence is independent of the
+and scheduled quality-task evidence. The recorded Power BI Desktop and PBIX evidence is independent of the
 Snowflake task scheduler. The project does not create paid services.
 
 The deployer supports approved browser authentication. Isolated local-input replay has a dedicated
 database naming and Reader preflight. The full CLI migration passed twice in the same live
-Snowflake session with unchanged fact snapshots. Scheduled quality-task execution still requires
-an approved owner.
+Snowflake session with unchanged fact snapshots. The scheduled quality task also passed and
+its temporary test access was removed. See the [final acceptance record](docs/FINAL_ACCEPTANCE.md).
 
 ## Tests
 
