@@ -107,7 +107,9 @@ and remaining task-owner gate. The recorded Power BI Desktop and PBIX evidence i
 Snowflake task scheduler. The project does not create paid services.
 
 The deployer supports approved browser authentication. Isolated local-input replay has a dedicated
-database naming and Reader preflight. See the Snowflake manual before running it.
+database naming and Reader preflight. The full CLI migration passed twice in the same live
+Snowflake session with unchanged fact snapshots. Scheduled quality-task execution still requires
+an approved owner.
 
 ## Tests
 

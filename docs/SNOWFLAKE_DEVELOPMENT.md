@@ -65,6 +65,16 @@ warehouse on exit. This describes the replay configuration. Check the test repor
 Where a project Reader already exists, set `SNOWFLAKE_REPLAY_READER_ROLE` only after verifying that
 its existing grants and assignments are appropriate for the isolated replay.
 
+### December 15 replay and statement parsing
+
+The first authenticated replay reached migration 005 after staging both curated inputs. Task DDL
+failed with `1003 (42000)` (Query ID `01c91767-030a-8135-0014-052a0004a02a`). Connector
+`execute_stream` split the task's single INSERT inside its unnecessary BEGIN/END wrapper. Use
+`AS INSERT ... SELECT ...` with one trailing delimiter. Connector 5.4.0 parsed the corrected task
+as one statement, and both subsequent live passes completed 001?006 on one connection. See the
+[test report](SNOWFLAKE_TEST_REPORT.md#december-15-complete-cli-replay). Protected failure and fix
+checkpoints are `20261215T1744315370587Z-failed` and `20261215T1744318245677Z-fixed`.
+
 ### Administrator review request for Task acceptance
 
 Approve a dedicated owner of `BHA_ACCEPTANCE_20261211.AUDIT.VALIDATE_PUBLIC_LOADS` with account-level

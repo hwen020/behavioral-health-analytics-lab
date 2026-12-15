@@ -35,16 +35,22 @@ Protected screenshot checkpoints for COPY, MERGE and readback are
   `20261214T2319251019746Z-checkpoint`.
   The subsequent task readback showed `suspended`, warehouse `BHA_ACCEPTANCE_XS_20261211` and
   no schedule. Screenshot: `20261214T2328227505336Z-passed`. The warehouse was suspended again.
-- This verifies the changed SQL path in an isolated warehouse and the Python migration runner locally.
-  Full authenticated 001–006 replay, including provisioning of the original prevalence delta input,
-  still needs separate evidence. The staged CMS replay used the existing approved internal stage.
 
-## December 15 authentication and replay checkpoint
+## December 15 complete CLI replay
 
-- The installed Python Connector 5.4.0 opened official OAuth in the existing browser profile and
-  connected as SYSADMIN. Read-only identity query `01c91743-030a-7e85-0014-052a0003e0ca` passed.
-- The isolated deployment entry authenticated and stopped before migration 001 because
-  `BHA_REPLAY_20261215_READER` was not visible. No replay database, warehouse state or grants were
-  changed. Full migration and idempotency remain unverified.
-- The connected role had no direct `EXECUTE TASK` grant, and no matching project task owner role
-  was visible. The existing owner and suspended configuration were preserved.
+Connector 5.4.0 ran migrations 001?006 twice in a single browser OAuth session as SYSADMIN.
+The isolated target was `BHA_REPLAY_20261215` with the existing scoped Reader. The runner uploaded
+the curated prevalence delta and CMS CSV. The baseline IPF reconciliation remains the prior evidence
+above. The earlier missing Reader preflight and expired OAuth callback stopped before migration SQL.
+
+| Check | Pass 1 Query ID | Pass 2 Query ID | Result in both passes |
+| --- | --- | --- | --- |
+| Prevalence delta | `01c91768-030a-7f81-0014-052a00044172` | `01c91768-030a-7f81-0014-052a00044196` | 181 rows and unique keys, 0 NULL, 181 fractional, 0 zeros |
+| CMS quality | `01c91768-030a-7ea9-0014-052a0003c0fe` | `01c91768-030a-75e3-0014-052a000460da` | 728 rows and unique keys, 11 NULL, 238 fractional, 1 zero |
+| CMS natural-key duplicate groups | `01c91768-030a-75e3-0014-052a000460be` | `01c91768-030a-7a9c-0014-052a0004518e` | 0 |
+
+Both tables retained their aggregate data hashes and maximum load timestamps. The same process
+suspended `BHA_ACCEPTANCE_XS_20261211` on exit (Query ID `01c91768-030a-7e85-0014-052a0003e142`).
+The protected full log is `cli-closeout-20261215T174357Z.txt`. The replay task remained suspended.
+Prior release `8c7076b` passed both jobs on
+[run 49598974322](https://github.com/hwen020/behavioral-health-analytics-lab/actions/runs/49598974322).

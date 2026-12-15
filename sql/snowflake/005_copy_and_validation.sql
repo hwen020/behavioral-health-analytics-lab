@@ -62,22 +62,20 @@ CREATE OR REPLACE TASK AUDIT.VALIDATE_PUBLIC_LOADS
   WAREHOUSE = BH_XS
   SCHEDULE = 'USING CRON 15 4 * * * UTC'
 AS
-BEGIN
-  INSERT INTO AUDIT.FACT_DATA_QUALITY (
-    check_id, dataset_id, check_name, status, detail
-  )
-  SELECT
-    'state-quality-unique-' || TO_VARCHAR(CURRENT_TIMESTAMP()),
-    'cms_ipfqr_state',
-    'state_measure_period_unique',
-    IFF(COUNT(*) = 0, 'PASS', 'FAIL'),
-    TO_VARCHAR(COUNT(*)) || ' duplicate keys'
-  FROM (
-    SELECT state, measure_id, observation_period, COUNT(*) AS n
-    FROM CORE.FACT_STATE_QUALITY
-    GROUP BY state, measure_id, observation_period
-    HAVING COUNT(*) > 1
-  );
-END;
+INSERT INTO AUDIT.FACT_DATA_QUALITY (
+  check_id, dataset_id, check_name, status, detail
+)
+SELECT
+  'state-quality-unique-' || TO_VARCHAR(CURRENT_TIMESTAMP()),
+  'cms_ipfqr_state',
+  'state_measure_period_unique',
+  IFF(COUNT(*) = 0, 'PASS', 'FAIL'),
+  TO_VARCHAR(COUNT(*)) || ' duplicate keys'
+FROM (
+  SELECT state, measure_id, observation_period, COUNT(*) AS n
+  FROM CORE.FACT_STATE_QUALITY
+  GROUP BY state, measure_id, observation_period
+  HAVING COUNT(*) > 1
+);
 
 ALTER TASK AUDIT.VALIDATE_PUBLIC_LOADS SUSPEND;
