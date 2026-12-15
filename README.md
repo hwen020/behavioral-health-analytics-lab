@@ -9,9 +9,10 @@ with a Virginia focus and official national benchmarks.
 ## Status
 
 **Preview release:** the current build is a live, tested CMS IPFQR, SAMHSA NSDUH, and Virginia DBHDS
-aggregate implementation. Remaining SAMHSA products, dashboard-only DBHDS measures, Snowflake
-runtime, and Power BI Desktop limitations are recorded rather than represented as complete. Large
-raw government files are not committed. Official source URLs,
+aggregate implementation. Snowflake runtime and Power BI Desktop acceptance are complete.
+The final matrix records remaining research and verification limits, including broader SAMHSA
+coverage and DBHDS dashboard-only measures. Large raw government files are excluded from Git.
+Official source URLs,
 checksums, observation periods, row counts, and methodological limitations are recorded before
 results enter the public demo.
 
