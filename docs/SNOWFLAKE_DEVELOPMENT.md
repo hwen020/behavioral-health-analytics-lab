@@ -50,3 +50,28 @@ For automated execution, use the existing task owner review process. See
 [Python connector API](https://docs.snowflake.com/en/developer-guide/python-connector/python-connector-api).
 Original evidence is protected. Any manual illustration should be a separately annotated and
 irreversibly redacted copy.
+
+## Browser-authenticated CLI replay
+
+The runner accepts `SNOWFLAKE_AUTHENTICATOR=externalbrowser` for configured SAML or
+`SNOWFLAKE_AUTHENTICATOR=OAUTH_AUTHORIZATION_CODE` for supported browser OAuth. Specify the account,
+role, database and warehouse. Externalbrowser also requires a username. Browser modes do not read
+the password variable. Complete authorization only in the official browser page.
+
+Set `SNOWFLAKE_REPLAY_LOCAL_INPUTS=1` for an approved `BHA_REPLAY_` database and its preapproved
+`<database>_READER` role. The runner checks role visibility before resource changes, stages the two
+curated inputs after migration 001, executes 002–006 in the same session, and suspends the dedicated
+warehouse on exit. This describes the replay configuration. Check the test report for what ran live.
+Where a project Reader already exists, set `SNOWFLAKE_REPLAY_READER_ROLE` only after verifying that
+its existing grants and assignments are appropriate for the isolated replay.
+
+### Administrator review request for Task acceptance
+
+Approve a dedicated owner of `BHA_ACCEPTANCE_20261211.AUDIT.VALIDATE_PUBLIC_LOADS` with account-level
+`EXECUTE TASK`, `USAGE` on the isolated database, its CORE and AUDIT schemas and
+`BHA_ACCEPTANCE_XS_20261211`, `SELECT` on `CORE.FACT_STATE_QUALITY`, and `INSERT` on
+`AUDIT.FACT_DATA_QUALITY`. Scope ownership and object access to this acceptance task. Do not grant
+an administrator role to the owner. The account-level grant allows that role to run any task it owns,
+so approve the role hierarchy, ownership and cleanup plan together. A bounded scheduling test may
+consume trial compute. Capture a successful scheduled run and its Query ID, then suspend the task
+and warehouse and revoke test-only assignments and privileges under the approved plan.

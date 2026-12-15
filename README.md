@@ -106,6 +106,9 @@ See the [Snowflake development manual](docs/SNOWFLAKE_DEVELOPMENT.md),
 and remaining task-owner gate. The recorded Power BI Desktop and PBIX evidence is independent of the
 Snowflake task scheduler. The project does not create paid services.
 
+The deployer supports approved browser authentication. Isolated local-input replay has a dedicated
+database naming and Reader preflight. See the Snowflake manual before running it.
+
 ## Tests
 
 ```powershell

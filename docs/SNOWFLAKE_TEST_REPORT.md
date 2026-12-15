@@ -38,3 +38,13 @@ Protected screenshot checkpoints for COPY, MERGE and readback are
 - This verifies the changed SQL path in an isolated warehouse and the Python migration runner locally.
   Full authenticated 001–006 replay, including provisioning of the original prevalence delta input,
   still needs separate evidence. The staged CMS replay used the existing approved internal stage.
+
+## December 15 authentication and replay checkpoint
+
+- The installed Python Connector 5.4.0 opened official OAuth in the existing browser profile and
+  connected as SYSADMIN. Read-only identity query `01c91743-030a-7e85-0014-052a0003e0ca` passed.
+- The isolated deployment entry authenticated and stopped before migration 001 because
+  `BHA_REPLAY_20261215_READER` was not visible. No replay database, warehouse state or grants were
+  changed. Full migration and idempotency remain unverified.
+- The connected role had no direct `EXECUTE TASK` grant, and no matching project task owner role
+  was visible. The existing owner and suspended configuration were preserved.
