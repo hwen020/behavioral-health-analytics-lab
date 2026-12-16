@@ -134,3 +134,5 @@ python scripts\privacy_scan.py
 - Rendering a PBIX requires Windows Power BI Desktop and is not performed unless the application and
   its dependencies are available.
 - No paid cloud resources are created without explicit authorization.
+
+[Dataset guide and lineage](docs/DATASET_GUIDE.md)

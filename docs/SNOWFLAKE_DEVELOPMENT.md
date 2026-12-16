@@ -133,3 +133,5 @@ previously verified Render live deployment to `c840e19`, Power BI Desktop and PB
 and the published preview to its release. The [development history](agent-engineering/EXECUTION_TIMELINE.jsonl),
 [CI history](agent-engineering/CI_HISTORY.csv), and [deployment history](agent-engineering/DEPLOYMENT_HISTORY.csv)
 retain earlier steps and attempts. The [project handoff](../HANDOFF.md) records the maintenance freeze.
+
+[Dataset guide and lineage](DATASET_GUIDE.md)

@@ -75,3 +75,5 @@ denominators and comparable measure definitions.
 ![Two independent panels showing published TEDS discharge reasons and Original Medicare covered inpatient stays](figures/virginia-discharge-and-medicare-2024.png)
 
 [Official URLs, raw-file sizes, SHA-256 checksums and extraction locators](../../data/manifests/partial_acceptance_sources_20261215.json)
+
+[Dataset guide and lineage](../../docs/DATASET_GUIDE.md)

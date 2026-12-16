@@ -69,3 +69,5 @@ verified suspended again. Protected evidence: `20261214T2328227505336Z-passed`.
 Avoid rerunning the verified IPF load, CMS duplicate/rejection cases, Reader checks, PBIX or Render
 checks unless a relevant input changes. Keep the warehouse suspended between runs. The raw screenshots
 are indexed in the existing protected Behavioral Health evidence tree. Do not publish those originals.
+
+[Dataset guide and lineage](docs/DATASET_GUIDE.md)
